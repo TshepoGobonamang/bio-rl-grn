@@ -1,0 +1,113 @@
+{
+  "prepared_date": "2026-12-01",
+  "project": "CIBB Recalibration / Bio-RL-GRN / GCEV",
+  "repository": "https://github.com/TshepoGobonamang/bio-rl-grn",
+  "base_manuscript_commit": "f03eb30bfb4c3efcbf9651613394f87624a9fb77",
+  "scientific_evidence_snapshot": "4328d45ec196a1dc05d46a6e36dc8480810597cb",
+  "original_manuscript_source": {
+    "path": "paper/manuscript_source.md",
+    "sha256": "08ba755c963ddc193f92d435cf77ced599b8db86254f35ede8ebdee001bbb605"
+  },
+  "original_evidence_ledger": {
+    "path": "paper/data/evidence_ledger.json",
+    "sha256": "ad1ca71d9292a6b38a5517b8e6122f2308c462d616df7b8be4573e5b2ba9422e",
+    "entry_count": 94
+  },
+  "saved_data_sources": [
+    {
+      "repository_path": "paper/data/S32_mechanism/mechanism_decision.json",
+      "sha256": "019a1860d72eb39e052c5584f64e522b7a948ac625063c724ebeac7d48fe1bfb",
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/S32_mechanism/mechanism_decision.json"
+    },
+    {
+      "repository_path": "paper/data/S32_parent/parent_state_decision.json",
+      "sha256": "e659b11620677eb0efb3c34910c73f5b1e769329a8a19df1e1e714230bf2a5ce",
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/S32_parent/parent_state_decision.json"
+    },
+    {
+      "repository_path": "paper/data/k562_all24_contrasts.csv",
+      "sha256": "e9b1639bb547a7f8851e23d5798015f0262b8c56319078cc1a022adbb426a281",
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/k562_all24_contrasts.csv"
+    },
+    {
+      "repository_path": "paper/data/k562_all56_summary.csv",
+      "sha256": "d3e2f8b8d7927f20b6a2710e3ff3d5c4252647289222c4182e632ab50292ac9f",
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/k562_all56_summary.csv"
+    },
+    {
+      "repository_path": "reports/biov7_k562_2026_11_27/source_action_audit.csv",
+      "sha256": "e4fc89fb81ebd1fd8c68dbfb797af0052383779ec13bc14a894d68f881b3ef0c",
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/reports/biov7_k562_2026_11_27/source_action_audit.csv"
+    }
+  ],
+  "added_table_mapping": {
+    "E1": "IEEE Table VI: eight K562 cases",
+    "E2": "IEEE Table IV: five secondary synthetic contrasts",
+    "E3": "IEEE Table VII: fourteen source-utility audit rows"
+  },
+  "source_package_inputs": [
+    {
+      "path": "build_ieee.py",
+      "bytes": 11825,
+      "sha256": "076ea80b2cc6c03b10760f694da66a1334f3989c68519beb6fa56ed0a7095fc3"
+    },
+    {
+      "path": "figures/F01_design.pdf",
+      "bytes": 22818,
+      "sha256": "59fe6f559ce039accc6a072ef5504db169f32f31ab395d9239fe1161b4c5ee8c"
+    },
+    {
+      "path": "figures/F02_synthetic_evaluation.pdf",
+      "bytes": 24200,
+      "sha256": "d892f2cff63b91f8bbb0c0748b345b864500f9c49f367c99d3cf3fc3c90c5153"
+    },
+    {
+      "path": "figures/F03_k562_prediction.pdf",
+      "bytes": 21304,
+      "sha256": "b263030d884f608c90bf4bb27a483b596777cc623ee23199bd876d3628bc2e06"
+    },
+    {
+      "path": "figures/F04_source_influence.pdf",
+      "bytes": 12496,
+      "sha256": "95eaf5a32a36cd7a6a2a73a0e382ede4327a82d1bfb996c1cba556f2687b6084"
+    },
+    {
+      "path": "main.tex",
+      "bytes": 101872,
+      "sha256": "988d48159a2dcedbf2807c521b28c0a95599063a1b0a07170fc7a5ec4924cf40"
+    },
+    {
+      "path": "references.bib",
+      "bytes": 13617,
+      "sha256": "a2f2f4f6abc22958b619a0e1efd5f8d0f4a1e2b69c54256dbd9bc527febceb69"
+    },
+    {
+      "path": "source_ieee.md",
+      "bytes": 92161,
+      "sha256": "974a99ed86f3cd867df407ecc25bd832bbb2748004a284f1c4a2d4adaa31af26"
+    },
+    {
+      "path": "supplementary_data/table_E1_k562_eight_case_results_full_precision.csv",
+      "bytes": 9868,
+      "sha256": "2133f624c76599edfe48ed23de645ecb28a3479b464d1de7cb5061a16dd44ca2"
+    },
+    {
+      "path": "supplementary_data/table_E2_synthetic_secondary_contrasts_full_precision.csv",
+      "bytes": 2332,
+      "sha256": "d565eea70c0ae8302e6716cc99816652bdb2fbc448a43be31da66111330fba88"
+    },
+    {
+      "path": "supplementary_data/table_E3_source_utility_and_weights_full_precision.csv",
+      "bytes": 5269,
+      "sha256": "3bd31ee342f706d6d2e589cdce239de8ad1087c7333fd149fa4888aa90a1244e"
+    }
+  ],
+  "scope": {
+    "new_model_fits": false,
+    "new_hypothesis_tests": false,
+    "new_biological_outcomes": false,
+    "reserved_k562_test_cells_evaluated": 0,
+    "reserved_k562_test_cells_retained": 133,
+    "prior_review_files_preserved": true
+  }
+}

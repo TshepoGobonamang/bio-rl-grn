@@ -1,0 +1,136 @@
+{
+  "validated_date": "2026-12-01",
+  "manuscript_title": "A Controlled Evaluation of Graph Conditioned Evidence Weighting for Gene Regulatory Network Inference",
+  "pdf": {
+    "delivered_filename": "GCEV_IEEE_Manuscript_2026_12_01.pdf",
+    "sha256": "a572b4fc56d081aab735a64f6ec23d5a9162ca813aa0824039e5aa80c1100709",
+    "bytes": 443524,
+    "pages": 19,
+    "page_size_pdf_points": [
+      612.0,
+      792.0
+    ]
+  },
+  "document": {
+    "class": "IEEEtran",
+    "class_version": "1.8b",
+    "options": [
+      "journal",
+      "10pt",
+      "twocolumn"
+    ],
+    "bibliography_style": "IEEEtran 1.14",
+    "main_tables": 8,
+    "appendix_tables": 3,
+    "figures": 4,
+    "numbered_algorithm_descriptions": 2,
+    "displayed_equations": 16,
+    "references": 27,
+    "printed_dois": 24,
+    "abstract_words": 238
+  },
+  "compiler": {
+    "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+    "workflow": [
+      "pdflatex",
+      "bibtex",
+      "pdflatex",
+      "pdflatex"
+    ],
+    "shell_escape": false,
+    "overfull_boxes": 0,
+    "undefined_citations": 0,
+    "undefined_references": 0,
+    "bibtex_warnings": 0,
+    "fonts_all_embedded": true,
+    "type3_fonts": 0,
+    "nonfatal_messages": [
+      "epstopdf: Shell escape feature is not enabled; PDF-only figures require no EPS conversion."
+    ]
+  },
+  "visual_review": {
+    "pages_inspected_individually": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "render_dpi": 150,
+    "result": "pass",
+    "corrected_issues": [
+      "English hyphenation minima explicitly set to 2/3",
+      "Table and figure references kept together",
+      "Inline label-cost identity kept together",
+      "Source-utility caption uses native mathematics",
+      "Table VIII header shortened",
+      "Float layout fits within page boundaries"
+    ]
+  },
+  "numerical_checks": [
+    {
+      "table": "e1",
+      "rows": 8,
+      "displayed_six_decimal_values": 56,
+      "pass": true
+    },
+    {
+      "table": "e2",
+      "rows": 5,
+      "displayed_six_decimal_values": 15,
+      "pass": true
+    },
+    {
+      "table": "e3",
+      "rows": 14,
+      "displayed_six_decimal_values": 28,
+      "pass": true
+    }
+  ],
+  "source_checks": {
+    "csv_source_hashes_match": true,
+    "four_vector_figures_unchanged": true,
+    "original_evidence_ledger_entries": 94,
+    "source_package_inputs_sha256": {
+      "build_ieee.py": "076ea80b2cc6c03b10760f694da66a1334f3989c68519beb6fa56ed0a7095fc3",
+      "figures/F01_design.pdf": "59fe6f559ce039accc6a072ef5504db169f32f31ab395d9239fe1161b4c5ee8c",
+      "figures/F02_synthetic_evaluation.pdf": "d892f2cff63b91f8bbb0c0748b345b864500f9c49f367c99d3cf3fc3c90c5153",
+      "figures/F03_k562_prediction.pdf": "b263030d884f608c90bf4bb27a483b596777cc623ee23199bd876d3628bc2e06",
+      "figures/F04_source_influence.pdf": "95eaf5a32a36cd7a6a2a73a0e382ede4327a82d1bfb996c1cba556f2687b6084",
+      "main.tex": "988d48159a2dcedbf2807c521b28c0a95599063a1b0a07170fc7a5ec4924cf40",
+      "references.bib": "a2f2f4f6abc22958b619a0e1efd5f8d0f4a1e2b69c54256dbd9bc527febceb69",
+      "source_ieee.md": "974a99ed86f3cd867df407ecc25bd832bbb2748004a284f1c4a2d4adaa31af26",
+      "supplementary_data/table_E1_k562_eight_case_results_full_precision.csv": "2133f624c76599edfe48ed23de645ecb28a3479b464d1de7cb5061a16dd44ca2",
+      "supplementary_data/table_E2_synthetic_secondary_contrasts_full_precision.csv": "d565eea70c0ae8302e6716cc99816652bdb2fbc448a43be31da66111330fba88",
+      "supplementary_data/table_E3_source_utility_and_weights_full_precision.csv": "3bd31ee342f706d6d2e589cdce239de8ad1087c7333fd149fa4888aa90a1244e"
+    }
+  },
+  "upstream": {
+    "IEEEtran.cls": "da751920a317ed318b7b5cd7fa585a6cc7d28502d457856382e9be24b10a3bd7",
+    "IEEEtran.bst": "314f0ece704568faf827011bac498650691b2b5ee06320720830e782416d5a5f"
+  },
+  "readiness": "Complete author-review draft; metadata, declarations, specific journal requirements and permanent archival release remain open.",
+  "clean_source_archive_build": {
+    "pass": true,
+    "pages": 19,
+    "all_19_pages_text_identical": true,
+    "all_19_pages_pixels_identical_at_150_dpi": true,
+    "compile_entry_point": "sh build.sh",
+    "source_archive_contains_build_auxiliaries": false,
+    "source_archive_contains_main_pdf": false
+  }
+}
