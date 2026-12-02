@@ -1,10 +1,10 @@
 {
-  "validated_date": "2026-12-01",
+  "validated_date": "2026-12-02",
   "manuscript_title": "A Controlled Evaluation of Graph Conditioned Evidence Weighting for Gene Regulatory Network Inference",
   "pdf": {
-    "delivered_filename": "GCEV_IEEE_Manuscript_2026_12_01.pdf",
-    "sha256": "a572b4fc56d081aab735a64f6ec23d5a9162ca813aa0824039e5aa80c1100709",
-    "bytes": 443524,
+    "delivered_filename": "GCEV_IEEE_Manuscript_2026_12_02.pdf",
+    "sha256": "f73b0ccbf98dfec13e37219676aca0c591433d41e4fb3809e54aabe8fe1aface",
+    "bytes": 451884,
     "pages": 19,
     "page_size_pdf_points": [
       612.0,
@@ -24,10 +24,20 @@
     "appendix_tables": 3,
     "figures": 4,
     "numbered_algorithm_descriptions": 2,
-    "displayed_equations": 16,
+    "displayed_equations": 17,
     "references": 27,
     "printed_dois": 24,
-    "abstract_words": 238
+    "abstract_words": 247,
+    "authors": [
+      "Tshepo Gobonamang",
+      "Okaile Marumo",
+      "Mavuna Sebapalo",
+      "Pendukeni Phalaagae",
+      "Dimane Mpoeleng"
+    ],
+    "author_affiliations_present": true,
+    "public_data_statement_present": true,
+    "ai_assistance_acknowledgment_present": true
   },
   "compiler": {
     "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
@@ -72,14 +82,15 @@
     ],
     "render_dpi": 150,
     "result": "pass",
-    "corrected_issues": [
-      "English hyphenation minima explicitly set to 2/3",
-      "Table and figure references kept together",
-      "Inline label-cost identity kept together",
-      "Source-utility caption uses native mathematics",
-      "Table VIII header shortened",
-      "Float layout fits within page boundaries"
-    ]
+    "final_render": "2 December final revision",
+    "final_pages_changed_after_first_full_review": [
+      6,
+      16,
+      17,
+      18
+    ],
+    "changed_pages_reinspected_individually": true,
+    "other_pages_png_byte_identical_to_reviewed_version": true
   },
   "numerical_checks": [
     {
@@ -106,24 +117,32 @@
     "four_vector_figures_unchanged": true,
     "original_evidence_ledger_entries": 94,
     "source_package_inputs_sha256": {
-      "build_ieee.py": "076ea80b2cc6c03b10760f694da66a1334f3989c68519beb6fa56ed0a7095fc3",
+      "build_ieee.py": "d315e5b3d241422b7e2c08768ec7cb247c52be4b5ef99256424e31bbc9fd684a",
       "figures/F01_design.pdf": "59fe6f559ce039accc6a072ef5504db169f32f31ab395d9239fe1161b4c5ee8c",
       "figures/F02_synthetic_evaluation.pdf": "d892f2cff63b91f8bbb0c0748b345b864500f9c49f367c99d3cf3fc3c90c5153",
       "figures/F03_k562_prediction.pdf": "b263030d884f608c90bf4bb27a483b596777cc623ee23199bd876d3628bc2e06",
       "figures/F04_source_influence.pdf": "95eaf5a32a36cd7a6a2a73a0e382ede4327a82d1bfb996c1cba556f2687b6084",
-      "main.tex": "988d48159a2dcedbf2807c521b28c0a95599063a1b0a07170fc7a5ec4924cf40",
+      "main.tex": "8203fad1848f6edfac9ae7bfef7685dcdeb1bf4249731d6ece51190cac85c766",
+      "package_manuscript.py": "266a83a9f2c0440e1ecc8ae6093806af095c7aac798dfe8b32c493db73d13011",
       "references.bib": "a2f2f4f6abc22958b619a0e1efd5f8d0f4a1e2b69c54256dbd9bc527febceb69",
-      "source_ieee.md": "974a99ed86f3cd867df407ecc25bd832bbb2748004a284f1c4a2d4adaa31af26",
+      "source_ieee.md": "74de3b2fe0477587ce7a9ef0e5d9794b7109688f9c99b38b9b19e8c7fb792351",
+      "supplementary_data/README.md": "1e271e7c6de6011a9aa394389a4caf8c38c0e6b6ad808e917999fc2134228cde",
+      "supplementary_data/SAVED_RESULTS_MANIFEST.json": "8df8991923ce5d035730211e00651f3887c5688979deb4113f269e0f87bba765",
       "supplementary_data/table_E1_k562_eight_case_results_full_precision.csv": "2133f624c76599edfe48ed23de645ecb28a3479b464d1de7cb5061a16dd44ca2",
       "supplementary_data/table_E2_synthetic_secondary_contrasts_full_precision.csv": "d565eea70c0ae8302e6716cc99816652bdb2fbc448a43be31da66111330fba88",
       "supplementary_data/table_E3_source_utility_and_weights_full_precision.csv": "3bd31ee342f706d6d2e589cdce239de8ad1087c7333fd149fa4888aa90a1244e"
-    }
+    },
+    "all_eleven_table_environments_unchanged_from_previous_ieee_edition": true,
+    "all_six_decimal_numerical_values_unchanged_from_previous_ieee_edition": true,
+    "bibliography_unchanged_from_previous_ieee_edition": true,
+    "complete_saved_archive_files": 32,
+    "complete_saved_archive_matches_pinned_git_commit": true
   },
   "upstream": {
     "IEEEtran.cls": "da751920a317ed318b7b5cd7fa585a6cc7d28502d457856382e9be24b10a3bd7",
     "IEEEtran.bst": "314f0ece704568faf827011bac498650691b2b5ee06320720830e782416d5a5f"
   },
-  "readiness": "Complete author-review draft; metadata, declarations, specific journal requirements and permanent archival release remain open.",
+  "readiness": "Complete authored scientific draft; funding, competing interests, individual contributions, applicable ethics determination, prior-publication status and final co-author approval remain author-supplied facts. Journal-specific preparation and permanent archival release remain open.",
   "clean_source_archive_build": {
     "pass": true,
     "pages": 19,
@@ -131,6 +150,7 @@
     "all_19_pages_pixels_identical_at_150_dpi": true,
     "compile_entry_point": "sh build.sh",
     "source_archive_contains_build_auxiliaries": false,
-    "source_archive_contains_main_pdf": false
+    "source_archive_contains_main_pdf": false,
+    "complete_saved_results_archive_files": 32
   }
 }

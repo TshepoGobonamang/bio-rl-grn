@@ -36,9 +36,12 @@ PREAMBLE = r"""% IEEE journal manuscript; scientific source snapshot recorded in
 % Explicit English minima also make builds independent of local format defaults.
 \AtBeginDocument{\lefthyphenmin=2\righthyphenmin=3}
 \hyphenation{regu-la-tory bio-logical micro-array transcrip-tion}
-\hypersetup{pdftitle={A Controlled Evaluation of Graph Conditioned Evidence Weighting for Gene Regulatory Network Inference},pdfauthor={},pdfsubject={Controlled GCEV evaluation and evidence-use diagnosis},pdfkeywords={gene regulatory networks, evidence weighting, source utility, controlled evaluation}}
+\hypersetup{pdftitle={A Controlled Evaluation of Graph Conditioned Evidence Weighting for Gene Regulatory Network Inference},pdfauthor={Tshepo Gobonamang, Okaile Marumo, Mavuna Sebapalo, Pendukeni Phalaagae, Dimane Mpoeleng},pdfsubject={Controlled GCEV evaluation and evidence-use diagnosis},pdfkeywords={gene regulatory networks, evidence weighting, source utility, controlled evaluation}}
 \title{A Controlled Evaluation of Graph Conditioned Evidence Weighting for Gene Regulatory Network Inference}
-\author{}
+\author{Tshepo~Gobonamang, Okaile~Marumo, Mavuna~Sebapalo, Pendukeni~Phalaagae, and Dimane~Mpoeleng%
+\thanks{Corresponding author: Tshepo Gobonamang (e-mail: \href{mailto:tshepog@bac.ac.bw}{tshepog@bac.ac.bw}).}%
+\thanks{T. Gobonamang, O. Marumo, M. Sebapalo, and P. Phalaagae are with Botswana School of Business Sciences, Gaborone, Botswana.}%
+\thanks{D. Mpoeleng is with Botswana International University of Science and Technology, Palapye, Botswana.}}
 \begin{document}
 \maketitle
 """
@@ -120,8 +123,13 @@ def main():
                 output.append(r'\appendices')
                 continue
             clean = re.sub(r'^(?:\d+(?:\.\d+)*|S\d+)\s+', '', heading)
-            if heading == 'Data and code availability':
-                output.append(r'\section*{Data and Code Availability}')
+            unnumbered = {'Data and code availability': 'Data and Code Availability',
+                          'Ethics and data use': 'Ethics and Data Use',
+                          'Acknowledgment': 'Acknowledgment',
+                          'Author contributions': 'Author Contributions',
+                          'Competing interests': 'Competing Interests'}
+            if heading in unnumbered:
+                output.append(r'\section*{' + unnumbered[heading] + '}')
                 continue
             hlevel = level - 1 if appendices else level
             command = {1: 'section', 2: 'subsection', 3: 'subsubsection', 4: 'paragraph'}[hlevel]

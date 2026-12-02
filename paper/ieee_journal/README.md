@@ -1,8 +1,8 @@
 # IEEE Journal Manuscript Source Package
 
-This package contains the editable IEEE journal version of **A Controlled Evaluation of Graph Conditioned Evidence Weighting for Gene Regulatory Network Inference**. Open and edit `main.tex` to revise the manuscript. The package builds with standard pdfLaTeX and BibTeX tools, including on Overleaf.
+This package contains the completed scientific draft of **A Controlled Evaluation of Graph Conditioned Evidence Weighting for Gene Regulatory Network Inference**, prepared for author review on **2 December 2026**. Open and edit `main.tex` to revise the manuscript. The package builds with standard pdfLaTeX and BibTeX tools, including on Overleaf.
 
-The validated draft uses **IEEEtran 1.8b**, journal mode, **10 pt**, **two columns** and **US Letter** paper. Its separate review PDF has **19 pages**, **4 figures**, **11 tables** (8 main-text and 3 appendix tables), **2 numbered algorithm descriptions**, **16 displayed equations**, **27 references** and **24 DOIs**. The abstract contains **238 words**. The source ZIP includes the four figure PDFs as inputs; the compiled manuscript PDF is delivered separately.
+The validated draft uses **IEEEtran 1.8b**, journal mode, **10 pt**, **two columns** and **US Letter** paper. Its separate review PDF has **19 pages**, **4 figures**, **11 tables** (8 main-text and 3 appendix tables), **2 numbered algorithm descriptions**, **17 displayed equations**, **27 references** and **24 DOIs**. The abstract contains **247 words**. All 19 pages have passed visual review, and the final build has no unresolved citations, unresolved cross-references or overfull boxes. The source ZIP includes the four figure PDFs as inputs and the complete saved-results archive; the compiled manuscript PDF is delivered separately.
 
 ## Open on Overleaf
 
@@ -12,7 +12,7 @@ The validated draft uses **IEEEtran 1.8b**, journal mode, **10 pt**, **two colum
 4. Select **Recompile**. Overleaf runs the bibliography and subsequent LaTeX passes as needed.
 5. Edit `main.tex` and `references.bib`, then recompile to review the changes.
 
-Official instructions: [uploading a project](https://docs.overleaf.com/managing-projects-and-files/uploading-a-project), [selecting a compiler](https://docs.overleaf.com/getting-started/recompiling-your-project/selecting-a-tex-live-version-and-latex-compiler), and [selecting the main document](https://docs.overleaf.com/getting-started/recompiling-your-project/the-main-document).
+Official instructions: [uploading a project](https://docs.overleaf.com/managing-projects-and-files/uploading-a-project), [selecting a compiler](https://docs.overleaf.com/getting-started/recompiling-your-project/selecting-a-tex-live-version-and-latex-compiler), and [selecting the main document](https://docs.overleaf.com/getting-started/recompiling-your-project/selecting-the-main-document).
 
 ## Build locally
 
@@ -39,24 +39,47 @@ The result is `main.pdf`. If `latexmk` is installed, this equivalent command man
 latexmk -pdf -interaction=nonstopmode -halt-on-error -file-line-error main.tex
 ```
 
+## Package the completed draft
+
+After compiling `main.pdf`, run the packager from this directory with Python 3:
+
+```sh
+python3 package_manuscript.py --out-dir /abs/path --date 2026_12_02
+```
+
+Replace `/abs/path` with the intended absolute output directory. The command creates:
+
+- `GCEV_IEEE_Manuscript_2026_12_02.pdf`
+- `GCEV_IEEE_Manuscript_2026_12_02.tex`
+- `GCEV_IEEE_LaTeX_Source_2026_12_02.zip`
+
+The script copies the compiled document, editable sources and completed-analysis outputs. It does not compile TeX or run scientific evaluations. In a repository checkout, it reads the saved-results archive from `../data`, which is `paper/data` relative to the repository root. When `../data` is absent in an unpacked standalone ZIP, it uses `supplementary_data/saved_results` instead.
+
+The [saved-results manifest](supplementary_data/SAVED_RESULTS_MANIFEST.json) identifies all **32 archived files**, their byte counts, SHA256 hashes, package paths and immutable source URLs at manuscript-data commit `f03eb30bfb4c3efcbf9651613394f87624a9fb77`. Packaging verifies each saved file against this manifest and verifies the written ZIP members against their inputs. Missing or mismatched saved files stop packaging. The command prints the output paths, byte counts and SHA256 hashes for the PDF, TEX and ZIP.
+
 ## Package contents
 
 | File or directory | Purpose |
 |---|---|
 | `main.tex` | Standalone, editable manuscript and normal compilation entry point |
-| `references.bib` | IEEE-compatible bibliography with the 27 existing citation keys |
+| `references.bib` | IEEE-compatible bibliography with 27 citation keys |
 | `figures/` | Four PDF figures used by the manuscript |
 | `IEEEtran.cls`, `IEEEtran.bst` | Unmodified upstream class and bibliography style |
 | `build.sh` | Standard pdfLaTeX/BibTeX build sequence |
+| `package_manuscript.py` | Creates the dated PDF, TEX and complete source ZIP after compilation |
 | `source_ieee.md`, `build_ieee.py` | Optional Markdown-to-LaTeX regeneration workflow |
-| `supplementary_data/` | Three full-precision CSV tables derived from completed analyses |
-| [AUTHOR_REVIEW.md](AUTHOR_REVIEW.md) | Author information, declarations and submission decisions still requiring review |
-| [VALIDATION.md](VALIDATION.md) | Compilation, content and visual-review record |
+| `supplementary_data/table_E1_*.csv`, `table_E2_*.csv`, `table_E3_*.csv` | Three full-precision tables from completed analyses |
+| `supplementary_data/saved_results/` | All 32 saved-results files included in the distributed ZIP |
+| [supplementary_data/README.md](supplementary_data/README.md) | Supplementary-data inventory and provenance |
+| [SAVED_RESULTS_MANIFEST.json](supplementary_data/SAVED_RESULTS_MANIFEST.json) | Pinned identities, byte counts and SHA256 hashes for the 32-file archive |
+| [AUTHOR_REVIEW.md](AUTHOR_REVIEW.md) | Restored author details, factual declarations still requiring input and submission decisions |
+| [REVISION_HISTORY.md](REVISION_HISTORY.md) | Changes made in the 2 December completion and earlier manuscript versions |
+| [VALIDATION.md](VALIDATION.md), [validation.json](validation.json) | Compilation, content and visual-review records |
 | [SOURCE_PROVENANCE.json](SOURCE_PROVENANCE.json) | Source identities and evidence provenance |
 | [BIBLIOGRAPHY_NOTES.md](BIBLIOGRAPHY_NOTES.md) | Verified author parsing and bibliography compatibility decisions |
 | [UPSTREAM_NOTICE.md](UPSTREAM_NOTICE.md) | Upstream copyright, license, version and checksum information |
 
-The supplementary CSVs retain full precision for the eight K562 comparison cases, selected saved synthetic contrasts, and source-utility/weight summaries. They contain completed-analysis results; they are not inputs required for typesetting.
+The three curated CSVs retain full precision for the eight K562 comparison cases, selected saved synthetic contrasts, and source-utility/weight summaries. The complete 32-file archive additionally preserves all 8,256 synthetic method rows, complete K562 summaries and contrasts, source-influence summaries, execution records and the evidence ledger. These are saved outputs of completed analyses and are not required for typesetting. The repository stores the archive once under `paper/data`; the packager places a byte-preserved copy under `supplementary_data/saved_results` in the ZIP.
 
 ## Optional regeneration from Markdown
 
@@ -71,13 +94,25 @@ sh build.sh
 
 Regeneration **replaces `main.tex`**. Incorporate any direct LaTeX changes into the regeneration workflow before running it. The conversion script does not fit models or evaluate experimental data.
 
-## Evidence scope and author review
+## Authorship and statements
 
-This package reformats and develops the interpretation of completed GCEV analyses. No experiments were rerun during manuscript preparation, and the **133 reserved K562 test cells remain unevaluated**. The negative primary findings and the distinction between predictive utility, action influence and biological validation remain part of the manuscript.
+The supplied author order has been restored: **Tshepo Gobonamang, Okaile Marumo, Mavuna Sebapalo, Pendukeni Phalaagae and Dimane Mpoeleng**. The first four authors are affiliated with Botswana School of Business Sciences, Gaborone, Botswana; Dimane Mpoeleng is affiliated with Botswana International University of Science and Technology, Palapye, Botswana. The corresponding author is **Tshepo Gobonamang**, using the supplied address **tshepog@bac.ac.bw**.
 
-The `\author{}` block is intentionally empty. Authors must supply and verify their names, affiliations, contribution statements, funding, competing interests and other required declarations using [AUTHOR_REVIEW.md](AUTHOR_REVIEW.md). The intended journal's submission requirements also require author review.
+The manuscript now includes a factual statement on secondary use of public biological data and an acknowledgment identifying ChatGPT assistance with code, saved-output checks, writing and document preparation. The byline is filled; final co-author approval has not been asserted. Funding, competing interests, individual contribution roles, the applicable institutional ethics determination, prior CIBB submission/publication status and final author approval still require accurate author-supplied information. See [AUTHOR_REVIEW.md](AUTHOR_REVIEW.md) for these remaining facts and submission decisions.
 
-The scientific evidence snapshot is [`4328d45ec196a1dc05d46a6e36dc8480810597cb`](https://github.com/TshepoGobonamang/bio-rl-grn/commit/4328d45ec196a1dc05d46a6e36dc8480810597cb). The base manuscript is [`f03eb30bfb4c3efcbf9651613394f87624a9fb77`](https://github.com/TshepoGobonamang/bio-rl-grn/commit/f03eb30bfb4c3efcbf9651613394f87624a9fb77).
+## Evidence scope and version provenance
+
+No experiments were rerun to complete this draft, and the **133 reserved K562 test cells remain unevaluated**. The negative primary findings and the distinction between predictive utility, action influence and biological validation remain part of the manuscript. Completing the scientific draft does not close the independent biological-validation gates or establish publication readiness.
+
+The three version identifiers serve different purposes:
+
+| Version | Immutable record |
+|---|---|
+| Scientific evidence snapshot | [`4328d45ec196a1dc05d46a6e36dc8480810597cb`](https://github.com/TshepoGobonamang/bio-rl-grn/commit/4328d45ec196a1dc05d46a6e36dc8480810597cb) |
+| Complete manuscript-data assembly, including the 32-file archive | [`f03eb30bfb4c3efcbf9651613394f87624a9fb77`](https://github.com/TshepoGobonamang/bio-rl-grn/tree/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data) |
+| Base IEEE manuscript for this completion | [`1101a7b8ed1aabd6385e26e8e902ef212a4820f2`](https://github.com/TshepoGobonamang/bio-rl-grn/commit/1101a7b8ed1aabd6385e26e8e902ef212a4820f2) |
+
+The [revision history](REVISION_HISTORY.md) records which editorial changes were made after the base IEEE edition. Selecting a specific journal and article category, checking its requirements and establishing the intended permanent archival release remain author decisions.
 
 ## Upstream documentation
 

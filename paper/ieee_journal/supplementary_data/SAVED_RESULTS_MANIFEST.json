@@ -1,0 +1,240 @@
+{
+  "schema_version": "1.0",
+  "title": "Complete saved-result collection for the IEEE GCEV manuscript",
+  "prepared_date": "2026-12-02",
+  "repository": "https://github.com/TshepoGobonamang/bio-rl-grn",
+  "source_commit": "f03eb30bfb4c3efcbf9651613394f87624a9fb77",
+  "source_directory": "paper/data",
+  "scientific_evidence_snapshot": "4328d45ec196a1dc05d46a6e36dc8480810597cb",
+  "file_count": 32,
+  "total_bytes": 3150687,
+  "verification": "Every current repository file was byte-compared with git show at source_commit before this manifest was written.",
+  "archive_layout": "Files are inserted directly at archive_path; no saved_results copy is created in the IEEE repository directory.",
+  "scope": "Completed-analysis metric CSVs, summaries and provenance JSON only. No raw expression, raw assay payload, individual reserved-test observation, model fit, hypothesis test or new outcome evaluation.",
+  "files": [
+    {
+      "repo_path": "paper/data/S32_mechanism/all_method_metrics.csv",
+      "archive_path": "supplementary_data/saved_results/S32_mechanism/all_method_metrics.csv",
+      "sha256": "3fa98a1179b3a5ac9e12af0f5f95d24ececb8c5bc66777038bf2737813ee30ef",
+      "bytes": 754780,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/S32_mechanism/all_method_metrics.csv"
+    },
+    {
+      "repo_path": "paper/data/S32_mechanism/execution_ledger.json",
+      "archive_path": "supplementary_data/saved_results/S32_mechanism/execution_ledger.json",
+      "sha256": "f59353c6f0ed029ed26b08df4314f3c7bde123391bdb51f99e2346b19088b37c",
+      "bytes": 55613,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/S32_mechanism/execution_ledger.json"
+    },
+    {
+      "repo_path": "paper/data/S32_mechanism/mechanism_decision.json",
+      "archive_path": "supplementary_data/saved_results/S32_mechanism/mechanism_decision.json",
+      "sha256": "019a1860d72eb39e052c5584f64e522b7a948ac625063c724ebeac7d48fe1bfb",
+      "bytes": 1229,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/S32_mechanism/mechanism_decision.json"
+    },
+    {
+      "repo_path": "paper/data/S32_mechanism/per_condition_source_decisions.csv",
+      "archive_path": "supplementary_data/saved_results/S32_mechanism/per_condition_source_decisions.csv",
+      "sha256": "a6b18346c96e9212fd2af4b5559975d6e9cf06d12adec3cb730b07fec2b76cb9",
+      "bytes": 31602,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/S32_mechanism/per_condition_source_decisions.csv"
+    },
+    {
+      "repo_path": "paper/data/S32_mechanism/per_dag_mechanism_comparisons.csv",
+      "archive_path": "supplementary_data/saved_results/S32_mechanism/per_dag_mechanism_comparisons.csv",
+      "sha256": "b67fe5f6a97277c4318722e6a567ba7d89573196124a3bdb13d81b12ae0dedc6",
+      "bytes": 112958,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/S32_mechanism/per_dag_mechanism_comparisons.csv"
+    },
+    {
+      "repo_path": "paper/data/S32_parent/all_method_metrics.csv",
+      "archive_path": "supplementary_data/saved_results/S32_parent/all_method_metrics.csv",
+      "sha256": "21a705bd1f6b7a343aa9c71ca1f97926b82af9c6e47e3f88c21a00aff58aa819",
+      "bytes": 898267,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/S32_parent/all_method_metrics.csv"
+    },
+    {
+      "repo_path": "paper/data/S32_parent/execution_ledger.json",
+      "archive_path": "supplementary_data/saved_results/S32_parent/execution_ledger.json",
+      "sha256": "81019dad442a4f8f2d32cca413ec125629d63b0bbda3f9aca0c94d3d35fbf954",
+      "bytes": 55470,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/S32_parent/execution_ledger.json"
+    },
+    {
+      "repo_path": "paper/data/S32_parent/parent_state_decision.json",
+      "archive_path": "supplementary_data/saved_results/S32_parent/parent_state_decision.json",
+      "sha256": "e659b11620677eb0efb3c34910c73f5b1e769329a8a19df1e1e714230bf2a5ce",
+      "bytes": 2329,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/S32_parent/parent_state_decision.json"
+    },
+    {
+      "repo_path": "paper/data/S32_parent/per_condition_source_decisions.csv",
+      "archive_path": "supplementary_data/saved_results/S32_parent/per_condition_source_decisions.csv",
+      "sha256": "a7ea847ba6c5bdce59ba546f983a61701acd47269023045b5c067df6ed690b3d",
+      "bytes": 58579,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/S32_parent/per_condition_source_decisions.csv"
+    },
+    {
+      "repo_path": "paper/data/S32_parent/per_dag_mechanism_comparisons.csv",
+      "archive_path": "supplementary_data/saved_results/S32_parent/per_dag_mechanism_comparisons.csv",
+      "sha256": "3ff5f54fc5be68a1374fb01efb06b15776913d8ffb702d212244408d6fcf0651",
+      "bytes": 149069,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/S32_parent/per_dag_mechanism_comparisons.csv"
+    },
+    {
+      "repo_path": "paper/data/S32_parent/per_dag_parent_effects.csv",
+      "archive_path": "supplementary_data/saved_results/S32_parent/per_dag_parent_effects.csv",
+      "sha256": "4bdf93c7aa775ee4e68e2798e57cbba9d2f0703b45f183ec8dec8956418cd05b",
+      "bytes": 4647,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/S32_parent/per_dag_parent_effects.csv"
+    },
+    {
+      "repo_path": "paper/data/S48/method_means.csv",
+      "archive_path": "supplementary_data/saved_results/S48/method_means.csv",
+      "sha256": "bf329bb58a69577ff69be180f5b51bdfbb58b18a270056d9f593faa8dcedd590",
+      "bytes": 3528,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/S48/method_means.csv"
+    },
+    {
+      "repo_path": "paper/data/S48/network_bootstrap_95.csv",
+      "archive_path": "supplementary_data/saved_results/S48/network_bootstrap_95.csv",
+      "sha256": "7aeb86494a28cb1bb23a245a865b5893dee9fad6f5f8818c41589120d0dc7adf",
+      "bytes": 2663,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/S48/network_bootstrap_95.csv"
+    },
+    {
+      "repo_path": "paper/data/S48/network_execution_ledger.json",
+      "archive_path": "supplementary_data/saved_results/S48/network_execution_ledger.json",
+      "sha256": "7bcc41cda81e22a938e4f5d853ed70e5c1c678de8a42399a5764ecbf7bd4bb0b",
+      "bytes": 50011,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/S48/network_execution_ledger.json"
+    },
+    {
+      "repo_path": "paper/data/S48/paired_network_effects.csv",
+      "archive_path": "supplementary_data/saved_results/S48/paired_network_effects.csv",
+      "sha256": "5f94f8859bacdb0d9bb485b3af9ee4320c13dc1befb171c1acd7a384ccc215dd",
+      "bytes": 115079,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/S48/paired_network_effects.csv"
+    },
+    {
+      "repo_path": "paper/data/S48/per_network_method_metrics.csv",
+      "archive_path": "supplementary_data/saved_results/S48/per_network_method_metrics.csv",
+      "sha256": "8b851b3987014fdab26f9508e93d091fe460d84be1bdffd1d73b6c6b48b0ca9c",
+      "bytes": 685737,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/S48/per_network_method_metrics.csv"
+    },
+    {
+      "repo_path": "paper/data/S48/primary_decision.json",
+      "archive_path": "supplementary_data/saved_results/S48/primary_decision.json",
+      "sha256": "a27960e088475cb2a67aa302d9e04bc9496bee4ca5ef604e789fea49fe217c52",
+      "bytes": 1029,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/S48/primary_decision.json"
+    },
+    {
+      "repo_path": "paper/data/evidence_ledger.json",
+      "archive_path": "supplementary_data/saved_results/evidence_ledger.json",
+      "sha256": "ad1ca71d9292a6b38a5517b8e6122f2308c462d616df7b8be4573e5b2ba9422e",
+      "bytes": 79459,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/evidence_ledger.json"
+    },
+    {
+      "repo_path": "paper/data/k562_all24_contrasts.csv",
+      "archive_path": "supplementary_data/saved_results/k562_all24_contrasts.csv",
+      "sha256": "e9b1639bb547a7f8851e23d5798015f0262b8c56319078cc1a022adbb426a281",
+      "bytes": 4040,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/k562_all24_contrasts.csv"
+    },
+    {
+      "repo_path": "paper/data/k562_all56_summary.csv",
+      "archive_path": "supplementary_data/saved_results/k562_all56_summary.csv",
+      "sha256": "d3e2f8b8d7927f20b6a2710e3ff3d5c4252647289222c4182e632ab50292ac9f",
+      "bytes": 7237,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/k562_all56_summary.csv"
+    },
+    {
+      "repo_path": "paper/data/k562_primary_contrasts.csv",
+      "archive_path": "supplementary_data/saved_results/k562_primary_contrasts.csv",
+      "sha256": "3247c68f8a0837034eb8e90c82723c13da88489057575158e366e579be1a2713",
+      "bytes": 744,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/k562_primary_contrasts.csv"
+    },
+    {
+      "repo_path": "paper/data/k562_primary_summary.csv",
+      "archive_path": "supplementary_data/saved_results/k562_primary_summary.csv",
+      "sha256": "992c89470465355a485f1f426505bb55eaab1fc65c53bafab2da387d9c18a4c2",
+      "bytes": 1098,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/k562_primary_summary.csv"
+    },
+    {
+      "repo_path": "paper/data/recovered_metrics_manifest.json",
+      "archive_path": "supplementary_data/saved_results/recovered_metrics_manifest.json",
+      "sha256": "483e7b60981555321df39e94201fb8e9f5ff91dcfe296e3ee1a4999110779542",
+      "bytes": 5608,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/recovered_metrics_manifest.json"
+    },
+    {
+      "repo_path": "paper/data/source_influence_all42.csv",
+      "archive_path": "supplementary_data/saved_results/source_influence_all42.csv",
+      "sha256": "989d8bc573e1216d6a1bdc54454c9a6a5ab9b9b34c2f9ed896e8478df4ec6092",
+      "bytes": 4982,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/source_influence_all42.csv"
+    },
+    {
+      "repo_path": "paper/data/source_influence_primary.csv",
+      "archive_path": "supplementary_data/saved_results/source_influence_primary.csv",
+      "sha256": "641ca868085ee7990f5538efc2f91e6f8074b97e4b9bc8f46ffeca14cdbf9489",
+      "bytes": 1071,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/source_influence_primary.csv"
+    },
+    {
+      "repo_path": "paper/data/supplement_all_synthetic_metrics_by_mechanism.csv",
+      "archive_path": "supplementary_data/saved_results/supplement_all_synthetic_metrics_by_mechanism.csv",
+      "sha256": "9bb3bb4b6f11aacc493e65db60e61a5285b9d888914ddb9e14072025d10fdf7f",
+      "bytes": 44937,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/supplement_all_synthetic_metrics_by_mechanism.csv"
+    },
+    {
+      "repo_path": "paper/data/supplement_all_synthetic_metrics_dag_averaged.csv",
+      "archive_path": "supplementary_data/saved_results/supplement_all_synthetic_metrics_dag_averaged.csv",
+      "sha256": "6cff29112c6b4a93d4468dff96f615c8e7c80924d7f641cc386f588655c02fd6",
+      "bytes": 11876,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/supplement_all_synthetic_metrics_dag_averaged.csv"
+    },
+    {
+      "repo_path": "paper/data/supplement_synthetic_shared_training_cost.csv",
+      "archive_path": "supplementary_data/saved_results/supplement_synthetic_shared_training_cost.csv",
+      "sha256": "b4e4c49db2525ac96a246a07297caf6ae1494e6f6d261cfae693d570162ca2cb",
+      "bytes": 1228,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/supplement_synthetic_shared_training_cost.csv"
+    },
+    {
+      "repo_path": "paper/data/synthetic_method_means.csv",
+      "archive_path": "supplementary_data/saved_results/synthetic_method_means.csv",
+      "sha256": "bf329bb58a69577ff69be180f5b51bdfbb58b18a270056d9f593faa8dcedd590",
+      "bytes": 3528,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/synthetic_method_means.csv"
+    },
+    {
+      "repo_path": "paper/data/synthetic_primary_and_stress_effects.csv",
+      "archive_path": "supplementary_data/saved_results/synthetic_primary_and_stress_effects.csv",
+      "sha256": "c585e6364d53ef3ac5d00a5c36617b1b640ff5587988cb36349ebc9e72f861d3",
+      "bytes": 182,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/synthetic_primary_and_stress_effects.csv"
+    },
+    {
+      "repo_path": "paper/data/synthetic_primary_exact.csv",
+      "archive_path": "supplementary_data/saved_results/synthetic_primary_exact.csv",
+      "sha256": "cdd136b8d728156c2ef37d0909000789d14ab4c62b75a55bcd01f12099f8195b",
+      "bytes": 622,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/synthetic_primary_exact.csv"
+    },
+    {
+      "repo_path": "paper/data/table_synthetic_48_all11_complete_endpoints.csv",
+      "archive_path": "supplementary_data/saved_results/table_synthetic_48_all11_complete_endpoints.csv",
+      "sha256": "566c5656c2453db77647d0eea60afe721be0e43cbc53550662a93ffef2337297",
+      "bytes": 1485,
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/table_synthetic_48_all11_complete_endpoints.csv"
+    }
+  ]
+}
