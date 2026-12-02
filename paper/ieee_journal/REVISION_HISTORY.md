@@ -1,5 +1,13 @@
 # Manuscript revision history
 
+## 2 December 2026 — verified citation delivery
+
+The author reported a PDF that appeared to retain only 27 references. The uploaded copy was unavailable for inspection. Auditing the existing artifacts established that the earlier 19-page, 27-reference edition and the expanded 22-page, 70-reference edition used identical output basenames. This identifies delivery ambiguity without establishing which copy the author opened.
+
+The current manuscript already contains 70 unique actual in-text citations, matching all 70 BibTeX records, auxiliary citation keys, rendered bibliography items and resolved numeric labels. The bibliography prints [1]–[70] on pages 19–22. No additional citation, forced `nocite` entry or scientific text change was needed.
+
+The new delivery names include `70refs_verified`. The source ZIP now contains the exact verified review PDF, a 70-row citation map and a machine-readable citation receipt. The build checks the citation chain after the final LaTeX pass, and packaging requires a current successful receipt. A controlled 27-item bibliography mismatch was correctly rejected. All manuscript typesetting inputs and scientific results are unchanged from reference-expansion commit `ffa89a0f6ff8ceb57f6a9f93bc6111c4548e1948`.
+
 ## 2 December 2026 — reference expansion to 70
 
 The author requested at least 60 references. The bibliography now contains 70 actually cited entries: the original 27 plus 43 verified published additions. Coverage adds 15 GRN-method and representation papers, 15 biological-evidence and validation sources, and 13 evaluation/uncertainty/attribution papers. All 64 DOIs are printed; publisher URLs identify entries without DOIs. No preprint was added and no unused entry was forced into the bibliography.

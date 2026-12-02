@@ -2,8 +2,8 @@
   "validated_date": "2026-12-02",
   "manuscript_title": "A Controlled Evaluation of Graph Conditioned Evidence Weighting for Gene Regulatory Network Inference",
   "pdf": {
-    "delivered_filename": "GCEV_IEEE_Manuscript_2026_12_02.pdf",
-    "sha256": "b66bc1ec675963cba747b49559f8d48dfdea634444ed8ada3847c088e9866f9f",
+    "delivered_filename": "GCEV_IEEE_Manuscript_70refs_verified_2026_12_02.pdf",
+    "sha256": "46db0d4472589ad6d7a0605bf7919899228bcd365e1a8b7380be0d51507ee782",
     "bytes": 478126,
     "pages": 22,
     "page_size_pdf_points": [
@@ -45,7 +45,8 @@
       "pdflatex",
       "bibtex",
       "pdflatex",
-      "pdflatex"
+      "pdflatex",
+      "python3 verify_references.py --minimum 60 --output CITATION_CHECK.json"
     ],
     "shell_escape": false,
     "overfull_boxes": 0,
@@ -100,7 +101,9 @@
         22
       ]
     },
-    "notes": "All pages reviewed individually. Ordinary URL continuation and a harmless hyphenated subsection heading remain legible."
+    "notes": "All pages reviewed individually. Ordinary URL continuation and a harmless hyphenated subsection heading remain legible.",
+    "reissued_pdf_all_pages_text_and_pixels_match_reviewed_edition": true,
+    "reissued_pdf_final_page_inspected_with_poppler": true
   },
   "numerical_checks": [
     {
@@ -127,22 +130,29 @@
     "four_vector_figures_unchanged": true,
     "original_evidence_ledger_entries": 94,
     "source_package_inputs_sha256": {
+      "CITATION_CHECK.json": "1d5f6d7d55b96dba211df9365968630122152f7ed461cae62f9785f6bea312d1",
+      "CITATION_MAP.csv": "d84b65b80f64f338aa3049017124508b15d89e34ea51533a6ddb97a5d2c3e9f8",
+      "README.md": "513d3487d8a4a34e1a8d857100f7b71f75ebb03ce4da171621e994870ce9a47a",
       "REFERENCE_AUDIT.json": "3d958ad61fdc2b4bd452f180015f53bf653fba38973aa629dbdac951a3bd2cb8",
       "REFERENCE_AUDIT.md": "48b7de2817ce0dcb0cf80d89821b841fd44623dc0c7f788e93b612e9a760c8d1",
+      "REVISION_HISTORY.md": "c122fadc7a543105c5c1fe3b2c162ab3d2aece34ea277c5b564dc885fa07e749",
+      "VALIDATION.md": "6f6213160fc587d22f46b494ce026eacd9ed8602382351670809beb479fa79a9",
+      "build.sh": "813d2706ac3361e094ed73cea42170b2a324a4a70ce6877a4e66d971937186b5",
       "build_ieee.py": "d315e5b3d241422b7e2c08768ec7cb247c52be4b5ef99256424e31bbc9fd684a",
       "figures/F01_design.pdf": "59fe6f559ce039accc6a072ef5504db169f32f31ab395d9239fe1161b4c5ee8c",
       "figures/F02_synthetic_evaluation.pdf": "d892f2cff63b91f8bbb0c0748b345b864500f9c49f367c99d3cf3fc3c90c5153",
       "figures/F03_k562_prediction.pdf": "b263030d884f608c90bf4bb27a483b596777cc623ee23199bd876d3628bc2e06",
       "figures/F04_source_influence.pdf": "95eaf5a32a36cd7a6a2a73a0e382ede4327a82d1bfb996c1cba556f2687b6084",
       "main.tex": "5c168b6724189b63ff81b4a2fb1d0c0178048220c2bc5275ed26fb763701f29c",
-      "package_manuscript.py": "59dd55d9be661d7c5d543d651427126bcfb40e905d2c63e80b0aa638c8fb4540",
+      "package_manuscript.py": "f2497955133e30d7f35343c2fdefa13260140b9438d83bcf89d7f627e4291742",
       "references.bib": "cebc59b56460941dcfbf193a786ec8d8d66768a31e409850c0bd501446e5a461",
       "source_ieee.md": "81d5e73ffbae89b61b43a5b7da4542b65655cf8b39b367a3aa4feed2890f1a90",
       "supplementary_data/README.md": "1e271e7c6de6011a9aa394389a4caf8c38c0e6b6ad808e917999fc2134228cde",
       "supplementary_data/SAVED_RESULTS_MANIFEST.json": "8df8991923ce5d035730211e00651f3887c5688979deb4113f269e0f87bba765",
       "supplementary_data/table_E1_k562_eight_case_results_full_precision.csv": "2133f624c76599edfe48ed23de645ecb28a3479b464d1de7cb5061a16dd44ca2",
       "supplementary_data/table_E2_synthetic_secondary_contrasts_full_precision.csv": "d565eea70c0ae8302e6716cc99816652bdb2fbc448a43be31da66111330fba88",
-      "supplementary_data/table_E3_source_utility_and_weights_full_precision.csv": "3bd31ee342f706d6d2e589cdce239de8ad1087c7333fd149fa4888aa90a1244e"
+      "supplementary_data/table_E3_source_utility_and_weights_full_precision.csv": "3bd31ee342f706d6d2e589cdce239de8ad1087c7333fd149fa4888aa90a1244e",
+      "verify_references.py": "fe569900fe901c662f84b4fc012a427f075915560248becc34fc4d5115276702"
     },
     "all_eleven_table_environments_unchanged_from_previous_ieee_edition": true,
     "all_six_decimal_numerical_values_unchanged_from_previous_ieee_edition": true,
@@ -150,7 +160,8 @@
     "complete_saved_archive_files": 32,
     "complete_saved_archive_matches_pinned_git_commit": true,
     "original_27_bibliography_entries_unchanged": true,
-    "full_results_section_unchanged": true
+    "full_results_section_unchanged": true,
+    "typesetting_inputs_unchanged_from_reference_expansion_commit": "ffa89a0f6ff8ceb57f6a9f93bc6111c4548e1948"
   },
   "upstream": {
     "IEEEtran.cls": "da751920a317ed318b7b5cd7fa585a6cc7d28502d457856382e9be24b10a3bd7",
@@ -163,10 +174,21 @@
     "pages": 22,
     "all_pages_text_identical": true,
     "all_pages_pixels_identical_at_150_dpi": true,
+    "pixel_comparison_renderer": "PyMuPDF",
     "compile_entry_point": "sh build.sh",
     "source_archive_contains_build_auxiliaries": false,
     "source_archive_contains_main_pdf": false,
-    "complete_saved_results_archive_files": 32
+    "source_archive_contains_verified_review_pdf": true,
+    "complete_saved_results_archive_files": 32,
+    "citation_guard_status": "passed",
+    "actual_pdf_reference_labels": 70,
+    "named_citation_destinations": 70,
+    "bibliography_pages": [
+      19,
+      20,
+      21,
+      22
+    ]
   },
   "bibliography_checks": {
     "entries": 70,
@@ -180,6 +202,22 @@
     "all_new_records_verified_against_primary_sources": true,
     "new_preprints": 0,
     "all_three_thematic_claim_reviews": "pass",
-    "audit": "REFERENCE_AUDIT.json"
+    "audit": "REFERENCE_AUDIT.json",
+    "rendered_bibitems": 70,
+    "resolved_labels": 70,
+    "pdf_named_citation_destinations": 70,
+    "printed_numeric_range": [
+      1,
+      70
+    ],
+    "bibliography_pdf_pages": [
+      19,
+      20,
+      21,
+      22
+    ],
+    "citation_guard_receipt": "CITATION_CHECK.json",
+    "complete_citation_map": "CITATION_MAP.csv",
+    "controlled_27_item_mismatch_rejected": true
   }
 }

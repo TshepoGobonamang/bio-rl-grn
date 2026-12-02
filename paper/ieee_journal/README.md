@@ -2,9 +2,11 @@
 
 This package contains the completed scientific draft of **A Controlled Evaluation of Graph Conditioned Evidence Weighting for Gene Regulatory Network Inference**, prepared for author review on **2 December 2026**. Open and edit `main.tex` to revise the manuscript. The package builds with standard pdfLaTeX and BibTeX tools, including on Overleaf.
 
-The validated draft uses **IEEEtran 1.8b**, journal mode, **10 pt**, **two columns** and **US Letter** paper. Its separate review PDF has **22 pages**, **4 figures**, **11 tables** (8 main-text and 3 appendix tables), **2 numbered algorithm descriptions**, **17 displayed equations**, **70 references** and **64 DOIs**. The abstract contains **247 words**. All 22 pages have passed visual review, and the final build has no unresolved citations, unresolved cross-references or overfull boxes. The source ZIP includes the four figure PDFs as inputs and the complete saved-results archive; the compiled manuscript PDF is delivered separately.
+The validated draft uses **IEEEtran 1.8b**, journal mode, **10 pt**, **two columns** and **US Letter** paper. Its review PDF has **22 pages**, **4 figures**, **11 tables** (8 main-text and 3 appendix tables), **2 numbered algorithm descriptions**, **17 displayed equations**, **70 references** and **64 DOIs**. The abstract contains **247 words**. All 22 pages have passed visual review, and the final build has no unresolved citations, unresolved cross-references or overfull boxes. The source ZIP includes the exact verified review PDF, the four figure PDFs as inputs and the complete saved-results archive. The review PDF is also delivered separately.
 
 The bibliography was expanded from 27 to 70 references on 2 December 2026. All 43 additions are verified published works and are cited in the text. The [reference audit](REFERENCE_AUDIT.md) documents their purpose and metadata; the [machine-readable audit](REFERENCE_AUDIT.json) records verification URLs and actual citation locations.
+
+**Verified edition:** open `GCEV_IEEE_Manuscript_70refs_verified_2026_12_02.pdf`. Its bibliography runs from **[1] to [70] on pages 19–22**, ending at [70] on page 22. Earlier 27-reference and expanded 70-reference deliveries shared a basename; this edition uses a distinct name. [CITATION_MAP.csv](CITATION_MAP.csv) maps all 70 reference numbers to citation keys, titles, citation sections and bibliography pages. [CITATION_CHECK.json](CITATION_CHECK.json) records the successful source/build checks and exact file hashes.
 
 ## Open on Overleaf
 
@@ -18,7 +20,7 @@ Official instructions: [uploading a project](https://docs.overleaf.com/managing-
 
 ## Build locally
 
-Use a standard TeX Live or MiKTeX installation with pdfLaTeX, BibTeX and the packages loaded by `main.tex`: `fontenc`, `inputenc`, `amsmath`, `amssymb`, `graphicx`, `booktabs`, `array`, `tabularx`, `cite`, `courier`, `xurl` and `hyperref`. The IEEE class and bibliography style are included.
+Use Python 3 and a standard TeX Live or MiKTeX installation with pdfLaTeX, BibTeX and the packages loaded by `main.tex`: `fontenc`, `inputenc`, `amsmath`, `amssymb`, `graphicx`, `booktabs`, `array`, `tabularx`, `cite`, `courier`, `xurl` and `hyperref`. The IEEE class and bibliography style are included. The citation verifier uses Python's standard library only.
 
 From this directory, run:
 
@@ -33,13 +35,17 @@ pdflatex -interaction=nonstopmode -halt-on-error -file-line-error main.tex
 bibtex main
 pdflatex -interaction=nonstopmode -halt-on-error -file-line-error main.tex
 pdflatex -interaction=nonstopmode -halt-on-error -file-line-error main.tex
+python3 verify_references.py --minimum 60 --output CITATION_CHECK.json
 ```
 
 The result is `main.pdf`. If `latexmk` is installed, this equivalent command manages the required passes automatically:
 
 ```sh
 latexmk -pdf -interaction=nonstopmode -halt-on-error -file-line-error main.tex
+python3 verify_references.py --minimum 60 --output CITATION_CHECK.json
 ```
+
+Verification requires at least 60 actual citations and equality between the BibTeX, in-text, auxiliary and rendered bibliography key sets. It rejects missing or duplicate entries, nonconsecutive reference labels and forced `nocite` entries. The current edition passes with 70 entries in every set. Overleaf's ordinary compilation does not run this Python check; the supplied receipt documents the delivered edition, and the local command can be rerun after edits.
 
 ## Package the completed draft
 
@@ -51,11 +57,11 @@ python3 package_manuscript.py --out-dir /abs/path --date 2026_12_02
 
 Replace `/abs/path` with the intended absolute output directory. The command creates:
 
-- `GCEV_IEEE_Manuscript_2026_12_02.pdf`
-- `GCEV_IEEE_Manuscript_2026_12_02.tex`
-- `GCEV_IEEE_LaTeX_Source_2026_12_02.zip`
+- `GCEV_IEEE_Manuscript_70refs_verified_2026_12_02.pdf`
+- `GCEV_IEEE_Manuscript_70refs_verified_2026_12_02.tex`
+- `GCEV_IEEE_LaTeX_Source_70refs_verified_2026_12_02.zip`
 
-The script copies the compiled document, editable sources and completed-analysis outputs. It does not compile TeX or run scientific evaluations. In a repository checkout, it reads the saved-results archive from `../data`, which is `paper/data` relative to the repository root. When `../data` is absent in an unpacked standalone ZIP, it uses `supplementary_data/saved_results` instead.
+The script verifies that the citation receipt matches the current source and build files, checks the citation map's keys and reference numbers, and copies the compiled document, editable sources and completed-analysis outputs. The verified reference count is included in each filename. The exact review PDF is also included inside the ZIP. The script does not compile TeX or run scientific evaluations. In a repository checkout, it reads the saved-results archive from `../data`, which is `paper/data` relative to the repository root. When `../data` is absent in an unpacked standalone ZIP, it uses `supplementary_data/saved_results` instead. After changing the references, update the citation map and run the build again before packaging.
 
 The [saved-results manifest](supplementary_data/SAVED_RESULTS_MANIFEST.json) identifies all **32 archived files**, their byte counts, SHA256 hashes, package paths and immutable source URLs at manuscript-data commit `f03eb30bfb4c3efcbf9651613394f87624a9fb77`. Packaging verifies each saved file against this manifest and verifies the written ZIP members against their inputs. Missing or mismatched saved files stop packaging. The command prints the output paths, byte counts and SHA256 hashes for the PDF, TEX and ZIP.
 
@@ -67,7 +73,10 @@ The [saved-results manifest](supplementary_data/SAVED_RESULTS_MANIFEST.json) ide
 | `references.bib` | IEEE-compatible bibliography with 70 cited reference keys |
 | `figures/` | Four PDF figures used by the manuscript |
 | `IEEEtran.cls`, `IEEEtran.bst` | Unmodified upstream class and bibliography style |
-| `build.sh` | Standard pdfLaTeX/BibTeX build sequence |
+| `build.sh` | Standard pdfLaTeX/BibTeX build sequence followed by citation verification |
+| `verify_references.py`, `CITATION_CHECK.json` | Citation verification and the delivered build's count/hash receipt |
+| `CITATION_MAP.csv` | All 70 numbered references with actual citation sections and bibliography pages |
+| `GCEV_IEEE_Manuscript_70refs_verified_2026_12_02.pdf` | The verified 22-page review PDF, included inside the ZIP |
 | `package_manuscript.py` | Creates the dated PDF, TEX and complete source ZIP after compilation |
 | `source_ieee.md`, `build_ieee.py` | Optional Markdown-to-LaTeX regeneration workflow |
 | `supplementary_data/table_E1_*.csv`, `table_E2_*.csv`, `table_E3_*.csv` | Three full-precision tables from completed analyses |
@@ -86,7 +95,7 @@ The three curated CSVs retain full precision for the eight K562 comparison cases
 
 ## Optional regeneration from Markdown
 
-Normal compilation uses the supplied `main.tex` directly and does not require Python or Pandoc.
+TeX compilation uses the supplied `main.tex` directly and does not require Pandoc. The complete `build.sh` workflow also uses Python 3 for citation verification.
 
 For a Markdown-based editing workflow, install Python 3 and Pandoc, edit `source_ieee.md`, then run:
 

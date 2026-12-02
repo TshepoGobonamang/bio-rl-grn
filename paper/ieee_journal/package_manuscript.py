@@ -9,8 +9,10 @@ Run build.sh first, then run this script with an explicit output directory.
 from __future__ import annotations
 
 import argparse
+import csv
 from datetime import datetime
 import hashlib
+import io
 import json
 import os
 from pathlib import Path, PurePosixPath
@@ -19,6 +21,8 @@ import stat
 import sys
 import tempfile
 import zipfile
+
+from verify_references import verify_directory
 
 
 HERE = Path(__file__).resolve().parent
@@ -35,6 +39,9 @@ ROOT_INPUTS = (
     "source_ieee.md",
     "build.sh",
     "package_manuscript.py",
+    "verify_references.py",
+    "CITATION_CHECK.json",
+    "CITATION_MAP.csv",
     "IEEEtran.cls",
     "IEEEtran.bst",
     "validation.json",
@@ -172,6 +179,28 @@ def collect_archive_inputs() -> tuple[dict[str, bytes], str]:
     return payloads, mode
 
 
+def verify_citation_build() -> dict:
+    """Require a current successful build receipt and a complete citation map."""
+    observed = verify_directory(HERE, minimum=60)
+    if observed["status"] != "passed":
+        raise PackagingError("Citation verification failed: " + "; ".join(observed["errors"]))
+    try:
+        recorded = json.loads(read_local_input(HERE, "CITATION_CHECK.json"))
+    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+        raise PackagingError("CITATION_CHECK.json is not valid JSON; run sh build.sh") from exc
+    if recorded != observed:
+        raise PackagingError("Citation receipt differs from the current build; run sh build.sh")
+    rows = list(csv.DictReader(io.StringIO(read_local_input(HERE, "CITATION_MAP.csv").decode("utf-8"))))
+    labels = dict(re.findall(r"\\bibcite\s*\{([^{}]+)\}\s*\{([^{}]+)\}",
+                             read_local_input(HERE, "main.aux").decode("utf-8")))
+    if (len(rows) != observed["expected_count"]
+            or len({row.get("citation_key") for row in rows}) != len(rows)
+            or any(labels.get(row.get("citation_key")) != row.get("reference_number")
+                   or not row.get("cited_in_sections") for row in rows)):
+        raise PackagingError("CITATION_MAP.csv does not match the current cited references")
+    return observed
+
+
 def write_deterministic_zip(path: Path, payloads: dict[str, bytes], date: datetime) -> None:
     timestamp = (date.year, date.month, date.day, 0, 0, 0)
     with zipfile.ZipFile(path, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as archive:
@@ -209,17 +238,22 @@ def main() -> int:
     parser.add_argument("--date", default="2026_12_02", type=parse_date, help="Output date as YYYY_MM_DD (default: 2026_12_02)")
     args = parser.parse_args()
     try:
+        citations = verify_citation_build()
         payloads, saved_mode = collect_archive_inputs()
         pdf = read_local_input(HERE, "main.pdf")
         if not pdf.startswith(b"%PDF-"):
             raise PackagingError("main.pdf is not a compiled PDF; run sh build.sh first")
         date_text = args.date.strftime("%Y_%m_%d")
-        manuscript_stem = f"GCEV_IEEE_Manuscript_{date_text}"
+        edition = f"{citations['expected_count']}refs_verified_{date_text}"
+        manuscript_stem = f"GCEV_IEEE_Manuscript_{edition}"
         filenames = [
             manuscript_stem + ".pdf",
             manuscript_stem + ".tex",
-            f"GCEV_IEEE_LaTeX_Source_{date_text}.zip",
+            f"GCEV_IEEE_LaTeX_Source_{edition}.zip",
         ]
+        # Include the exact verified review PDF, with a distinct filename from
+        # main.pdf so a clean source build still creates its own output.
+        payloads[filenames[0]] = pdf
         output_dir = args.out_dir.expanduser().resolve()
         output_dir.mkdir(parents=True, exist_ok=True)
         with tempfile.TemporaryDirectory(prefix="gcev_package_", dir=output_dir) as temporary:
@@ -236,6 +270,8 @@ def main() -> int:
                 os.replace(stage / filename, output_dir / filename)
         print(json.dumps({
             "date": date_text,
+            "verified_references": citations["expected_count"],
+            "compiled_pdf_in_zip": filenames[0],
             "archive_members": len(payloads),
             "saved_results_files": SAVED_FILE_COUNT,
             "saved_results_source": saved_mode,
