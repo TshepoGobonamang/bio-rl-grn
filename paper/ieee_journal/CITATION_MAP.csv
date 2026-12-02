@@ -1,0 +1,71 @@
+reference_number,citation_key,title,year,doi,cited_in_sections,bibliography_pdf_page
+1,beeline,Benchmarking algorithms for gene regulatory network inference from single-cell transcriptomic data,2020,10.1038/s41592-019-0690-6,"Introduction; Benchmark design, selection and uncertainty",19
+2,scenic,SCENIC: Single-cell regulatory network inference and clustering,2017,10.1038/nmeth.4463,Introduction; Multimodal evidence and adaptive prior integration,19
+3,scenicplus,SCENIC+: Single-cell multiomic inference of enhancers and gene regulatory networks,2023,10.1038/s41592-023-01938-4,Introduction; Multimodal evidence and adaptive prior integration,19
+4,celloracle,Dissecting cell identity via network inference and in silico gene perturbation,2023,10.1038/s41586-022-05688-9,Introduction; Multimodal evidence and adaptive prior integration,19
+5,encode,Expanded encyclopaedias of DNA elements in the human and mouse genomes,2020,10.1038/s41586-020-2493-4,Introduction; K562 cohort and biological evidence representations,19
+6,integration2024,Optimizing data integration improves gene regulatory network inference in Arabidopsis thaliana,2024,10.1093/bioinformatics/btae415,Introduction; Multimodal evidence and adaptive prior integration,19
+7,genes2reg,Genes2Reg: Constructing a biologically-faithful gene coupling prior via deep adaptive fusion of heterogeneous knowledge sources,2026,10.1186/s12859-026-06655-1,Introduction; Multimodal evidence and adaptive prior integration,19
+8,genie3,Inferring regulatory networks from expression data using tree-based methods,2010,10.1371/journal.pone.0012776,Expression based and temporal network inference,19
+9,grnboost2,GRNBoost2 and Arboreto: Efficient and scalable inference of gene regulatory networks,2019,10.1093/bioinformatics/bty916,Expression based and temporal network inference,19
+10,pidc,Gene regulatory network inference from single-cell data using multivariate information measures,2017,10.1016/j.cels.2017.08.014,Expression based and temporal network inference,19
+11,aracne,ARACNE: An Algorithm for the Reconstruction of Gene Regulatory Networks in a Mammalian Cellular Context,2006,10.1186/1471-2105-7-s1-s7,Expression based and temporal network inference,20
+12,clr,Large-Scale Mapping and Validation of Escherichia coli Transcriptional Regulation from a Compendium of Expression Profiles,2007,10.1371/journal.pbio.0050008,Expression based and temporal network inference,20
+13,tigress,TIGRESS: Trustful Inference of Gene REgulation using Stability Selection,2012,10.1186/1752-0509-6-145,Expression based and temporal network inference,20
+14,scode,SCODE: an efficient regulatory network inference algorithm from single-cell RNA-Seq during differentiation,2017,10.1093/bioinformatics/btx194,Expression based and temporal network inference,20
+15,grisli,Gene regulation inference from single-cell RNA-seq data with linear differential equations and velocity inference,2020,10.1093/bioinformatics/btaa576,Expression based and temporal network inference,20
+16,sincerities,SINCERITIES: inferring gene regulatory networks from time-stamped single cell transcriptional expression profiles,2018,10.1093/bioinformatics/btx575,Expression based and temporal network inference,20
+17,dyngenie3,dynGENIE3: dynamical GENIE3 for the inference of gene networks from time series expression data,2018,10.1038/s41598-018-21715-0,Expression based and temporal network inference,20
+18,scribe,Inferring Causal Gene Regulatory Networks from Coupled Single-Cell Expression Dynamics Using Scribe,2020,10.1016/j.cels.2020.02.003,Expression based and temporal network inference,20
+19,panda,Passing messages between biological networks to refine predicted interactions,2013,10.1371/journal.pone.0064832,Multimodal evidence and adaptive prior integration,20
+20,inferelator,High-performance single-cell gene regulatory network inference at scale: The Inferelator 3.0,2022,10.1093/bioinformatics/btac117,Multimodal evidence and adaptive prior integration,20
+21,linger,Inferring gene regulatory networks from single-cell multiome data using atlas-scale external data,2025,10.1038/s41587-024-02182-7,Multimodal evidence and adaptive prior integration,20
+22,peca,Modeling gene regulation from paired expression and chromatin accessibility data,2017,10.1073/pnas.1704553114,Multimodal evidence and adaptive prior integration,20
+23,pando,Inferring and perturbing cell fate regulomes in human brain organoids,2023,10.1038/s41586-022-05279-8,Multimodal evidence and adaptive prior integration,20
+24,tripod,"Nonparametric single-cell multiomic characterization of trio relationships between transcription factors, target genes, and cis-regulatory regions",2022,10.1016/j.cels.2022.08.004,Multimodal evidence and adaptive prior integration,20
+25,irena,IReNA: Integrated regulatory network analysis of single-cell transcriptomes and chromatin accessibility profiles,2022,10.1016/j.isci.2022.105359,Multimodal evidence and adaptive prior integration,21
+26,dictys,Dictys: dynamic gene regulatory network dissects developmental continuum with single-cell multiomics,2023,10.1038/s41592-023-01971-3,Multimodal evidence and adaptive prior integration,21
+27,cespgrn,CeSpGRN: inferring cell-specific gene regulatory networks from single-cell multi-omics and spatial data,2026,10.1093/bioinformatics/btag324,Multimodal evidence and adaptive prior integration,21
+28,granie,GRaNIE and GRaNPA: inference and evaluation of enhancer-mediated gene regulatory networks,2023,10.15252/msb.202311627,Multimodal evidence and adaptive prior integration,21
+29,glmprior,GLM-Prior: A genomic language model for transferable sequence-derived priors in gene regulatory network inference,2026,10.1038/s41467-026-77381-8,Multimodal evidence and adaptive prior integration,21
+30,jolma2013,DNA-Binding Specificities of Human Transcription Factors,2013,10.1016/j.cell.2012.12.009,Experimental meaning and resolution of regulatory evidence,21
+31,yin2017,Impact of cytosine methylation on DNA binding specificities of human transcription factors,2017,10.1126/science.aaj2239,Experimental meaning and resolution of regulatory evidence,21
+32,lambert2018,The Human Transcription Factors,2018,10.1016/j.cell.2018.01.029,Experimental meaning and resolution of regulatory evidence,21
+33,fimo,FIMO: scanning for occurrences of a given motif,2011,10.1093/bioinformatics/btr064,Experimental meaning and resolution of regulatory evidence,21
+34,buenrostro2013,"Transposition of native chromatin for fast and sensitive epigenomic profiling of open chromatin, DNA-binding proteins and nucleosome position",2013,10.1038/nmeth.2688,Experimental meaning and resolution of regulatory evidence,21
+35,vierstra2020,Global reference mapping of human transcription factor footprints,2020,10.1038/s41586-020-2528-x,Experimental meaning and resolution of regulatory evidence,21
+36,dixit2016,Perturb-Seq: Dissecting Molecular Circuits with Scalable Single-Cell RNA Profiling of Pooled Genetic Screens,2016,10.1016/j.cell.2016.11.038,Perturbation responses and enhancer linkage,21
+37,adamson2016,A Multiplexed Single-Cell CRISPR Screening Platform Enables Systematic Dissection of the Unfolded Protein Response,2016,10.1016/j.cell.2016.11.048,Perturbation responses and enhancer linkage,21
+38,norman2019,Exploring genetic interaction manifolds constructed from rich single-cell phenotypes,2019,10.1126/science.aax4438,Perturbation responses and enhancer linkage,21
+39,replogle2022,Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq,2022,10.1016/j.cell.2022.05.013,Perturbation responses and enhancer linkage,21
+40,gasperini2019,A Genome-wide Framework for Mapping Gene Regulation via Cellular Genetic Screens,2019,10.1016/j.cell.2018.11.029,Perturbation responses and enhancer linkage,21
+41,fulco2019,Activity-by-contact model of enhancer–promoter regulation from thousands of CRISPR perturbations,2019,10.1038/s41588-019-0538-0,Perturbation responses and enhancer linkage,21
+42,nasser2021,Genome-wide enhancer maps link risk variants to disease genes,2021,10.1038/s41586-021-03446-x,Perturbation responses and enhancer linkage,21
+43,beargrn,BEAR-GRN: Systematic assessment of single-cell multi-omics-based gene regulatory network inference methods,2026,10.1038/s41467-026-77838-w,Evidence contribution and explanatory quantities; A source must be able to affect the decision being valued,21
+44,fisher2019,"All Models are Wrong, but Many are Useful: Learning a Variable’s Importance by Studying an Entire Class of Prediction Models Simultaneously",2019,,Evidence contribution and explanatory quantities,21
+45,covert2021,Explaining by Removing: A Unified Framework for Model Explanation,2021,,Evidence contribution and explanatory quantities,21
+46,dream3,Towards a Rigorous Assessment of Systems Biology Models: The DREAM3 Challenges,2010,10.1371/journal.pone.0009202,"Benchmark design, selection and uncertainty",21
+47,dream5,Wisdom of crowds for robust gene network inference,2012,10.1038/nmeth.2016,"Benchmark design, selection and uncertainty",21
+48,streamline,Topological benchmarking of algorithms to infer gene regulatory networks from single-cell RNA-seq data,2024,10.1093/bioinformatics/btae267,"Benchmark design, selection and uncertainty",21
+49,causalbench,A large-scale benchmark for network inference from single-cell perturbation data,2025,10.1038/s42003-025-07764-y,"Benchmark design, selection and uncertainty",22
+50,xue2023,Dissecting and improving gene regulatory network inference using single-cell transcriptome data,2023,10.1101/gr.277488.122,"Benchmark design, selection and uncertainty",22
+51,gnw,GeneNetWeaver: in silico benchmark generation and performance profiling of network inference methods,2011,10.1093/bioinformatics/btr373,"Benchmark design, selection and uncertainty",22
+52,sergio,SERGIO: A Single-Cell Expression Simulator Guided by Gene Regulatory Networks,2020,10.1016/j.cels.2020.08.003,"Benchmark design, selection and uncertainty",22
+53,morris2019,Using simulation studies to evaluate statistical methods,2019,10.1002/sim.8086,"Benchmark design, selection and uncertainty",22
+54,varma2006,Bias in error estimation when using cross-validation for model selection,2006,10.1186/1471-2105-7-91,"Benchmark design, selection and uncertainty",22
+55,cawley2010,On Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation,2010,,"Benchmark design, selection and uncertainty",22
+56,kapoor2023,Leakage and the reproducibility crisis in machine-learning-based science,2023,10.1016/j.patter.2023.100804,"Benchmark design, selection and uncertainty",22
+57,nadeau2003,Inference for the Generalization Error,2003,10.1023/A:1024068626366,"Benchmark design, selection and uncertainty",22
+58,varoquaux2018,Cross-validation failure: Small sample sizes lead to large error bars,2018,10.1016/j.neuroimage.2017.06.061,"Benchmark design, selection and uncertainty",22
+59,ridge,Ridge regression: Biased estimation for nonorthogonal problems,1970,10.1080/00401706.1970.10488634,Predictive loss and evidence-assisted scores,22
+60,sklearn,Scikit-learn: Machine learning in Python,2011,,Predictive loss and evidence-assisted scores,22
+61,efron1979,Bootstrap Methods: Another Look at the Jackknife,1979,10.1214/aos/1176344552,"Synthetic selection, endpoints and uncertainty",22
+62,gencode,GENCODE reference annotation for the human and mouse genomes,2019,10.1093/nar/gky955,K562 cohort and biological evidence representations,22
+63,jaspar,JASPAR 2026: Expansion of transcription factor binding profiles and integration of deep learning models,2026,10.1093/nar/gkaf1209,K562 cohort and biological evidence representations,22
+64,ucsc,REST API data interface,,,K562 cohort and biological evidence representations,22
+65,bh,Controlling the false discovery rate: A practical and powerful approach to multiple testing,1995,10.1111/j.2517-6161.1995.tb02031.x,K562 cohort and biological evidence representations,22
+66,lakens2017,"Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses",2017,10.1177/1948550617697177,What the controlled comparisons establish,22
+67,saito2015,The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets,2015,10.1371/journal.pone.0118432,Complementary endpoints,22
+68,landt2012,ChIP-seq guidelines and practices of the ENCODE and modENCODE consortia,2012,10.1101/gr.136184.111,Scope of the biological evidence,22
+69,idr2011,Measuring reproducibility of high-throughput experiments,2011,10.1214/11-AOAS466,Scope of the biological evidence,22
+70,gcevdata,Bio-RL-GRN research records and software at evidence snapshot 4328d45,2026,,Data and code availability,22

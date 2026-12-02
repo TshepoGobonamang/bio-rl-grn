@@ -1,5 +1,9 @@
 # GCEV journal manuscript
 
+**Current IEEE journal draft (2 December 2026):** [editable manuscript package and instructions](ieee_journal/README.md). This authored edition has 22 pages and 70 cited references. It includes the restored five-author byline, complete methods and provenance clarifications, public-data and AI-assistance statements, and the full saved-results archive in its distributed source ZIP. The original review package documented below is preserved.
+
+The current delivery uses filenames containing `70refs_verified`, and the source ZIP includes the exact verified review PDF. Its bibliography is [1]–[70] on pages 19–22. The [citation map](ieee_journal/CITATION_MAP.csv) covers all 70 entries; the [build receipt](ieee_journal/CITATION_CHECK.json) checks the source citations against the rendered bibliography.
+
 This directory contains the complete first manuscript draft, dated 28 November 2026:
 
 **A Controlled Evaluation of Graph Conditioned Evidence Weighting for Gene Regulatory Network Inference**

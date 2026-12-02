@@ -1,0 +1,15 @@
+# Generated manuscript output. Keep the source figure PDFs.
+/main.pdf
+
+# LaTeX, BibTeX, SyncTeX and latexmk build products.
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.synctex
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+

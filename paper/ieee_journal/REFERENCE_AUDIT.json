@@ -1,0 +1,3114 @@
+{
+  "audit_date": "2026-12-02",
+  "purpose": "Targeted literature expansion requested by the author; not a systematic review.",
+  "previous_ieee_commit": "a5c6e14c93de47504cf4f939cad5139524ca7f79",
+  "previous_reference_count": 27,
+  "added_reference_count": 43,
+  "total_cited_reference_count": 70,
+  "doi_count": 64,
+  "new_preprints": 0,
+  "categories": {
+    "GRN methods and representations": 15,
+    "Biological evidence and experimental validation": 15,
+    "Evaluation, uncertainty and source attribution": 13
+  },
+  "preservation": {
+    "original_27_bibtex_entries_byte_preserved": true,
+    "results_section_unchanged": true,
+    "all_six_decimal_manuscript_values_unchanged": true,
+    "reserved_k562_test_cells_evaluated": 0
+  },
+  "original_keys": [
+    "genie3",
+    "grnboost2",
+    "pidc",
+    "scenic",
+    "inferelator",
+    "panda",
+    "scenicplus",
+    "celloracle",
+    "linger",
+    "integration2024",
+    "genes2reg",
+    "beeline",
+    "causalbench",
+    "beargrn",
+    "xue2023",
+    "streamline",
+    "jaspar",
+    "encode",
+    "gencode",
+    "bh",
+    "varma2006",
+    "dream5",
+    "glmprior",
+    "ridge",
+    "sklearn",
+    "ucsc",
+    "gcevdata"
+  ],
+  "new_entries": [
+    {
+      "key": "aracne",
+      "type": "article",
+      "title": "ARACNE: An Algorithm for the Reconstruction of Gene Regulatory Networks in a Mammalian Cellular Context",
+      "authors": [
+        {
+          "given": "Adam A",
+          "family": "Margolin"
+        },
+        {
+          "given": "Ilya",
+          "family": "Nemenman"
+        },
+        {
+          "given": "Katia",
+          "family": "Basso"
+        },
+        {
+          "given": "Chris",
+          "family": "Wiggins"
+        },
+        {
+          "given": "Gustavo",
+          "family": "Stolovitzky"
+        },
+        {
+          "given": "Riccardo",
+          "family": "Dalla-Favera"
+        },
+        {
+          "given": "Andrea",
+          "family": "Califano"
+        }
+      ],
+      "year": 2006,
+      "journal": "BMC Bioinformatics",
+      "volume": "7",
+      "issue": "Suppl. 1",
+      "pages": null,
+      "article_number": "S7",
+      "doi": "10.1186/1471-2105-7-s1-s7",
+      "url": "https://link.springer.com/article/10.1186/1471-2105-7-S1-S7",
+      "primary_verification_urls": [
+        "https://link.springer.com/article/10.1186/1471-2105-7-S1-S7",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1810318/",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1810318/fullTextXML",
+        "https://microbiology.columbia.edu/faculty-riccardo-dalla-favera"
+      ],
+      "metadata_verification_url": "https://api.crossref.org/works/10.1186/1471-2105-7-s1-s7",
+      "verified_claim": "ARACNE combines pairwise mutual-information estimates with a data-processing-inequality pruning rule to reduce indirect dependencies; its exact reconstruction guarantees require restrictive network assumptions.",
+      "suggested_section": "2.1 Expression based network inference",
+      "checked_date": "2026-12-02",
+      "publication_status": "published journal article",
+      "metadata_note": "Issue styled Suppl. 1 in the original publication. Original JATS and Crossref split the sixth name as given Riccardo Dalla / family Favera. Normalized to Dalla-Favera, Riccardo, verified by his official Columbia University profile and its selected publication list (Dalla-Favera, R.). This is a documented name-parsing correction; the original byline uses spaces instead of the hyphen.",
+      "verification_scope": "Published article abstract/method excerpts and publisher-deposited bibliographic metadata; no preprint was substituted.",
+      "category": "GRN methods and representations",
+      "cited_in_sections": [
+        "2.1 Expression based and temporal network inference"
+      ]
+    },
+    {
+      "key": "clr",
+      "type": "article",
+      "title": "Large-Scale Mapping and Validation of Escherichia coli Transcriptional Regulation from a Compendium of Expression Profiles",
+      "authors": [
+        {
+          "given": "Jeremiah J",
+          "family": "Faith"
+        },
+        {
+          "given": "Boris",
+          "family": "Hayete"
+        },
+        {
+          "given": "Joshua T",
+          "family": "Thaden"
+        },
+        {
+          "given": "Ilaria",
+          "family": "Mogno"
+        },
+        {
+          "given": "Jamey",
+          "family": "Wierzbowski"
+        },
+        {
+          "given": "Guillaume",
+          "family": "Cottarel"
+        },
+        {
+          "given": "Simon",
+          "family": "Kasif"
+        },
+        {
+          "given": "James J",
+          "family": "Collins"
+        },
+        {
+          "given": "Timothy S",
+          "family": "Gardner"
+        }
+      ],
+      "year": 2007,
+      "journal": "PLoS Biology",
+      "volume": "5",
+      "issue": "1",
+      "pages": null,
+      "article_number": "e8",
+      "doi": "10.1371/journal.pbio.0050008",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0050008",
+      "primary_verification_urls": [
+        "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0050008"
+      ],
+      "metadata_verification_url": "https://api.crossref.org/works/10.1371/journal.pbio.0050008",
+      "verified_claim": "CLR compares each mutual-information score with regulator-specific and target-specific background distributions, giving an early example of context-dependent expression-association scoring.",
+      "suggested_section": "2.1 Expression based network inference",
+      "checked_date": "2026-12-02",
+      "publication_status": "published journal article",
+      "metadata_note": "Primary article and Crossref publisher-deposited bibliographic metadata agree.",
+      "verification_scope": "Published article abstract/method excerpts and publisher-deposited bibliographic metadata; no preprint was substituted.",
+      "category": "GRN methods and representations",
+      "cited_in_sections": [
+        "2.1 Expression based and temporal network inference"
+      ]
+    },
+    {
+      "key": "tigress",
+      "type": "article",
+      "title": "TIGRESS: Trustful Inference of Gene REgulation using Stability Selection",
+      "authors": [
+        {
+          "given": "Anne-Claire",
+          "family": "Haury"
+        },
+        {
+          "given": "Fantine",
+          "family": "Mordelet"
+        },
+        {
+          "given": "Paola",
+          "family": "Vera-Licona"
+        },
+        {
+          "given": "Jean-Philippe",
+          "family": "Vert"
+        }
+      ],
+      "year": 2012,
+      "journal": "BMC Systems Biology",
+      "volume": "6",
+      "issue": "1",
+      "pages": null,
+      "article_number": "145",
+      "doi": "10.1186/1752-0509-6-145",
+      "url": "https://link.springer.com/article/10.1186/1752-0509-6-145",
+      "primary_verification_urls": [
+        "https://link.springer.com/article/10.1186/1752-0509-6-145"
+      ],
+      "metadata_verification_url": "https://api.crossref.org/works/10.1186/1752-0509-6-145",
+      "verified_claim": "TIGRESS formulates target-wise GRN inference as sparse regression and combines least-angle regression with stability selection.",
+      "suggested_section": "2.1 Expression based network inference",
+      "checked_date": "2026-12-02",
+      "publication_status": "published journal article",
+      "metadata_note": "Primary article and Crossref publisher-deposited bibliographic metadata agree.",
+      "verification_scope": "Published article abstract/method excerpts and publisher-deposited bibliographic metadata; no preprint was substituted.",
+      "category": "GRN methods and representations",
+      "cited_in_sections": [
+        "2.1 Expression based and temporal network inference"
+      ]
+    },
+    {
+      "key": "scode",
+      "type": "article",
+      "title": "SCODE: an efficient regulatory network inference algorithm from single-cell RNA-Seq during differentiation",
+      "authors": [
+        {
+          "given": "Hirotaka",
+          "family": "Matsumoto"
+        },
+        {
+          "given": "Hisanori",
+          "family": "Kiryu"
+        },
+        {
+          "given": "Chikara",
+          "family": "Furusawa"
+        },
+        {
+          "given": "Minoru S H",
+          "family": "Ko"
+        },
+        {
+          "given": "Shigeru B H",
+          "family": "Ko"
+        },
+        {
+          "given": "Norio",
+          "family": "Gouda"
+        },
+        {
+          "given": "Tetsutaro",
+          "family": "Hayashi"
+        },
+        {
+          "given": "Itoshi",
+          "family": "Nikaido"
+        }
+      ],
+      "year": 2017,
+      "journal": "Bioinformatics",
+      "volume": "33",
+      "issue": "15",
+      "pages": "2314-2321",
+      "article_number": null,
+      "doi": "10.1093/bioinformatics/btx194",
+      "url": "https://academic.oup.com/bioinformatics/article/33/15/2314/3100331",
+      "primary_verification_urls": [
+        "https://academic.oup.com/bioinformatics/article/33/15/2314/3100331",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5860123/",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5860123/fullTextXML"
+      ],
+      "metadata_verification_url": "https://api.crossref.org/works/10.1093/bioinformatics/btx194",
+      "verified_claim": "SCODE uses ordinary differential equations to infer regulatory networks and reconstruct expression dynamics from pseudotime-ordered differentiating single cells.",
+      "suggested_section": "2.1 Temporal and dynamic inference",
+      "checked_date": "2026-12-02",
+      "publication_status": "published journal article",
+      "metadata_note": "Primary article and Crossref publisher-deposited bibliographic metadata agree.",
+      "verification_scope": "Published article abstract/method excerpts and publisher-deposited bibliographic metadata; no preprint was substituted.",
+      "category": "GRN methods and representations",
+      "cited_in_sections": [
+        "2.1 Expression based and temporal network inference"
+      ]
+    },
+    {
+      "key": "sincerities",
+      "type": "article",
+      "title": "SINCERITIES: inferring gene regulatory networks from time-stamped single cell transcriptional expression profiles",
+      "authors": [
+        {
+          "given": "Nan",
+          "family": "Papili Gao"
+        },
+        {
+          "given": "S M Minhaz",
+          "family": "Ud-Dean"
+        },
+        {
+          "given": "Olivier",
+          "family": "Gandrillon"
+        },
+        {
+          "given": "Rudiyanto",
+          "family": "Gunawan"
+        }
+      ],
+      "year": 2018,
+      "journal": "Bioinformatics",
+      "volume": "34",
+      "issue": "2",
+      "pages": "258-266",
+      "article_number": null,
+      "doi": "10.1093/bioinformatics/btx575",
+      "url": "https://academic.oup.com/bioinformatics/article/34/2/258/4158033",
+      "primary_verification_urls": [
+        "https://academic.oup.com/bioinformatics/article/34/2/258/4158033",
+        "https://pubmed.ncbi.nlm.nih.gov/28968704/"
+      ],
+      "metadata_verification_url": "https://api.crossref.org/works/10.1093/bioinformatics/btx575",
+      "verified_claim": "SINCERITIES uses ridge regression on temporal changes in gene-expression distributions from time-stamped cross-sectional single-cell data; partial correlations supply activation/repression signs.",
+      "suggested_section": "2.1 Temporal and dynamic inference",
+      "checked_date": "2026-12-02",
+      "publication_status": "published journal article",
+      "metadata_note": "Use final issue year 2018 (online publication 2017). Preserve compound surnames Papili Gao and Ud-Dean.",
+      "verification_scope": "Published article abstract/method excerpts and publisher-deposited bibliographic metadata; no preprint was substituted.",
+      "category": "GRN methods and representations",
+      "cited_in_sections": [
+        "2.1 Expression based and temporal network inference"
+      ]
+    },
+    {
+      "key": "grisli",
+      "type": "article",
+      "title": "Gene regulation inference from single-cell RNA-seq data with linear differential equations and velocity inference",
+      "authors": [
+        {
+          "given": "Pierre-Cyril",
+          "family": "Aubin-Frankowski"
+        },
+        {
+          "given": "Jean-Philippe",
+          "family": "Vert"
+        }
+      ],
+      "year": 2020,
+      "journal": "Bioinformatics",
+      "volume": "36",
+      "issue": "18",
+      "pages": "4774-4780",
+      "article_number": null,
+      "doi": "10.1093/bioinformatics/btaa576",
+      "url": "https://academic.oup.com/bioinformatics/article/36/18/4774/5858974",
+      "primary_verification_urls": [
+        "https://academic.oup.com/bioinformatics/article/36/18/4774/5858974",
+        "https://pubmed.ncbi.nlm.nih.gov/33026066/"
+      ],
+      "metadata_verification_url": "https://api.crossref.org/works/10.1093/bioinformatics/btaa576",
+      "verified_claim": "GRISLI estimates a cell-expression velocity field and combines a linear ordinary differential equation model with sparse regression to reconstruct a regulatory network.",
+      "suggested_section": "2.1 Temporal and dynamic inference",
+      "checked_date": "2026-12-02",
+      "publication_status": "published journal article",
+      "metadata_note": "Use the final journal publication in 2020, not its earlier preprint year.",
+      "verification_scope": "Published article abstract/method excerpts and publisher-deposited bibliographic metadata; no preprint was substituted.",
+      "category": "GRN methods and representations",
+      "cited_in_sections": [
+        "2.1 Expression based and temporal network inference"
+      ]
+    },
+    {
+      "key": "scribe",
+      "type": "article",
+      "title": "Inferring Causal Gene Regulatory Networks from Coupled Single-Cell Expression Dynamics Using Scribe",
+      "authors": [
+        {
+          "given": "Xiaojie",
+          "family": "Qiu"
+        },
+        {
+          "given": "Arman",
+          "family": "Rahimzamani"
+        },
+        {
+          "given": "Li",
+          "family": "Wang"
+        },
+        {
+          "given": "Bingcheng",
+          "family": "Ren"
+        },
+        {
+          "given": "Qi",
+          "family": "Mao"
+        },
+        {
+          "given": "Timothy",
+          "family": "Durham"
+        },
+        {
+          "given": "José L.",
+          "family": "McFaline-Figueroa"
+        },
+        {
+          "given": "Lauren",
+          "family": "Saunders"
+        },
+        {
+          "given": "Cole",
+          "family": "Trapnell"
+        },
+        {
+          "given": "Sreeram",
+          "family": "Kannan"
+        }
+      ],
+      "year": 2020,
+      "journal": "Cell Systems",
+      "volume": "10",
+      "issue": "3",
+      "pages": "265-274.e11",
+      "article_number": null,
+      "doi": "10.1016/j.cels.2020.02.003",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2405471220300363",
+      "primary_verification_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S2405471220300363",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7223477/"
+      ],
+      "metadata_verification_url": "https://api.crossref.org/works/10.1016/j.cels.2020.02.003",
+      "verified_claim": "Scribe uses restricted directed information for regulatory inference and explicitly demonstrates the importance of temporal coupling, with poorer reconstruction from pseudotime ordering than true time-series measurements in its comparisons.",
+      "suggested_section": "2.1 Temporal and dynamic inference; Discussion causal scope",
+      "checked_date": "2026-12-02",
+      "publication_status": "published journal article",
+      "metadata_note": "Primary article and Crossref publisher-deposited bibliographic metadata agree.",
+      "verification_scope": "Published article abstract/method excerpts and publisher-deposited bibliographic metadata; no preprint was substituted.",
+      "category": "GRN methods and representations",
+      "cited_in_sections": [
+        "2.1 Expression based and temporal network inference"
+      ]
+    },
+    {
+      "key": "dyngenie3",
+      "type": "article",
+      "title": "dynGENIE3: dynamical GENIE3 for the inference of gene networks from time series expression data",
+      "authors": [
+        {
+          "given": "Vân Anh",
+          "family": "Huynh-Thu"
+        },
+        {
+          "given": "Pierre",
+          "family": "Geurts"
+        }
+      ],
+      "year": 2018,
+      "journal": "Scientific Reports",
+      "volume": "8",
+      "issue": "1",
+      "pages": null,
+      "article_number": "3384",
+      "doi": "10.1038/s41598-018-21715-0",
+      "url": "https://www.nature.com/articles/s41598-018-21715-0",
+      "primary_verification_urls": [
+        "https://www.nature.com/articles/s41598-018-21715-0",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5821733/"
+      ],
+      "metadata_verification_url": "https://api.crossref.org/works/10.1038/s41598-018-21715-0",
+      "verified_claim": "dynGENIE3 adapts GENIE3 to time-series and steady-state expression using ordinary differential equations whose transcription functions are learned by random forests.",
+      "suggested_section": "2.1 Temporal and dynamic inference",
+      "checked_date": "2026-12-02",
+      "publication_status": "published journal article",
+      "metadata_note": "Primary article and Crossref publisher-deposited bibliographic metadata agree.",
+      "verification_scope": "Published article abstract/method excerpts and publisher-deposited bibliographic metadata; no preprint was substituted.",
+      "category": "GRN methods and representations",
+      "cited_in_sections": [
+        "2.1 Expression based and temporal network inference"
+      ]
+    },
+    {
+      "key": "peca",
+      "type": "article",
+      "title": "Modeling gene regulation from paired expression and chromatin accessibility data",
+      "authors": [
+        {
+          "given": "Zhana",
+          "family": "Duren"
+        },
+        {
+          "given": "Xi",
+          "family": "Chen"
+        },
+        {
+          "given": "Rui",
+          "family": "Jiang"
+        },
+        {
+          "given": "Yong",
+          "family": "Wang"
+        },
+        {
+          "given": "Wing Hung",
+          "family": "Wong"
+        }
+      ],
+      "year": 2017,
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "114",
+      "issue": "25",
+      "pages": "E4914-E4923",
+      "article_number": null,
+      "doi": "10.1073/pnas.1704553114",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5488952/",
+      "primary_verification_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5488952/",
+        "https://pubmed.ncbi.nlm.nih.gov/28576882/"
+      ],
+      "metadata_verification_url": "https://pubmed.ncbi.nlm.nih.gov/28576882/",
+      "verified_claim": "PECA models context-dependent regulatory-element activation and the effects of transcription factors bound to activated elements by integrating paired expression and accessibility across cellular contexts.",
+      "suggested_section": "2.2 Integration of motifs and chromatin evidence",
+      "checked_date": "2026-12-02",
+      "publication_status": "published journal article",
+      "metadata_note": "Crossref request returned HTTP 429; full bibliographic fields and author list were verified from the authored abstract and PMC/PubMed records.",
+      "verification_scope": "Published article abstract/method excerpts and publisher-deposited bibliographic metadata; no preprint was substituted.",
+      "category": "GRN methods and representations",
+      "cited_in_sections": [
+        "2.2 Multimodal evidence and adaptive prior integration"
+      ]
+    },
+    {
+      "key": "irena",
+      "type": "article",
+      "title": "IReNA: Integrated regulatory network analysis of single-cell transcriptomes and chromatin accessibility profiles",
+      "authors": [
+        {
+          "given": "Junyao",
+          "family": "Jiang"
+        },
+        {
+          "given": "Pin",
+          "family": "Lyu"
+        },
+        {
+          "given": "Jinlian",
+          "family": "Li"
+        },
+        {
+          "given": "Sunan",
+          "family": "Huang"
+        },
+        {
+          "given": "Jiawang",
+          "family": "Tao"
+        },
+        {
+          "given": "Seth",
+          "family": "Blackshaw"
+        },
+        {
+          "given": "Jiang",
+          "family": "Qian"
+        },
+        {
+          "given": "Jie",
+          "family": "Wang"
+        }
+      ],
+      "year": 2022,
+      "journal": "iScience",
+      "volume": "25",
+      "issue": "11",
+      "pages": null,
+      "article_number": "105359",
+      "doi": "10.1016/j.isci.2022.105359",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9619378/",
+      "primary_verification_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9619378/"
+      ],
+      "metadata_verification_url": "https://api.crossref.org/works/10.1016/j.isci.2022.105359",
+      "verified_claim": "IReNA integrates scRNA-seq and scATAC-seq to infer regulatory networks, partition them into modules, enrich transcription factors and summarize regulatory relationships between modules.",
+      "suggested_section": "2.2 Integration of motifs and chromatin evidence",
+      "checked_date": "2026-12-02",
+      "publication_status": "published journal article",
+      "metadata_note": "Primary article and Crossref publisher-deposited bibliographic metadata agree.",
+      "verification_scope": "Published article abstract/method excerpts and publisher-deposited bibliographic metadata; no preprint was substituted.",
+      "category": "GRN methods and representations",
+      "cited_in_sections": [
+        "2.2 Multimodal evidence and adaptive prior integration"
+      ]
+    },
+    {
+      "key": "pando",
+      "type": "article",
+      "title": "Inferring and perturbing cell fate regulomes in human brain organoids",
+      "authors": [
+        {
+          "given": "Jonas Simon",
+          "family": "Fleck"
+        },
+        {
+          "given": "Sophie Martina Johanna",
+          "family": "Jansen"
+        },
+        {
+          "given": "Damian",
+          "family": "Wollny"
+        },
+        {
+          "given": "Fides",
+          "family": "Zenk"
+        },
+        {
+          "given": "Makiko",
+          "family": "Seimiya"
+        },
+        {
+          "given": "Akanksha",
+          "family": "Jain"
+        },
+        {
+          "given": "Ryoko",
+          "family": "Okamoto"
+        },
+        {
+          "given": "Malgorzata",
+          "family": "Santel"
+        },
+        {
+          "given": "Zhisong",
+          "family": "He"
+        },
+        {
+          "given": "J. Gray",
+          "family": "Camp"
+        },
+        {
+          "given": "Barbara",
+          "family": "Treutlein"
+        }
+      ],
+      "year": 2023,
+      "journal": "Nature",
+      "volume": "621",
+      "issue": "7978",
+      "pages": "365-372",
+      "article_number": null,
+      "doi": "10.1038/s41586-022-05279-8",
+      "url": "https://www.nature.com/articles/s41586-022-05279-8",
+      "primary_verification_urls": [
+        "https://www.nature.com/articles/s41586-022-05279-8",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10499607/"
+      ],
+      "metadata_verification_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10499607/",
+      "verified_claim": "Pando uses multimodal data and predicted transcription-factor-binding sites; its regression relates target-gene expression to TF expression and binding-site accessibility, representing candidate regulatory regions explicitly.",
+      "suggested_section": "2.2 Integration of motifs and chromatin evidence",
+      "checked_date": "2026-12-02",
+      "publication_status": "published journal article",
+      "metadata_note": "Use final issue year 2023, volume 621, pages 365–372; online publication was 5 October 2022. Full author list verified from PMC and an initial successful Crossref response; a later repeated Crossref call returned HTTP 429.",
+      "verification_scope": "Published article abstract/method excerpts and publisher-deposited bibliographic metadata; no preprint was substituted.",
+      "category": "GRN methods and representations",
+      "cited_in_sections": [
+        "2.2 Multimodal evidence and adaptive prior integration"
+      ]
+    },
+    {
+      "key": "dictys",
+      "type": "article",
+      "title": "Dictys: dynamic gene regulatory network dissects developmental continuum with single-cell multiomics",
+      "authors": [
+        {
+          "given": "Lingfei",
+          "family": "Wang"
+        },
+        {
+          "given": "Nikolaos",
+          "family": "Trasanidis"
+        },
+        {
+          "given": "Ting",
+          "family": "Wu"
+        },
+        {
+          "given": "Guanlan",
+          "family": "Dong"
+        },
+        {
+          "given": "Michael",
+          "family": "Hu"
+        },
+        {
+          "given": "Daniel E.",
+          "family": "Bauer"
+        },
+        {
+          "given": "Luca",
+          "family": "Pinello"
+        }
+      ],
+      "year": 2023,
+      "journal": "Nature Methods",
+      "volume": "20",
+      "issue": "9",
+      "pages": "1368-1378",
+      "article_number": null,
+      "doi": "10.1038/s41592-023-01971-3",
+      "url": "https://www.nature.com/articles/s41592-023-01971-3",
+      "primary_verification_urls": [
+        "https://www.nature.com/articles/s41592-023-01971-3",
+        "https://pubmed.ncbi.nlm.nih.gov/37537351/"
+      ],
+      "metadata_verification_url": "https://api.crossref.org/works/10.1038/s41592-023-01971-3",
+      "verified_claim": "Dictys combines single-cell accessibility and expression, context-specific TF footprinting and stochastic/probabilistic modeling to infer dynamic and context-specific regulatory networks.",
+      "suggested_section": "2.2 Integration of motifs and chromatin evidence",
+      "checked_date": "2026-12-02",
+      "publication_status": "published journal article",
+      "metadata_note": "Primary article and Crossref publisher-deposited bibliographic metadata agree.",
+      "verification_scope": "Published article abstract/method excerpts and publisher-deposited bibliographic metadata; no preprint was substituted.",
+      "category": "GRN methods and representations",
+      "cited_in_sections": [
+        "2.2 Multimodal evidence and adaptive prior integration"
+      ]
+    },
+    {
+      "key": "granie",
+      "type": "article",
+      "title": "GRaNIE and GRaNPA: inference and evaluation of enhancer-mediated gene regulatory networks",
+      "authors": [
+        {
+          "given": "Aryan",
+          "family": "Kamal"
+        },
+        {
+          "given": "Christian",
+          "family": "Arnold"
+        },
+        {
+          "given": "Annique",
+          "family": "Claringbould"
+        },
+        {
+          "given": "Rim",
+          "family": "Moussa"
+        },
+        {
+          "given": "Nila H",
+          "family": "Servaas"
+        },
+        {
+          "given": "Maksim",
+          "family": "Kholmatov"
+        },
+        {
+          "given": "Neha",
+          "family": "Daga"
+        },
+        {
+          "given": "Daria",
+          "family": "Nogina"
+        },
+        {
+          "given": "Sophia",
+          "family": "Mueller‐Dott"
+        },
+        {
+          "given": "Armando",
+          "family": "Reyes‐Palomares"
+        },
+        {
+          "given": "Giovanni",
+          "family": "Palla"
+        },
+        {
+          "given": "Olga",
+          "family": "Sigalova"
+        },
+        {
+          "given": "Daria",
+          "family": "Bunina"
+        },
+        {
+          "given": "Caroline",
+          "family": "Pabst"
+        },
+        {
+          "given": "Judith B",
+          "family": "Zaugg"
+        }
+      ],
+      "year": 2023,
+      "journal": "Molecular Systems Biology",
+      "volume": "19",
+      "issue": "6",
+      "pages": null,
+      "article_number": "e11627",
+      "doi": "10.15252/msb.202311627",
+      "url": "https://link.springer.com/article/10.15252/msb.202311627",
+      "primary_verification_urls": [
+        "https://link.springer.com/article/10.15252/msb.202311627",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10258561/",
+        "https://pubmed.ncbi.nlm.nih.gov/37073532/"
+      ],
+      "metadata_verification_url": "https://api.crossref.org/works/10.15252/msb.202311627",
+      "verified_claim": "GRaNIE links TFs, regulatory elements and genes through expression/accessibility covariation across samples; GRaNPA separately evaluates a network through prediction of cell-type-specific differential expression.",
+      "suggested_section": "2.2 Integration; 2.3 endpoint distinctions",
+      "checked_date": "2026-12-02",
+      "publication_status": "published journal article",
+      "metadata_note": "Original final citation is Molecular Systems Biology 19(6):e11627 (2023), verified in PMC/PubMed. The migrated Springer/Crossref display uses MSB202311627 as an identifier; use e11627 in the bibliography.",
+      "verification_scope": "Published article abstract/method excerpts and publisher-deposited bibliographic metadata; no preprint was substituted.",
+      "category": "GRN methods and representations",
+      "cited_in_sections": [
+        "2.2 Multimodal evidence and adaptive prior integration"
+      ]
+    },
+    {
+      "key": "tripod",
+      "type": "article",
+      "title": "Nonparametric single-cell multiomic characterization of trio relationships between transcription factors, target genes, and cis-regulatory regions",
+      "authors": [
+        {
+          "given": "Yuchao",
+          "family": "Jiang"
+        },
+        {
+          "given": "Yuriko",
+          "family": "Harigaya"
+        },
+        {
+          "given": "Zhaojun",
+          "family": "Zhang"
+        },
+        {
+          "given": "Hongpan",
+          "family": "Zhang"
+        },
+        {
+          "given": "Chongzhi",
+          "family": "Zang"
+        },
+        {
+          "given": "Nancy R.",
+          "family": "Zhang"
+        }
+      ],
+      "year": 2022,
+      "journal": "Cell Systems",
+      "volume": "13",
+      "issue": "9",
+      "pages": "737-751.e4",
+      "article_number": null,
+      "doi": "10.1016/j.cels.2022.08.004",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2405471222003489",
+      "primary_verification_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S2405471222003489",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9509445/"
+      ],
+      "metadata_verification_url": "https://api.crossref.org/works/10.1016/j.cels.2022.08.004",
+      "verified_claim": "TRIPOD uses a nonparametric approach to characterize three-way relationships among TF expression, target-gene expression and TF-binding-site accessibility in single-cell RNA/ATAC multiomic data.",
+      "suggested_section": "2.2 Integration of motifs and chromatin evidence",
+      "checked_date": "2026-12-02",
+      "publication_status": "published journal article",
+      "metadata_note": "This is the 2022 GRN method, not the identically named clinical-model reporting guideline.",
+      "verification_scope": "Published article abstract/method excerpts and publisher-deposited bibliographic metadata; no preprint was substituted.",
+      "category": "GRN methods and representations",
+      "cited_in_sections": [
+        "2.2 Multimodal evidence and adaptive prior integration"
+      ]
+    },
+    {
+      "key": "cespgrn",
+      "type": "article",
+      "title": "CeSpGRN: inferring cell-specific gene regulatory networks from single-cell multi-omics and spatial data",
+      "authors": [
+        {
+          "given": "Ziqi",
+          "family": "Zhang"
+        },
+        {
+          "given": "Jongseok",
+          "family": "Han"
+        },
+        {
+          "given": "Le",
+          "family": "Song"
+        },
+        {
+          "given": "Xiuwei",
+          "family": "Zhang"
+        }
+      ],
+      "year": 2026,
+      "journal": "Bioinformatics",
+      "volume": "42",
+      "issue": "6",
+      "pages": null,
+      "article_number": "btag324",
+      "doi": "10.1093/bioinformatics/btag324",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13242928/",
+      "primary_verification_urls": [
+        "https://academic.oup.com/bioinformatics/article/42/6/btag324/8699592",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13242928/"
+      ],
+      "metadata_verification_url": "https://api.crossref.org/works/10.1093/bioinformatics/btag324",
+      "verified_claim": "CeSpGRN estimates cell-specific networks with a kernel-weighted Gaussian copula graphical model and can incorporate paired accessibility or spatial-location information.",
+      "suggested_section": "Related work: multimodal network representations",
+      "checked_date": "2026-12-02",
+      "publication_status": "published journal article",
+      "verification_scope": "Publisher abstract, publisher-deposited full text in PMC and Crossref metadata were checked. This method was not executed in the GCEV study.",
+      "category": "GRN methods and representations",
+      "cited_in_sections": [
+        "2.2 Multimodal evidence and adaptive prior integration"
+      ]
+    },
+    {
+      "key": "jolma2013",
+      "type": "article",
+      "title": "DNA-Binding Specificities of Human Transcription Factors",
+      "authors": [
+        {
+          "given": "Arttu",
+          "family": "Jolma"
+        },
+        {
+          "given": "Jian",
+          "family": "Yan"
+        },
+        {
+          "given": "Thomas",
+          "family": "Whitington"
+        },
+        {
+          "given": "Jarkko",
+          "family": "Toivonen"
+        },
+        {
+          "given": "Kazuhiro R.",
+          "family": "Nitta"
+        },
+        {
+          "given": "Pasi",
+          "family": "Rastas"
+        },
+        {
+          "given": "Ekaterina",
+          "family": "Morgunova"
+        },
+        {
+          "given": "Martin",
+          "family": "Enge"
+        },
+        {
+          "given": "Mikko",
+          "family": "Taipale"
+        },
+        {
+          "given": "Gonghong",
+          "family": "Wei"
+        },
+        {
+          "given": "Kimmo",
+          "family": "Palin"
+        },
+        {
+          "given": "Juan M.",
+          "family": "Vaquerizas"
+        },
+        {
+          "given": "Renaud",
+          "family": "Vincentelli"
+        },
+        {
+          "given": "Nicholas M.",
+          "family": "Luscombe"
+        },
+        {
+          "given": "Timothy R.",
+          "family": "Hughes"
+        },
+        {
+          "given": "Patrick",
+          "family": "Lemaire"
+        },
+        {
+          "given": "Esko",
+          "family": "Ukkonen"
+        },
+        {
+          "given": "Teemu",
+          "family": "Kivioja"
+        },
+        {
+          "given": "Jussi",
+          "family": "Taipale"
+        }
+      ],
+      "year": 2013,
+      "journal": "Cell",
+      "volume": "152",
+      "issue": "1-2",
+      "pages": "327-339",
+      "article_number": null,
+      "doi": "10.1016/j.cell.2012.12.009",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0092867412014961",
+      "primary_verification_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0092867412014961",
+        "https://pubmed.ncbi.nlm.nih.gov/23332764/"
+      ],
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.cell.2012.12.009"
+      ],
+      "verified_claim": "High-throughput SELEX and ChIP sequencing characterize sequence-binding preferences of human transcription factors, including specificity determinants beyond a short core motif.",
+      "suggested_section": "Related work: biological evidence resolution",
+      "checked_date": "2026-12-02",
+      "integration_caution": "Context for experimental motif derivation; does not certify the exact assay lineage of our selected JASPAR profiles.",
+      "verification_basis": "Publisher-deposited Crossref metadata and the author/publisher abstract or public primary citation record; selected full-text passages are available in the indexed PMC records. No original assay outcomes were downloaded.",
+      "category": "Biological evidence and experimental validation",
+      "cited_in_sections": [
+        "2.3 Experimental meaning and resolution of regulatory evidence"
+      ]
+    },
+    {
+      "key": "yin2017",
+      "type": "article",
+      "title": "Impact of cytosine methylation on DNA binding specificities of human transcription factors",
+      "authors": [
+        {
+          "given": "Yimeng",
+          "family": "Yin"
+        },
+        {
+          "given": "Ekaterina",
+          "family": "Morgunova"
+        },
+        {
+          "given": "Arttu",
+          "family": "Jolma"
+        },
+        {
+          "given": "Eevi",
+          "family": "Kaasinen"
+        },
+        {
+          "given": "Biswajyoti",
+          "family": "Sahu"
+        },
+        {
+          "given": "Syed",
+          "family": "Khund-Sayeed"
+        },
+        {
+          "given": "Pratyush K.",
+          "family": "Das"
+        },
+        {
+          "given": "Teemu",
+          "family": "Kivioja"
+        },
+        {
+          "given": "Kashyap",
+          "family": "Dave"
+        },
+        {
+          "given": "Fan",
+          "family": "Zhong"
+        },
+        {
+          "given": "Kazuhiro R.",
+          "family": "Nitta"
+        },
+        {
+          "given": "Minna",
+          "family": "Taipale"
+        },
+        {
+          "given": "Alexander",
+          "family": "Popov"
+        },
+        {
+          "given": "Paul A.",
+          "family": "Ginno"
+        },
+        {
+          "given": "Silvia",
+          "family": "Domcke"
+        },
+        {
+          "given": "Jian",
+          "family": "Yan"
+        },
+        {
+          "given": "Dirk",
+          "family": "Schübeler"
+        },
+        {
+          "given": "Charles",
+          "family": "Vinson"
+        },
+        {
+          "given": "Jussi",
+          "family": "Taipale"
+        }
+      ],
+      "year": 2017,
+      "journal": "Science",
+      "volume": "356",
+      "issue": "6337",
+      "pages": null,
+      "article_number": "eaaj2239",
+      "doi": "10.1126/science.aaj2239",
+      "url": "https://www.science.org/doi/10.1126/science.aaj2239",
+      "primary_verification_urls": [
+        "https://www.science.org/doi/10.1126/science.aaj2239",
+        "https://pubmed.ncbi.nlm.nih.gov/28473536/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8009048/"
+      ],
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1126/science.aaj2239"
+      ],
+      "verified_claim": "Methylation-sensitive SELEX demonstrates that CpG methylation can change human TF binding specificity and that some TFs prefer methylated sequences.",
+      "suggested_section": "Related work: sequence priors and biological context",
+      "checked_date": "2026-12-02",
+      "integration_caution": "Supports context dependence of biochemical binding preferences, not a measured methylation effect in our cohort.",
+      "verification_basis": "Publisher-deposited Crossref metadata and the author/publisher abstract or public primary citation record; selected full-text passages are available in the indexed PMC records. No original assay outcomes were downloaded.",
+      "category": "Biological evidence and experimental validation",
+      "cited_in_sections": [
+        "2.3 Experimental meaning and resolution of regulatory evidence"
+      ]
+    },
+    {
+      "key": "fimo",
+      "type": "article",
+      "title": "FIMO: scanning for occurrences of a given motif",
+      "authors": [
+        {
+          "given": "Charles E.",
+          "family": "Grant"
+        },
+        {
+          "given": "Timothy L.",
+          "family": "Bailey"
+        },
+        {
+          "given": "William Stafford",
+          "family": "Noble"
+        }
+      ],
+      "year": 2011,
+      "journal": "Bioinformatics",
+      "volume": "27",
+      "issue": "7",
+      "pages": "1017-1018",
+      "article_number": null,
+      "doi": "10.1093/bioinformatics/btr064",
+      "url": "https://academic.oup.com/bioinformatics/article/27/7/1017/232614",
+      "primary_verification_urls": [
+        "https://academic.oup.com/bioinformatics/article/27/7/1017/232614",
+        "https://pubmed.ncbi.nlm.nih.gov/21330290/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3065696/"
+      ],
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1093/bioinformatics/btr064"
+      ],
+      "verified_claim": "FIMO scans sequences using position-specific scoring matrices, converts log-likelihood ratio scores to position-level P-values, and estimates q-values.",
+      "suggested_section": "Related work or Methods: motif-scanning context",
+      "checked_date": "2026-12-02",
+      "integration_caution": "Contextual comparison only. The present study used its own deterministic promoter scanner, not FIMO.",
+      "verification_basis": "Publisher-deposited Crossref metadata and the author/publisher abstract or public primary citation record; selected full-text passages are available in the indexed PMC records. No original assay outcomes were downloaded.",
+      "category": "Biological evidence and experimental validation",
+      "cited_in_sections": [
+        "2.3 Experimental meaning and resolution of regulatory evidence"
+      ]
+    },
+    {
+      "key": "lambert2018",
+      "type": "article",
+      "title": "The Human Transcription Factors",
+      "authors": [
+        {
+          "given": "Samuel A.",
+          "family": "Lambert"
+        },
+        {
+          "given": "Arttu",
+          "family": "Jolma"
+        },
+        {
+          "given": "Laura F.",
+          "family": "Campitelli"
+        },
+        {
+          "given": "Pratyush K.",
+          "family": "Das"
+        },
+        {
+          "given": "Yimeng",
+          "family": "Yin"
+        },
+        {
+          "given": "Mihai",
+          "family": "Albu"
+        },
+        {
+          "given": "Xiaoting",
+          "family": "Chen"
+        },
+        {
+          "given": "Jussi",
+          "family": "Taipale"
+        },
+        {
+          "given": "Timothy R.",
+          "family": "Hughes"
+        },
+        {
+          "given": "Matthew T.",
+          "family": "Weirauch"
+        }
+      ],
+      "year": 2018,
+      "journal": "Cell",
+      "volume": "172",
+      "issue": "4",
+      "pages": "650-665",
+      "article_number": null,
+      "doi": "10.1016/j.cell.2018.01.029",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0092867418301065",
+      "primary_verification_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0092867418301065",
+        "https://pubmed.ncbi.nlm.nih.gov/29425488/",
+        "https://humantfs.ccbr.utoronto.ca/"
+      ],
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.cell.2018.01.029"
+      ],
+      "verified_claim": "The human TF catalogue distinguishes likely DNA-binding transcription factors and available binding motifs, illustrating that TF identity and motif coverage are separate annotations.",
+      "suggested_section": "Related work or cohort-scope discussion",
+      "checked_date": "2026-12-02",
+      "integration_caution": "Published review with an original curated TF catalogue. Cite the catalogue as background; it was not used to select our frozen 16-TF cohort.",
+      "verification_basis": "Publisher-deposited Crossref metadata and the author/publisher abstract or public primary citation record; selected full-text passages are available in the indexed PMC records. No original assay outcomes were downloaded.",
+      "category": "Biological evidence and experimental validation",
+      "cited_in_sections": [
+        "2.3 Experimental meaning and resolution of regulatory evidence"
+      ]
+    },
+    {
+      "key": "landt2012",
+      "type": "article",
+      "title": "ChIP-seq guidelines and practices of the ENCODE and modENCODE consortia",
+      "authors": [
+        {
+          "given": "Stephen G.",
+          "family": "Landt"
+        },
+        {
+          "given": "Georgi K.",
+          "family": "Marinov"
+        },
+        {
+          "given": "Anshul",
+          "family": "Kundaje"
+        },
+        {
+          "given": "Pouya",
+          "family": "Kheradpour"
+        },
+        {
+          "given": "Florencia",
+          "family": "Pauli"
+        },
+        {
+          "given": "Serafim",
+          "family": "Batzoglou"
+        },
+        {
+          "given": "Bradley E.",
+          "family": "Bernstein"
+        },
+        {
+          "given": "Peter",
+          "family": "Bickel"
+        },
+        {
+          "given": "James B.",
+          "family": "Brown"
+        },
+        {
+          "given": "Philip",
+          "family": "Cayting"
+        },
+        {
+          "given": "Yiwen",
+          "family": "Chen"
+        },
+        {
+          "given": "Gilberto",
+          "family": "DeSalvo"
+        },
+        {
+          "given": "Charles",
+          "family": "Epstein"
+        },
+        {
+          "given": "Katherine I.",
+          "family": "Fisher-Aylor"
+        },
+        {
+          "given": "Ghia",
+          "family": "Euskirchen"
+        },
+        {
+          "given": "Mark",
+          "family": "Gerstein"
+        },
+        {
+          "given": "Jason",
+          "family": "Gertz"
+        },
+        {
+          "given": "Alexander J.",
+          "family": "Hartemink"
+        },
+        {
+          "given": "Michael M.",
+          "family": "Hoffman"
+        },
+        {
+          "given": "Vishwanath R.",
+          "family": "Iyer"
+        },
+        {
+          "given": "Youngsook L.",
+          "family": "Jung"
+        },
+        {
+          "given": "Subhradip",
+          "family": "Karmakar"
+        },
+        {
+          "given": "Manolis",
+          "family": "Kellis"
+        },
+        {
+          "given": "Peter V.",
+          "family": "Kharchenko"
+        },
+        {
+          "given": "Qunhua",
+          "family": "Li"
+        },
+        {
+          "given": "Tao",
+          "family": "Liu"
+        },
+        {
+          "given": "X. Shirley",
+          "family": "Liu"
+        },
+        {
+          "given": "Lijia",
+          "family": "Ma"
+        },
+        {
+          "given": "Aleksandar",
+          "family": "Milosavljevic"
+        },
+        {
+          "given": "Richard M.",
+          "family": "Myers"
+        },
+        {
+          "given": "Peter J.",
+          "family": "Park"
+        },
+        {
+          "given": "Michael J.",
+          "family": "Pazin"
+        },
+        {
+          "given": "Marc D.",
+          "family": "Perry"
+        },
+        {
+          "given": "Debasish",
+          "family": "Raha"
+        },
+        {
+          "given": "Timothy E.",
+          "family": "Reddy"
+        },
+        {
+          "given": "Joel",
+          "family": "Rozowsky"
+        },
+        {
+          "given": "Noam",
+          "family": "Shoresh"
+        },
+        {
+          "given": "Arend",
+          "family": "Sidow"
+        },
+        {
+          "given": "Matthew",
+          "family": "Slattery"
+        },
+        {
+          "given": "John A.",
+          "family": "Stamatoyannopoulos"
+        },
+        {
+          "given": "Michael Y.",
+          "family": "Tolstorukov"
+        },
+        {
+          "given": "Kevin P.",
+          "family": "White"
+        },
+        {
+          "given": "Simon",
+          "family": "Xi"
+        },
+        {
+          "given": "Peggy J.",
+          "family": "Farnham"
+        },
+        {
+          "given": "Jason D.",
+          "family": "Lieb"
+        },
+        {
+          "given": "Barbara J.",
+          "family": "Wold"
+        },
+        {
+          "given": "Michael",
+          "family": "Snyder"
+        }
+      ],
+      "year": 2012,
+      "journal": "Genome Research",
+      "volume": "22",
+      "issue": "9",
+      "pages": "1813-1831",
+      "article_number": null,
+      "doi": "10.1101/gr.136184.111",
+      "url": "https://genome.cshlp.org/content/22/9/1813",
+      "primary_verification_urls": [
+        "https://genome.cshlp.org/content/22/9/1813",
+        "https://pubmed.ncbi.nlm.nih.gov/22955991/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3431496/"
+      ],
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1101/gr.136184.111"
+      ],
+      "verified_claim": "ENCODE/modENCODE ChIP-seq guidelines address antibody validation, replication, sequencing depth, metadata and quality assessment; these factors affect the utility of an occupancy reference.",
+      "suggested_section": "Discussion: independent validation and source qualification",
+      "checked_date": "2026-12-02",
+      "integration_caution": "Supports assay qualification requirements; does not imply that any new K562 binding panel has passed them.",
+      "verification_basis": "Publisher-deposited Crossref metadata and the author/publisher abstract or public primary citation record; selected full-text passages are available in the indexed PMC records. No original assay outcomes were downloaded.",
+      "category": "Biological evidence and experimental validation",
+      "cited_in_sections": [
+        "5.4 Scope of the biological evidence"
+      ]
+    },
+    {
+      "key": "idr2011",
+      "type": "article",
+      "title": "Measuring reproducibility of high-throughput experiments",
+      "authors": [
+        {
+          "given": "Qunhua",
+          "family": "Li"
+        },
+        {
+          "given": "James B.",
+          "family": "Brown"
+        },
+        {
+          "given": "Haiyan",
+          "family": "Huang"
+        },
+        {
+          "given": "Peter J.",
+          "family": "Bickel"
+        }
+      ],
+      "year": 2011,
+      "journal": "The Annals of Applied Statistics",
+      "volume": "5",
+      "issue": "3",
+      "pages": "1752-1779",
+      "article_number": null,
+      "doi": "10.1214/11-AOAS466",
+      "url": "https://doi.org/10.1214/11-AOAS466",
+      "primary_verification_urls": [
+        "https://doi.org/10.1214/11-AOAS466",
+        "https://www.encodeproject.org/publications/8312fc0c-b241-4cb2-9b01-1438910550ad/"
+      ],
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1214/11-AOAS466"
+      ],
+      "verified_claim": "The irreproducible discovery rate models consistency of ranked findings across replicate high-throughput experiments and supports reproducibility-based thresholds.",
+      "suggested_section": "Discussion: independent validation and replicate quality",
+      "checked_date": "2026-12-02",
+      "integration_caution": "Published Annals of Applied Statistics article; cite its journal version rather than the arXiv reprint. No new IDR analysis was executed.",
+      "verification_basis": "Publisher-deposited Crossref metadata and the author/publisher abstract or public primary citation record; selected full-text passages are available in the indexed PMC records. No original assay outcomes were downloaded.",
+      "category": "Biological evidence and experimental validation",
+      "cited_in_sections": [
+        "5.4 Scope of the biological evidence"
+      ]
+    },
+    {
+      "key": "buenrostro2013",
+      "type": "article",
+      "title": "Transposition of native chromatin for fast and sensitive epigenomic profiling of open chromatin, DNA-binding proteins and nucleosome position",
+      "authors": [
+        {
+          "given": "Jason D",
+          "family": "Buenrostro"
+        },
+        {
+          "given": "Paul G",
+          "family": "Giresi"
+        },
+        {
+          "given": "Lisa C",
+          "family": "Zaba"
+        },
+        {
+          "given": "Howard Y",
+          "family": "Chang"
+        },
+        {
+          "given": "William J",
+          "family": "Greenleaf"
+        }
+      ],
+      "year": 2013,
+      "journal": "Nature Methods",
+      "volume": "10",
+      "issue": "12",
+      "pages": "1213-1218",
+      "article_number": null,
+      "doi": "10.1038/nmeth.2688",
+      "url": "https://www.nature.com/articles/nmeth.2688",
+      "primary_verification_urls": [
+        "https://www.nature.com/articles/nmeth.2688",
+        "https://pubmed.ncbi.nlm.nih.gov/24097267/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3959825/"
+      ],
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1038/nmeth.2688"
+      ],
+      "verified_claim": "ATAC-seq measures chromatin accessibility through transposition of sequencing adapters into native chromatin, providing a distinct experimental representation of accessible regulatory regions.",
+      "suggested_section": "Related work: chromatin evidence",
+      "checked_date": "2026-12-02",
+      "integration_caution": "Background on the broader accessibility literature; our actual accessibility input is DNase, not ATAC-seq.",
+      "verification_basis": "Publisher-deposited Crossref metadata and the author/publisher abstract or public primary citation record; selected full-text passages are available in the indexed PMC records. No original assay outcomes were downloaded.",
+      "category": "Biological evidence and experimental validation",
+      "cited_in_sections": [
+        "2.3 Experimental meaning and resolution of regulatory evidence"
+      ]
+    },
+    {
+      "key": "vierstra2020",
+      "type": "article",
+      "title": "Global reference mapping of human transcription factor footprints",
+      "authors": [
+        {
+          "given": "Jeff",
+          "family": "Vierstra"
+        },
+        {
+          "given": "John",
+          "family": "Lazar"
+        },
+        {
+          "given": "Richard",
+          "family": "Sandstrom"
+        },
+        {
+          "given": "Jessica",
+          "family": "Halow"
+        },
+        {
+          "given": "Kristen",
+          "family": "Lee"
+        },
+        {
+          "given": "Daniel",
+          "family": "Bates"
+        },
+        {
+          "given": "Morgan",
+          "family": "Diegel"
+        },
+        {
+          "given": "Douglas",
+          "family": "Dunn"
+        },
+        {
+          "given": "Fidencio",
+          "family": "Neri"
+        },
+        {
+          "given": "Eric",
+          "family": "Haugen"
+        },
+        {
+          "given": "Eric",
+          "family": "Rynes"
+        },
+        {
+          "given": "Alex",
+          "family": "Reynolds"
+        },
+        {
+          "given": "Jemma",
+          "family": "Nelson"
+        },
+        {
+          "given": "Audra",
+          "family": "Johnson"
+        },
+        {
+          "given": "Mark",
+          "family": "Frerker"
+        },
+        {
+          "given": "Michael",
+          "family": "Buckley"
+        },
+        {
+          "given": "Rajinder",
+          "family": "Kaul"
+        },
+        {
+          "given": "Wouter",
+          "family": "Meuleman"
+        },
+        {
+          "given": "John A.",
+          "family": "Stamatoyannopoulos"
+        }
+      ],
+      "year": 2020,
+      "journal": "Nature",
+      "volume": "583",
+      "issue": "7818",
+      "pages": "729-736",
+      "article_number": null,
+      "doi": "10.1038/s41586-020-2528-x",
+      "url": "https://www.nature.com/articles/s41586-020-2528-x",
+      "primary_verification_urls": [
+        "https://www.nature.com/articles/s41586-020-2528-x",
+        "https://pubmed.ncbi.nlm.nih.gov/32728250/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7410829/"
+      ],
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1038/s41586-020-2528-x"
+      ],
+      "verified_claim": "High-density DNase cleavage maps support nucleotide-resolution footprint inference across many human biosamples; footprint resolution and model assumptions differ from coarse promoter peak overlap.",
+      "suggested_section": "Related work and discussion: accessibility resolution",
+      "checked_date": "2026-12-02",
+      "integration_caution": "We did not run footprinting or use the study as a validated TF-specific reference. Gene-level overlap in our study is a coarser representation.",
+      "verification_basis": "Publisher-deposited Crossref metadata and the author/publisher abstract or public primary citation record; selected full-text passages are available in the indexed PMC records. No original assay outcomes were downloaded.",
+      "category": "Biological evidence and experimental validation",
+      "cited_in_sections": [
+        "2.3 Experimental meaning and resolution of regulatory evidence"
+      ]
+    },
+    {
+      "key": "dixit2016",
+      "type": "article",
+      "title": "Perturb-Seq: Dissecting Molecular Circuits with Scalable Single-Cell RNA Profiling of Pooled Genetic Screens",
+      "authors": [
+        {
+          "given": "Atray",
+          "family": "Dixit"
+        },
+        {
+          "given": "Oren",
+          "family": "Parnas"
+        },
+        {
+          "given": "Biyu",
+          "family": "Li"
+        },
+        {
+          "given": "Jenny",
+          "family": "Chen"
+        },
+        {
+          "given": "Charles P.",
+          "family": "Fulco"
+        },
+        {
+          "given": "Livnat",
+          "family": "Jerby-Arnon"
+        },
+        {
+          "given": "Nemanja D.",
+          "family": "Marjanovic"
+        },
+        {
+          "given": "Danielle",
+          "family": "Dionne"
+        },
+        {
+          "given": "Tyler",
+          "family": "Burks"
+        },
+        {
+          "given": "Raktima",
+          "family": "Raychowdhury"
+        },
+        {
+          "given": "Britt",
+          "family": "Adamson"
+        },
+        {
+          "given": "Thomas M.",
+          "family": "Norman"
+        },
+        {
+          "given": "Eric S.",
+          "family": "Lander"
+        },
+        {
+          "given": "Jonathan S.",
+          "family": "Weissman"
+        },
+        {
+          "given": "Nir",
+          "family": "Friedman"
+        },
+        {
+          "given": "Aviv",
+          "family": "Regev"
+        }
+      ],
+      "year": 2016,
+      "journal": "Cell",
+      "volume": "167",
+      "issue": "7",
+      "pages": "1853-1866.e17",
+      "article_number": null,
+      "doi": "10.1016/j.cell.2016.11.038",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0092867416316105",
+      "primary_verification_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0092867416316105",
+        "https://pubmed.ncbi.nlm.nih.gov/27984732/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5181115/"
+      ],
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.cell.2016.11.038"
+      ],
+      "verified_claim": "Perturb-seq combines pooled CRISPR perturbations with single-cell RNA sequencing to relate perturbation identities to transcriptomic phenotypes.",
+      "suggested_section": "Related work: perturbational validation",
+      "checked_date": "2026-12-02",
+      "integration_caution": "Literature context only; not proof that any specific source export, barcode assignment, control set or candidate TF overlap is valid for our panel.",
+      "verification_basis": "Publisher-deposited Crossref metadata and the author/publisher abstract or public primary citation record; selected full-text passages are available in the indexed PMC records. No original assay outcomes were downloaded.",
+      "category": "Biological evidence and experimental validation",
+      "cited_in_sections": [
+        "2.4 Perturbation responses and enhancer linkage"
+      ]
+    },
+    {
+      "key": "adamson2016",
+      "type": "article",
+      "title": "A Multiplexed Single-Cell CRISPR Screening Platform Enables Systematic Dissection of the Unfolded Protein Response",
+      "authors": [
+        {
+          "given": "Britt",
+          "family": "Adamson"
+        },
+        {
+          "given": "Thomas M.",
+          "family": "Norman"
+        },
+        {
+          "given": "Marco",
+          "family": "Jost"
+        },
+        {
+          "given": "Min Y.",
+          "family": "Cho"
+        },
+        {
+          "given": "James K.",
+          "family": "Nuñez"
+        },
+        {
+          "given": "Yuwen",
+          "family": "Chen"
+        },
+        {
+          "given": "Jacqueline E.",
+          "family": "Villalta"
+        },
+        {
+          "given": "Luke A.",
+          "family": "Gilbert"
+        },
+        {
+          "given": "Max A.",
+          "family": "Horlbeck"
+        },
+        {
+          "given": "Marco Y.",
+          "family": "Hein"
+        },
+        {
+          "given": "Ryan A.",
+          "family": "Pak"
+        },
+        {
+          "given": "Andrew N.",
+          "family": "Gray"
+        },
+        {
+          "given": "Carol A.",
+          "family": "Gross"
+        },
+        {
+          "given": "Atray",
+          "family": "Dixit"
+        },
+        {
+          "given": "Oren",
+          "family": "Parnas"
+        },
+        {
+          "given": "Aviv",
+          "family": "Regev"
+        },
+        {
+          "given": "Jonathan S.",
+          "family": "Weissman"
+        }
+      ],
+      "year": 2016,
+      "journal": "Cell",
+      "volume": "167",
+      "issue": "7",
+      "pages": "1867-1882.e21",
+      "article_number": null,
+      "doi": "10.1016/j.cell.2016.11.048",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0092867416316609",
+      "primary_verification_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0092867416316609",
+        "https://pubmed.ncbi.nlm.nih.gov/27984733/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5315571/"
+      ],
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.cell.2016.11.048"
+      ],
+      "verified_claim": "Barcoded single-cell CRISPR screens profile single and combinatorial perturbations and distinguish heterogeneous transcriptional responses in the unfolded protein response.",
+      "suggested_section": "Related work: perturbational validation",
+      "checked_date": "2026-12-02",
+      "integration_caution": "This literature establishes experimental capability, not biological validation of our GCEV outputs.",
+      "verification_basis": "Publisher-deposited Crossref metadata and the author/publisher abstract or public primary citation record; selected full-text passages are available in the indexed PMC records. No original assay outcomes were downloaded.",
+      "category": "Biological evidence and experimental validation",
+      "cited_in_sections": [
+        "2.4 Perturbation responses and enhancer linkage"
+      ]
+    },
+    {
+      "key": "norman2019",
+      "type": "article",
+      "title": "Exploring genetic interaction manifolds constructed from rich single-cell phenotypes",
+      "authors": [
+        {
+          "given": "Thomas M.",
+          "family": "Norman"
+        },
+        {
+          "given": "Max A.",
+          "family": "Horlbeck"
+        },
+        {
+          "given": "Joseph M.",
+          "family": "Replogle"
+        },
+        {
+          "given": "Alex Y.",
+          "family": "Ge"
+        },
+        {
+          "given": "Albert",
+          "family": "Xu"
+        },
+        {
+          "given": "Marco",
+          "family": "Jost"
+        },
+        {
+          "given": "Luke A.",
+          "family": "Gilbert"
+        },
+        {
+          "given": "Jonathan S.",
+          "family": "Weissman"
+        }
+      ],
+      "year": 2019,
+      "journal": "Science",
+      "volume": "365",
+      "issue": "6455",
+      "pages": "786-793",
+      "article_number": null,
+      "doi": "10.1126/science.aax4438",
+      "url": "https://www.science.org/doi/10.1126/science.aax4438",
+      "primary_verification_urls": [
+        "https://www.science.org/doi/10.1126/science.aax4438",
+        "https://pubmed.ncbi.nlm.nih.gov/31395745/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6746554/"
+      ],
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1126/science.aax4438"
+      ],
+      "verified_claim": "Single-cell transcriptional phenotypes of combinatorial genetic perturbations can organize interaction manifolds and distinguish classes of genetic interactions.",
+      "suggested_section": "Related work: response endpoints and interactions",
+      "checked_date": "2026-12-02",
+      "integration_caution": "No new interaction-screen outcomes were accessed or scored for our project.",
+      "verification_basis": "Publisher-deposited Crossref metadata and the author/publisher abstract or public primary citation record; selected full-text passages are available in the indexed PMC records. No original assay outcomes were downloaded.",
+      "category": "Biological evidence and experimental validation",
+      "cited_in_sections": [
+        "2.4 Perturbation responses and enhancer linkage"
+      ]
+    },
+    {
+      "key": "replogle2022",
+      "type": "article",
+      "title": "Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq",
+      "authors": [
+        {
+          "given": "Joseph M.",
+          "family": "Replogle"
+        },
+        {
+          "given": "Reuben A.",
+          "family": "Saunders"
+        },
+        {
+          "given": "Angela N.",
+          "family": "Pogson"
+        },
+        {
+          "given": "Jeffrey A.",
+          "family": "Hussmann"
+        },
+        {
+          "given": "Alexander",
+          "family": "Lenail"
+        },
+        {
+          "given": "Alina",
+          "family": "Guna"
+        },
+        {
+          "given": "Lauren",
+          "family": "Mascibroda"
+        },
+        {
+          "given": "Eric J.",
+          "family": "Wagner"
+        },
+        {
+          "given": "Karen",
+          "family": "Adelman"
+        },
+        {
+          "given": "Gila",
+          "family": "Lithwick-Yanai"
+        },
+        {
+          "given": "Nika",
+          "family": "Iremadze"
+        },
+        {
+          "given": "Florian",
+          "family": "Oberstrass"
+        },
+        {
+          "given": "Doron",
+          "family": "Lipson"
+        },
+        {
+          "given": "Jessica L.",
+          "family": "Bonnar"
+        },
+        {
+          "given": "Marco",
+          "family": "Jost"
+        },
+        {
+          "given": "Thomas M.",
+          "family": "Norman"
+        },
+        {
+          "given": "Jonathan S.",
+          "family": "Weissman"
+        }
+      ],
+      "year": 2022,
+      "journal": "Cell",
+      "volume": "185",
+      "issue": "14",
+      "pages": "2559-2575.e28",
+      "article_number": null,
+      "doi": "10.1016/j.cell.2022.05.013",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0092867422005979",
+      "primary_verification_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0092867422005979",
+        "https://pubmed.ncbi.nlm.nih.gov/35688146/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9380471/"
+      ],
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.cell.2022.05.013"
+      ],
+      "verified_claim": "Genome-scale Perturb-seq measures transcriptomic responses to CRISPR interference across millions of human cells and provides a large genotype-phenotype resource.",
+      "suggested_section": "Related work and discussion: prospective perturbation validation",
+      "checked_date": "2026-12-02",
+      "integration_caution": "Existence of a large resource does not establish eligibility or independent target coverage for our frozen panel.",
+      "verification_basis": "Publisher-deposited Crossref metadata and the author/publisher abstract or public primary citation record; selected full-text passages are available in the indexed PMC records. No original assay outcomes were downloaded.",
+      "category": "Biological evidence and experimental validation",
+      "cited_in_sections": [
+        "2.4 Perturbation responses and enhancer linkage"
+      ]
+    },
+    {
+      "key": "gasperini2019",
+      "type": "article",
+      "title": "A Genome-wide Framework for Mapping Gene Regulation via Cellular Genetic Screens",
+      "authors": [
+        {
+          "given": "Molly",
+          "family": "Gasperini"
+        },
+        {
+          "given": "Andrew J.",
+          "family": "Hill"
+        },
+        {
+          "given": "José L.",
+          "family": "McFaline-Figueroa"
+        },
+        {
+          "given": "Beth",
+          "family": "Martin"
+        },
+        {
+          "given": "Seungsoo",
+          "family": "Kim"
+        },
+        {
+          "given": "Melissa D.",
+          "family": "Zhang"
+        },
+        {
+          "given": "Dana",
+          "family": "Jackson"
+        },
+        {
+          "given": "Anh",
+          "family": "Leith"
+        },
+        {
+          "given": "Jacob",
+          "family": "Schreiber"
+        },
+        {
+          "given": "William S.",
+          "family": "Noble"
+        },
+        {
+          "given": "Cole",
+          "family": "Trapnell"
+        },
+        {
+          "given": "Nadav",
+          "family": "Ahituv"
+        },
+        {
+          "given": "Jay",
+          "family": "Shendure"
+        }
+      ],
+      "year": 2019,
+      "journal": "Cell",
+      "volume": "176",
+      "issue": "1-2",
+      "pages": "377-390.e19",
+      "article_number": null,
+      "doi": "10.1016/j.cell.2018.11.029",
+      "url": "https://www.sciencedirect.com/science/article/pii/S009286741831554X",
+      "primary_verification_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S009286741831554X",
+        "https://pubmed.ncbi.nlm.nih.gov/30612741/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6690346/"
+      ],
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1016/j.cell.2018.11.029"
+      ],
+      "verified_claim": "Multiplexed CRISPR perturbation of candidate regulatory elements combined with single-cell RNA sequencing enables experimental enhancer-gene linking.",
+      "suggested_section": "Related work: enhancer-gene evidence",
+      "checked_date": "2026-12-02",
+      "integration_caution": "Original article DOI 10.1016/j.cell.2018.11.029; 10.1016/j.cell.2019.02.027 is its correction. It does not make an enhancer-gene link a direct TF-gene reference.",
+      "verification_basis": "Publisher-deposited Crossref metadata and the author/publisher abstract or public primary citation record; selected full-text passages are available in the indexed PMC records. No original assay outcomes were downloaded.",
+      "category": "Biological evidence and experimental validation",
+      "cited_in_sections": [
+        "2.4 Perturbation responses and enhancer linkage"
+      ]
+    },
+    {
+      "key": "fulco2019",
+      "type": "article",
+      "title": "Activity-by-contact model of enhancer–promoter regulation from thousands of CRISPR perturbations",
+      "authors": [
+        {
+          "given": "Charles P.",
+          "family": "Fulco"
+        },
+        {
+          "given": "Joseph",
+          "family": "Nasser"
+        },
+        {
+          "given": "Thouis R.",
+          "family": "Jones"
+        },
+        {
+          "given": "Glen",
+          "family": "Munson"
+        },
+        {
+          "given": "Drew T.",
+          "family": "Bergman"
+        },
+        {
+          "given": "Vidya",
+          "family": "Subramanian"
+        },
+        {
+          "given": "Sharon R.",
+          "family": "Grossman"
+        },
+        {
+          "given": "Rockwell",
+          "family": "Anyoha"
+        },
+        {
+          "given": "Benjamin R.",
+          "family": "Doughty"
+        },
+        {
+          "given": "Tejal A.",
+          "family": "Patwardhan"
+        },
+        {
+          "given": "Tung H.",
+          "family": "Nguyen"
+        },
+        {
+          "given": "Michael",
+          "family": "Kane"
+        },
+        {
+          "given": "Elizabeth M.",
+          "family": "Perez"
+        },
+        {
+          "given": "Neva C.",
+          "family": "Durand"
+        },
+        {
+          "given": "Caleb A.",
+          "family": "Lareau"
+        },
+        {
+          "given": "Elena K.",
+          "family": "Stamenova"
+        },
+        {
+          "given": "Erez Lieberman",
+          "family": "Aiden"
+        },
+        {
+          "given": "Eric S.",
+          "family": "Lander"
+        },
+        {
+          "given": "Jesse M.",
+          "family": "Engreitz"
+        }
+      ],
+      "year": 2019,
+      "journal": "Nature Genetics",
+      "volume": "51",
+      "issue": "12",
+      "pages": "1664-1669",
+      "article_number": null,
+      "doi": "10.1038/s41588-019-0538-0",
+      "url": "https://www.nature.com/articles/s41588-019-0538-0",
+      "primary_verification_urls": [
+        "https://www.nature.com/articles/s41588-019-0538-0",
+        "https://pubmed.ncbi.nlm.nih.gov/31784727/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6886585/"
+      ],
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1038/s41588-019-0538-0"
+      ],
+      "verified_claim": "The Activity-by-Contact model combines enhancer activity and promoter contact information and was evaluated against CRISPR perturbation measurements of enhancer-gene regulation.",
+      "suggested_section": "Related work: regulatory evidence at distinct resolutions",
+      "checked_date": "2026-12-02",
+      "integration_caution": "The original article DOI is 10.1038/s41588-019-0538-0. These multiplicative features are not equivalent to our post hoc motif-accessibility product.",
+      "verification_basis": "Publisher-deposited Crossref metadata and the author/publisher abstract or public primary citation record; selected full-text passages are available in the indexed PMC records. No original assay outcomes were downloaded.",
+      "category": "Biological evidence and experimental validation",
+      "cited_in_sections": [
+        "2.4 Perturbation responses and enhancer linkage"
+      ]
+    },
+    {
+      "key": "nasser2021",
+      "type": "article",
+      "title": "Genome-wide enhancer maps link risk variants to disease genes",
+      "authors": [
+        {
+          "given": "Joseph",
+          "family": "Nasser"
+        },
+        {
+          "given": "Drew T.",
+          "family": "Bergman"
+        },
+        {
+          "given": "Charles P.",
+          "family": "Fulco"
+        },
+        {
+          "given": "Philine",
+          "family": "Guckelberger"
+        },
+        {
+          "given": "Benjamin R.",
+          "family": "Doughty"
+        },
+        {
+          "given": "Tejal A.",
+          "family": "Patwardhan"
+        },
+        {
+          "given": "Thouis R.",
+          "family": "Jones"
+        },
+        {
+          "given": "Tung H.",
+          "family": "Nguyen"
+        },
+        {
+          "given": "Jacob C.",
+          "family": "Ulirsch"
+        },
+        {
+          "given": "Fritz",
+          "family": "Lekschas"
+        },
+        {
+          "given": "Kristy",
+          "family": "Mualim"
+        },
+        {
+          "given": "Heini M.",
+          "family": "Natri"
+        },
+        {
+          "given": "Elle M.",
+          "family": "Weeks"
+        },
+        {
+          "given": "Glen",
+          "family": "Munson"
+        },
+        {
+          "given": "Michael",
+          "family": "Kane"
+        },
+        {
+          "given": "Helen Y.",
+          "family": "Kang"
+        },
+        {
+          "given": "Ang",
+          "family": "Cui"
+        },
+        {
+          "given": "John P.",
+          "family": "Ray"
+        },
+        {
+          "given": "Thomas M.",
+          "family": "Eisenhaure"
+        },
+        {
+          "given": "Ryan L.",
+          "family": "Collins"
+        },
+        {
+          "given": "Kushal",
+          "family": "Dey"
+        },
+        {
+          "given": "Hanspeter",
+          "family": "Pfister"
+        },
+        {
+          "given": "Alkes L.",
+          "family": "Price"
+        },
+        {
+          "given": "Charles B.",
+          "family": "Epstein"
+        },
+        {
+          "given": "Anshul",
+          "family": "Kundaje"
+        },
+        {
+          "given": "Ramnik J.",
+          "family": "Xavier"
+        },
+        {
+          "given": "Mark J.",
+          "family": "Daly"
+        },
+        {
+          "given": "Hailiang",
+          "family": "Huang"
+        },
+        {
+          "given": "Hilary K.",
+          "family": "Finucane"
+        },
+        {
+          "given": "Nir",
+          "family": "Hacohen"
+        },
+        {
+          "given": "Eric S.",
+          "family": "Lander"
+        },
+        {
+          "given": "Jesse M.",
+          "family": "Engreitz"
+        }
+      ],
+      "year": 2021,
+      "journal": "Nature",
+      "volume": "593",
+      "issue": "7858",
+      "pages": "238-243",
+      "article_number": null,
+      "doi": "10.1038/s41586-021-03446-x",
+      "url": "https://www.nature.com/articles/s41586-021-03446-x",
+      "primary_verification_urls": [
+        "https://www.nature.com/articles/s41586-021-03446-x",
+        "https://pubmed.ncbi.nlm.nih.gov/33828297/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9153265/"
+      ],
+      "metadata_source_urls": [
+        "https://api.crossref.org/works/10.1038/s41586-021-03446-x"
+      ],
+      "verified_claim": "Activity-by-Contact maps link candidate enhancers to genes across many human cell types, highlighting cell-context specificity of enhancer-gene predictions.",
+      "suggested_section": "Related work: regulatory-context transfer",
+      "checked_date": "2026-12-02",
+      "integration_caution": "Background on context-dependent enhancer-gene maps; these maps were not evaluated as an external reference in the present study.",
+      "verification_basis": "Publisher-deposited Crossref metadata and the author/publisher abstract or public primary citation record; selected full-text passages are available in the indexed PMC records. No original assay outcomes were downloaded.",
+      "category": "Biological evidence and experimental validation",
+      "cited_in_sections": [
+        "2.4 Perturbation responses and enhancer linkage"
+      ]
+    },
+    {
+      "key": "gnw",
+      "type": "article",
+      "title": "GeneNetWeaver: in silico benchmark generation and performance profiling of network inference methods",
+      "authors": [
+        {
+          "given": "Thomas",
+          "family": "Schaffter"
+        },
+        {
+          "given": "Daniel",
+          "family": "Marbach"
+        },
+        {
+          "given": "Dario",
+          "family": "Floreano"
+        }
+      ],
+      "year": 2011,
+      "journal": "Bioinformatics",
+      "volume": "27",
+      "issue": "16",
+      "pages": "2263--2270",
+      "article_number": null,
+      "doi": "10.1093/bioinformatics/btr373",
+      "url": "https://academic.oup.com/bioinformatics/article/27/16/2263/254752",
+      "primary_verification_urls": [
+        "https://academic.oup.com/bioinformatics/article/27/16/2263/254752",
+        "https://gnw.sourceforge.net/resources/Schaffter2011.pdf",
+        "https://api.crossref.org/works/10.1093/bioinformatics/btr373"
+      ],
+      "verified_claim": "GeneNetWeaver generates dynamical regulatory-network benchmarks and diagnoses systematic reconstruction errors using network motifs; it supplied DREAM network-inference challenges.",
+      "suggested_section": "Related work: benchmark design and simulation diversity; future evaluation.",
+      "checked_date": "2026-12-02",
+      "publication_status": "published",
+      "verification_notes": "Publisher metadata and the authors software-site copy of the published article were verified. This manuscript did not run GeneNetWeaver.",
+      "category": "Evaluation, uncertainty and source attribution",
+      "cited_in_sections": [
+        "2.6 Benchmark design, selection and uncertainty"
+      ]
+    },
+    {
+      "key": "sergio",
+      "type": "article",
+      "title": "SERGIO: A Single-Cell Expression Simulator Guided by Gene Regulatory Networks",
+      "authors": [
+        {
+          "given": "Payam",
+          "family": "Dibaeinia"
+        },
+        {
+          "given": "Saurabh",
+          "family": "Sinha"
+        }
+      ],
+      "year": 2020,
+      "journal": "Cell Systems",
+      "volume": "11",
+      "issue": "3",
+      "pages": "252--271.e11",
+      "article_number": null,
+      "doi": "10.1016/j.cels.2020.08.003",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7530147/",
+      "primary_verification_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S2405471220302878",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7530147/",
+        "https://api.crossref.org/works/10.1016/j.cels.2020.08.003"
+      ],
+      "verified_claim": "SERGIO simulates single-cell expression from a supplied GRN, including stochastic transcription, multiple cell types and technical noise, supporting benchmark questions beyond a small static DAG generator.",
+      "suggested_section": "Related work: benchmark design and future evaluation.",
+      "checked_date": "2026-12-02",
+      "publication_status": "published",
+      "verification_notes": "Final published issue and pages are 11(3):252–271.e11, confirmed by Crossref and the PMC final-publication header. SERGIO was not run in this study.",
+      "category": "Evaluation, uncertainty and source attribution",
+      "cited_in_sections": [
+        "2.6 Benchmark design, selection and uncertainty"
+      ]
+    },
+    {
+      "key": "dream3",
+      "type": "article",
+      "title": "Towards a Rigorous Assessment of Systems Biology Models: The DREAM3 Challenges",
+      "authors": [
+        {
+          "given": "Robert J.",
+          "family": "Prill"
+        },
+        {
+          "given": "Daniel",
+          "family": "Marbach"
+        },
+        {
+          "given": "Julio",
+          "family": "Saez-Rodriguez"
+        },
+        {
+          "given": "Peter K.",
+          "family": "Sorger"
+        },
+        {
+          "given": "Leonidas G.",
+          "family": "Alexopoulos"
+        },
+        {
+          "given": "Xiaowei",
+          "family": "Xue"
+        },
+        {
+          "given": "Neil D.",
+          "family": "Clarke"
+        },
+        {
+          "given": "Gregoire",
+          "family": "Altan-Bonnet"
+        },
+        {
+          "given": "Gustavo",
+          "family": "Stolovitzky"
+        }
+      ],
+      "year": 2010,
+      "journal": "PLOS ONE",
+      "volume": "5",
+      "issue": "2",
+      "pages": null,
+      "article_number": "e9202",
+      "doi": "10.1371/journal.pone.0009202",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0009202",
+      "primary_verification_urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0009202",
+        "https://journals.plos.org/plosone/article?id=10.1371/annotation/f633213a-dc4f-4bee-b6c5-72d50e7073b8",
+        "https://api.crossref.org/works/10.1371/journal.pone.0009202"
+      ],
+      "verified_claim": "DREAM3 evaluated network reconstruction and prediction of withheld measurements as distinct tasks, illustrating why structural truth and predictive fit need separate assessments.",
+      "suggested_section": "Related work: endpoint definitions.",
+      "checked_date": "2026-12-02",
+      "publication_status": "published",
+      "verification_notes": "The linked March 2010 correction was read: it only corrects a missing digit in a funding grant number, not the scientific claim used here.",
+      "category": "Evaluation, uncertainty and source attribution",
+      "cited_in_sections": [
+        "2.6 Benchmark design, selection and uncertainty"
+      ]
+    },
+    {
+      "key": "cawley2010",
+      "type": "article",
+      "title": "On Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation",
+      "authors": [
+        {
+          "given": "Gavin C.",
+          "family": "Cawley"
+        },
+        {
+          "given": "Nicola L. C.",
+          "family": "Talbot"
+        }
+      ],
+      "year": 2010,
+      "journal": "Journal of Machine Learning Research",
+      "volume": "11",
+      "issue": "70",
+      "pages": "2079--2107",
+      "article_number": null,
+      "doi": null,
+      "url": "https://www.jmlr.org/papers/v11/cawley10a.html",
+      "primary_verification_urls": [
+        "https://www.jmlr.org/papers/v11/cawley10a.html",
+        "https://www.jmlr.org/papers/volume11/cawley10a/cawley10a.pdf",
+        "https://www.jmlr.org/papers/v11/cawley10a.bib"
+      ],
+      "verified_claim": "Optimizing a noisy finite-sample model-selection criterion can overfit that criterion and create selection bias in reported performance; the magnitude can rival between-algorithm differences.",
+      "suggested_section": "Related work: model selection and leakage; Methods: nested selection rationale.",
+      "checked_date": "2026-12-02",
+      "publication_status": "published",
+      "verification_notes": "JMLR article number 70 is the publisher publication-number convention. The publisher does not list a DOI; none is invented. Exact publisher BibTeX was downloaded and checked.",
+      "publisher_bibtex_file": "cawley2010_publisher.bib",
+      "category": "Evaluation, uncertainty and source attribution",
+      "cited_in_sections": [
+        "2.6 Benchmark design, selection and uncertainty"
+      ]
+    },
+    {
+      "key": "varoquaux2018",
+      "type": "article",
+      "title": "Cross-validation failure: Small sample sizes lead to large error bars",
+      "authors": [
+        {
+          "given": "Gaël",
+          "family": "Varoquaux"
+        }
+      ],
+      "year": 2018,
+      "journal": "NeuroImage",
+      "volume": "180",
+      "issue": "Part A",
+      "pages": "68--77",
+      "article_number": null,
+      "doi": "10.1016/j.neuroimage.2017.06.061",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1053811917305311",
+      "primary_verification_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S1053811917305311",
+        "https://pubmed.ncbi.nlm.nih.gov/28655633/",
+        "https://api.crossref.org/works/10.1016/j.neuroimage.2017.06.061"
+      ],
+      "verified_claim": "Experiments in predictive neuroimaging demonstrate large sampling uncertainty in small-sample cross-validation and show that standard errors across folds can substantially understate it.",
+      "suggested_section": "Related work: uncertainty; Discussion: conditional uncertainty limits.",
+      "checked_date": "2026-12-02",
+      "publication_status": "published",
+      "verification_notes": "Full publisher abstract was retrieved in search; direct page open was blocked. Crossref and PubMed publisher-deposited metadata confirm the 2018 volume/pages; 2017 is the online DOI year, not the final issue year. Do not transfer the paper-specific numerical error magnitude to GRN data.",
+      "category": "Evaluation, uncertainty and source attribution",
+      "cited_in_sections": [
+        "2.6 Benchmark design, selection and uncertainty"
+      ]
+    },
+    {
+      "key": "saito2015",
+      "type": "article",
+      "title": "The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets",
+      "authors": [
+        {
+          "given": "Takaya",
+          "family": "Saito"
+        },
+        {
+          "given": "Marc",
+          "family": "Rehmsmeier"
+        }
+      ],
+      "year": 2015,
+      "journal": "PLOS ONE",
+      "volume": "10",
+      "issue": "3",
+      "pages": null,
+      "article_number": "e0118432",
+      "doi": "10.1371/journal.pone.0118432",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0118432",
+      "primary_verification_urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0118432",
+        "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0118432&type=printable",
+        "https://api.crossref.org/works/10.1371/journal.pone.0118432"
+      ],
+      "verified_claim": "Precision–recall evaluation directly expresses the fraction of correct positive predictions and responds to class prevalence, complementing ROC analysis under class imbalance.",
+      "suggested_section": "Methods: synthetic endpoints; Discussion: complementary endpoints.",
+      "checked_date": "2026-12-02",
+      "publication_status": "published",
+      "verification_notes": "The primary publisher PDF was read. Cite as support for PR/ROC interpretation, not as the implementation source for noninterpolated average precision.",
+      "category": "Evaluation, uncertainty and source attribution",
+      "cited_in_sections": [
+        "Complementary endpoints"
+      ]
+    },
+    {
+      "key": "efron1979",
+      "type": "article",
+      "title": "Bootstrap Methods: Another Look at the Jackknife",
+      "authors": [
+        {
+          "given": "B.",
+          "family": "Efron"
+        }
+      ],
+      "year": 1979,
+      "journal": "The Annals of Statistics",
+      "volume": "7",
+      "issue": "1",
+      "pages": "1--26",
+      "article_number": null,
+      "doi": "10.1214/aos/1176344552",
+      "url": "https://projecteuclid.org/journals/annals-of-statistics/volume-7/issue-1/Bootstrap-Methods-Another-Look-at-the-Jackknife/10.1214/aos/1176344552.full",
+      "primary_verification_urls": [
+        "https://projecteuclid.org/journals/annals-of-statistics/volume-7/issue-1/Bootstrap-Methods-Another-Look-at-the-Jackknife/10.1214/aos/1176344552.full",
+        "https://blogs.helsinki.fi/bk-club/files/2012/05/Efron_Bootstrap_AS1979.pdf"
+      ],
+      "verified_claim": "The bootstrap estimates a statistic sampling distribution by resampling from the empirical data distribution; the reference supplies the foundational resampling principle.",
+      "suggested_section": "Methods: citation at first bootstrap mention.",
+      "checked_date": "2026-12-02",
+      "publication_status": "published",
+      "verification_notes": "Publisher citation/abstract were verified in search; the original Annals article scan was read visually on its first content page. Crossref request returned 429 and was not used. The canonical Annals DOI is used, not the later Springer reprint DOI. This reference alone does not validate the manuscript-specific stratification or interval coverage.",
+      "category": "Evaluation, uncertainty and source attribution",
+      "cited_in_sections": [
+        "3.6 Synthetic selection, endpoints and uncertainty"
+      ]
+    },
+    {
+      "key": "nadeau2003",
+      "type": "article",
+      "title": "Inference for the Generalization Error",
+      "authors": [
+        {
+          "given": "Claude",
+          "family": "Nadeau"
+        },
+        {
+          "given": "Yoshua",
+          "family": "Bengio"
+        }
+      ],
+      "year": 2003,
+      "journal": "Machine Learning",
+      "volume": "52",
+      "issue": "3",
+      "pages": "239--281",
+      "article_number": null,
+      "doi": "10.1023/A:1024068626366",
+      "url": "https://link.springer.com/article/10.1023/A:1024068626366",
+      "primary_verification_urls": [
+        "https://link.springer.com/article/10.1023/A:1024068626366",
+        "https://api.crossref.org/works/10.1023/A:1024068626366"
+      ],
+      "verified_claim": "Variance assessment for comparing learning procedures must consider randomness in training data as well as test examples; using only test variation can underestimate uncertainty.",
+      "suggested_section": "Methods: conditional evaluation estimand; Discussion: limitations.",
+      "checked_date": "2026-12-02",
+      "publication_status": "published",
+      "verification_notes": "Use to distinguish conditional evaluation from learning-procedure variability. No corrected-resampling test from this paper was run in GCEV.",
+      "category": "Evaluation, uncertainty and source attribution",
+      "cited_in_sections": [
+        "2.6 Benchmark design, selection and uncertainty"
+      ]
+    },
+    {
+      "key": "morris2019",
+      "type": "article",
+      "title": "Using simulation studies to evaluate statistical methods",
+      "authors": [
+        {
+          "given": "Tim P.",
+          "family": "Morris"
+        },
+        {
+          "given": "Ian R.",
+          "family": "White"
+        },
+        {
+          "given": "Michael J.",
+          "family": "Crowther"
+        }
+      ],
+      "year": 2019,
+      "journal": "Statistics in Medicine",
+      "volume": "38",
+      "issue": "11",
+      "pages": "2074--2102",
+      "article_number": null,
+      "doi": "10.1002/sim.8086",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/sim.8086",
+      "primary_verification_urls": [
+        "https://onlinelibrary.wiley.com/doi/full/10.1002/sim.8086",
+        "https://pubmed.ncbi.nlm.nih.gov/30652356/",
+        "https://api.crossref.org/works/10.1002/sim.8086"
+      ],
+      "verified_claim": "The ADEMP framework separates simulation aims, data-generating mechanisms, estimands, methods and performance measures and emphasizes finite-repetition uncertainty.",
+      "suggested_section": "Related work: simulation reporting; Methods: design scope.",
+      "checked_date": "2026-12-02",
+      "publication_status": "published",
+      "verification_notes": "A methodological tutorial introducing the ADEMP reporting framework. Do not imply the historical protocol prospectively followed this paper, or that an additional Monte Carlo uncertainty analysis was performed.",
+      "category": "Evaluation, uncertainty and source attribution",
+      "cited_in_sections": [
+        "2.6 Benchmark design, selection and uncertainty"
+      ]
+    },
+    {
+      "key": "fisher2019",
+      "type": "article",
+      "title": "All Models are Wrong, but Many are Useful: Learning a Variable's Importance by Studying an Entire Class of Prediction Models Simultaneously",
+      "authors": [
+        {
+          "given": "Aaron",
+          "family": "Fisher"
+        },
+        {
+          "given": "Cynthia",
+          "family": "Rudin"
+        },
+        {
+          "given": "Francesca",
+          "family": "Dominici"
+        }
+      ],
+      "year": 2019,
+      "journal": "Journal of Machine Learning Research",
+      "volume": "20",
+      "issue": "177",
+      "pages": "1--81",
+      "article_number": null,
+      "doi": null,
+      "url": "https://www.jmlr.org/papers/v20/18-760.html",
+      "primary_verification_urls": [
+        "https://www.jmlr.org/papers/v20/18-760.html",
+        "https://www.jmlr.org/papers/v20/18-760.bib"
+      ],
+      "verified_claim": "Model class reliance characterizes a range of variable-importance values over well-performing models; importance of a variable can differ between similarly accurate models.",
+      "suggested_section": "Related work: evidence contribution; Discussion: meaning of learned weights.",
+      "checked_date": "2026-12-02",
+      "publication_status": "published",
+      "verification_notes": "JMLR publication number 177. The publisher does not list a DOI. GCEV does not compute model class reliance. Exact publisher BibTeX was downloaded and checked.",
+      "publisher_bibtex_file": "fisher2019_publisher.bib",
+      "category": "Evaluation, uncertainty and source attribution",
+      "cited_in_sections": [
+        "2.5 Evidence contribution and explanatory quantities"
+      ]
+    },
+    {
+      "key": "covert2021",
+      "type": "article",
+      "title": "Explaining by Removing: A Unified Framework for Model Explanation",
+      "authors": [
+        {
+          "given": "Ian",
+          "family": "Covert"
+        },
+        {
+          "given": "Scott",
+          "family": "Lundberg"
+        },
+        {
+          "given": "Su-In",
+          "family": "Lee"
+        }
+      ],
+      "year": 2021,
+      "journal": "Journal of Machine Learning Research",
+      "volume": "22",
+      "issue": "209",
+      "pages": "1--90",
+      "article_number": null,
+      "doi": null,
+      "url": "https://jmlr.org/papers/v22/20-1316.html",
+      "primary_verification_urls": [
+        "https://jmlr.org/papers/v22/20-1316.html",
+        "https://www.jmlr.org/papers/volume22/20-1316/20-1316.pdf",
+        "https://jmlr.org/papers/v22/20-1316.bib"
+      ],
+      "verified_claim": "Removal-based explanations depend on how information is removed, which model behavior is explained and how influence is summarized; these choices define distinct explanatory quantities.",
+      "suggested_section": "Related work: evidence contribution; Discussion: fixed-selector versus retrained-pipeline ablations.",
+      "checked_date": "2026-12-02",
+      "publication_status": "published",
+      "verification_notes": "JMLR publication number 209. Publisher abstract lists Ian Covert; PDF byline has Ian C. Covert. Either yields the same identifiable author; the publisher bibliography form is preferred. No DOI listed. Do not imply GCEV implements SHAP or this framework. Exact publisher BibTeX was downloaded and checked.",
+      "publisher_bibtex_file": "covert2021_publisher.bib",
+      "category": "Evaluation, uncertainty and source attribution",
+      "cited_in_sections": [
+        "2.5 Evidence contribution and explanatory quantities"
+      ]
+    },
+    {
+      "key": "kapoor2023",
+      "type": "article",
+      "title": "Leakage and the reproducibility crisis in machine-learning-based science",
+      "authors": [
+        {
+          "given": "Sayash",
+          "family": "Kapoor"
+        },
+        {
+          "given": "Arvind",
+          "family": "Narayanan"
+        }
+      ],
+      "year": 2023,
+      "journal": "Patterns",
+      "volume": "4",
+      "issue": "9",
+      "pages": null,
+      "article_number": "100804",
+      "doi": "10.1016/j.patter.2023.100804",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10499856/",
+      "primary_verification_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10499856/",
+        "https://doi.org/10.1016/j.patter.2023.100804",
+        "https://api.crossref.org/works/10.1016/j.patter.2023.100804"
+      ],
+      "verified_claim": "Leakage can enter preprocessing, model fitting, selection and evaluation; reproducible code alone does not establish that performance estimates support the claimed target population.",
+      "suggested_section": "Related work: evaluation design and leakage; Discussion: reproduction limits.",
+      "checked_date": "2026-12-02",
+      "publication_status": "published",
+      "verification_notes": "Published study includes a leakage taxonomy and an empirical reproducibility investigation; use those contributions, not unsupported generalization of the specific civil-war findings to biology.",
+      "category": "Evaluation, uncertainty and source attribution",
+      "cited_in_sections": [
+        "2.6 Benchmark design, selection and uncertainty"
+      ]
+    },
+    {
+      "key": "lakens2017",
+      "type": "article",
+      "title": "Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses",
+      "authors": [
+        {
+          "given": "Daniël",
+          "family": "Lakens"
+        }
+      ],
+      "year": 2017,
+      "journal": "Social Psychological and Personality Science",
+      "volume": "8",
+      "issue": "4",
+      "pages": "355--362",
+      "article_number": null,
+      "doi": "10.1177/1948550617697177",
+      "url": "https://journals.sagepub.com/doi/full/10.1177/1948550617697177",
+      "primary_verification_urls": [
+        "https://journals.sagepub.com/doi/full/10.1177/1948550617697177",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5502906/",
+        "https://api.crossref.org/works/10.1177/1948550617697177"
+      ],
+      "verified_claim": "Failure to reject a zero effect does not establish practical equivalence; an equivalence conclusion requires a corresponding design and prespecified meaningful bounds.",
+      "suggested_section": "Discussion 5.1: unmet superiority is not equivalence.",
+      "checked_date": "2026-12-02",
+      "publication_status": "published",
+      "verification_notes": "Publisher page and PMC include the subtitle; Crossref stores the subtitle separately. No equivalence tests were added or performed for this manuscript.",
+      "category": "Evaluation, uncertainty and source attribution",
+      "cited_in_sections": [
+        "5.1 What the controlled comparisons establish"
+      ]
+    }
+  ],
+  "all_citation_locations": {
+    "beeline": [
+      "1 Introduction",
+      "2.6 Benchmark design, selection and uncertainty"
+    ],
+    "scenic": [
+      "1 Introduction",
+      "2.2 Multimodal evidence and adaptive prior integration"
+    ],
+    "scenicplus": [
+      "1 Introduction",
+      "2.2 Multimodal evidence and adaptive prior integration"
+    ],
+    "celloracle": [
+      "1 Introduction",
+      "2.2 Multimodal evidence and adaptive prior integration"
+    ],
+    "encode": [
+      "1 Introduction",
+      "3.7 K562 cohort and biological evidence representations"
+    ],
+    "integration2024": [
+      "1 Introduction",
+      "2.2 Multimodal evidence and adaptive prior integration"
+    ],
+    "genes2reg": [
+      "1 Introduction",
+      "2.2 Multimodal evidence and adaptive prior integration"
+    ],
+    "genie3": [
+      "2.1 Expression based and temporal network inference"
+    ],
+    "grnboost2": [
+      "2.1 Expression based and temporal network inference"
+    ],
+    "pidc": [
+      "2.1 Expression based and temporal network inference"
+    ],
+    "aracne": [
+      "2.1 Expression based and temporal network inference"
+    ],
+    "clr": [
+      "2.1 Expression based and temporal network inference"
+    ],
+    "tigress": [
+      "2.1 Expression based and temporal network inference"
+    ],
+    "scode": [
+      "2.1 Expression based and temporal network inference"
+    ],
+    "grisli": [
+      "2.1 Expression based and temporal network inference"
+    ],
+    "sincerities": [
+      "2.1 Expression based and temporal network inference"
+    ],
+    "dyngenie3": [
+      "2.1 Expression based and temporal network inference"
+    ],
+    "scribe": [
+      "2.1 Expression based and temporal network inference"
+    ],
+    "panda": [
+      "2.2 Multimodal evidence and adaptive prior integration"
+    ],
+    "inferelator": [
+      "2.2 Multimodal evidence and adaptive prior integration"
+    ],
+    "linger": [
+      "2.2 Multimodal evidence and adaptive prior integration"
+    ],
+    "peca": [
+      "2.2 Multimodal evidence and adaptive prior integration"
+    ],
+    "pando": [
+      "2.2 Multimodal evidence and adaptive prior integration"
+    ],
+    "tripod": [
+      "2.2 Multimodal evidence and adaptive prior integration"
+    ],
+    "irena": [
+      "2.2 Multimodal evidence and adaptive prior integration"
+    ],
+    "dictys": [
+      "2.2 Multimodal evidence and adaptive prior integration"
+    ],
+    "cespgrn": [
+      "2.2 Multimodal evidence and adaptive prior integration"
+    ],
+    "granie": [
+      "2.2 Multimodal evidence and adaptive prior integration"
+    ],
+    "glmprior": [
+      "2.2 Multimodal evidence and adaptive prior integration"
+    ],
+    "jolma2013": [
+      "2.3 Experimental meaning and resolution of regulatory evidence"
+    ],
+    "yin2017": [
+      "2.3 Experimental meaning and resolution of regulatory evidence"
+    ],
+    "lambert2018": [
+      "2.3 Experimental meaning and resolution of regulatory evidence"
+    ],
+    "fimo": [
+      "2.3 Experimental meaning and resolution of regulatory evidence"
+    ],
+    "buenrostro2013": [
+      "2.3 Experimental meaning and resolution of regulatory evidence"
+    ],
+    "vierstra2020": [
+      "2.3 Experimental meaning and resolution of regulatory evidence"
+    ],
+    "dixit2016": [
+      "2.4 Perturbation responses and enhancer linkage"
+    ],
+    "adamson2016": [
+      "2.4 Perturbation responses and enhancer linkage"
+    ],
+    "norman2019": [
+      "2.4 Perturbation responses and enhancer linkage"
+    ],
+    "replogle2022": [
+      "2.4 Perturbation responses and enhancer linkage"
+    ],
+    "gasperini2019": [
+      "2.4 Perturbation responses and enhancer linkage"
+    ],
+    "fulco2019": [
+      "2.4 Perturbation responses and enhancer linkage"
+    ],
+    "nasser2021": [
+      "2.4 Perturbation responses and enhancer linkage"
+    ],
+    "beargrn": [
+      "2.5 Evidence contribution and explanatory quantities",
+      "5.2 A source must be able to affect the decision being valued"
+    ],
+    "fisher2019": [
+      "2.5 Evidence contribution and explanatory quantities"
+    ],
+    "covert2021": [
+      "2.5 Evidence contribution and explanatory quantities"
+    ],
+    "dream3": [
+      "2.6 Benchmark design, selection and uncertainty"
+    ],
+    "dream5": [
+      "2.6 Benchmark design, selection and uncertainty"
+    ],
+    "streamline": [
+      "2.6 Benchmark design, selection and uncertainty"
+    ],
+    "causalbench": [
+      "2.6 Benchmark design, selection and uncertainty"
+    ],
+    "xue2023": [
+      "2.6 Benchmark design, selection and uncertainty"
+    ],
+    "gnw": [
+      "2.6 Benchmark design, selection and uncertainty"
+    ],
+    "sergio": [
+      "2.6 Benchmark design, selection and uncertainty"
+    ],
+    "morris2019": [
+      "2.6 Benchmark design, selection and uncertainty"
+    ],
+    "varma2006": [
+      "2.6 Benchmark design, selection and uncertainty"
+    ],
+    "cawley2010": [
+      "2.6 Benchmark design, selection and uncertainty"
+    ],
+    "kapoor2023": [
+      "2.6 Benchmark design, selection and uncertainty"
+    ],
+    "nadeau2003": [
+      "2.6 Benchmark design, selection and uncertainty"
+    ],
+    "varoquaux2018": [
+      "2.6 Benchmark design, selection and uncertainty"
+    ],
+    "ridge": [
+      "3.2 Predictive loss and evidence-assisted scores"
+    ],
+    "sklearn": [
+      "3.2 Predictive loss and evidence-assisted scores"
+    ],
+    "efron1979": [
+      "3.6 Synthetic selection, endpoints and uncertainty"
+    ],
+    "gencode": [
+      "3.7 K562 cohort and biological evidence representations"
+    ],
+    "jaspar": [
+      "3.7 K562 cohort and biological evidence representations"
+    ],
+    "ucsc": [
+      "3.7 K562 cohort and biological evidence representations"
+    ],
+    "bh": [
+      "3.7 K562 cohort and biological evidence representations"
+    ],
+    "lakens2017": [
+      "5.1 What the controlled comparisons establish"
+    ],
+    "saito2015": [
+      "Complementary endpoints"
+    ],
+    "landt2012": [
+      "5.4 Scope of the biological evidence"
+    ],
+    "idr2011": [
+      "5.4 Scope of the biological evidence"
+    ],
+    "gcevdata": [
+      "Data and code availability"
+    ]
+  },
+  "scope": "New references contextualize existing methods and findings. No newly cited algorithm, simulator, assay analysis or equivalence test was performed."
+}

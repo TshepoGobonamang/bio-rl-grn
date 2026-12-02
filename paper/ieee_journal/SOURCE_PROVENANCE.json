@@ -1,0 +1,261 @@
+{
+  "prepared_date": "2026-12-02",
+  "project": "CIBB Recalibration / Bio-RL-GRN / GCEV",
+  "repository": "https://github.com/TshepoGobonamang/bio-rl-grn",
+  "base_manuscript_commit": "ffa89a0f6ff8ceb57f6a9f93bc6111c4548e1948",
+  "scientific_evidence_snapshot": "4328d45ec196a1dc05d46a6e36dc8480810597cb",
+  "original_manuscript_source": {
+    "path": "paper/manuscript_source.md",
+    "sha256": "08ba755c963ddc193f92d435cf77ced599b8db86254f35ede8ebdee001bbb605"
+  },
+  "original_evidence_ledger": {
+    "path": "paper/data/evidence_ledger.json",
+    "sha256": "ad1ca71d9292a6b38a5517b8e6122f2308c462d616df7b8be4573e5b2ba9422e",
+    "entry_count": 94
+  },
+  "saved_data_sources": [
+    {
+      "repository_path": "paper/data/S32_mechanism/mechanism_decision.json",
+      "sha256": "019a1860d72eb39e052c5584f64e522b7a948ac625063c724ebeac7d48fe1bfb",
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/S32_mechanism/mechanism_decision.json"
+    },
+    {
+      "repository_path": "paper/data/S32_parent/parent_state_decision.json",
+      "sha256": "e659b11620677eb0efb3c34910c73f5b1e769329a8a19df1e1e714230bf2a5ce",
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/S32_parent/parent_state_decision.json"
+    },
+    {
+      "repository_path": "paper/data/k562_all24_contrasts.csv",
+      "sha256": "e9b1639bb547a7f8851e23d5798015f0262b8c56319078cc1a022adbb426a281",
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/k562_all24_contrasts.csv"
+    },
+    {
+      "repository_path": "paper/data/k562_all56_summary.csv",
+      "sha256": "d3e2f8b8d7927f20b6a2710e3ff3d5c4252647289222c4182e632ab50292ac9f",
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/paper/data/k562_all56_summary.csv"
+    },
+    {
+      "repository_path": "reports/biov7_k562_2026_11_27/source_action_audit.csv",
+      "sha256": "e4fc89fb81ebd1fd8c68dbfb797af0052383779ec13bc14a894d68f881b3ef0c",
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/reports/biov7_k562_2026_11_27/source_action_audit.csv"
+    }
+  ],
+  "added_table_mapping": {
+    "E1": "IEEE Table VI: eight K562 cases",
+    "E2": "IEEE Table IV: five secondary synthetic contrasts",
+    "E3": "IEEE Table VII: fourteen source-utility audit rows"
+  },
+  "source_package_inputs": [
+    {
+      "path": "CITATION_CHECK.json",
+      "bytes": 1212,
+      "sha256": "1d5f6d7d55b96dba211df9365968630122152f7ed461cae62f9785f6bea312d1"
+    },
+    {
+      "path": "CITATION_MAP.csv",
+      "bytes": 12700,
+      "sha256": "d84b65b80f64f338aa3049017124508b15d89e34ea51533a6ddb97a5d2c3e9f8"
+    },
+    {
+      "path": "README.md",
+      "bytes": 12605,
+      "sha256": "513d3487d8a4a34e1a8d857100f7b71f75ebb03ce4da171621e994870ce9a47a"
+    },
+    {
+      "path": "REFERENCE_AUDIT.json",
+      "bytes": 106824,
+      "sha256": "3d958ad61fdc2b4bd452f180015f53bf653fba38973aa629dbdac951a3bd2cb8"
+    },
+    {
+      "path": "REFERENCE_AUDIT.md",
+      "bytes": 20072,
+      "sha256": "48b7de2817ce0dcb0cf80d89821b841fd44623dc0c7f788e93b612e9a760c8d1"
+    },
+    {
+      "path": "REVISION_HISTORY.md",
+      "bytes": 5996,
+      "sha256": "c122fadc7a543105c5c1fe3b2c162ab3d2aece34ea277c5b564dc885fa07e749"
+    },
+    {
+      "path": "VALIDATION.md",
+      "bytes": 6542,
+      "sha256": "6f6213160fc587d22f46b494ce026eacd9ed8602382351670809beb479fa79a9"
+    },
+    {
+      "path": "build.sh",
+      "bytes": 712,
+      "sha256": "813d2706ac3361e094ed73cea42170b2a324a4a70ce6877a4e66d971937186b5"
+    },
+    {
+      "path": "build_ieee.py",
+      "bytes": 12707,
+      "sha256": "d315e5b3d241422b7e2c08768ec7cb247c52be4b5ef99256424e31bbc9fd684a"
+    },
+    {
+      "path": "figures/F01_design.pdf",
+      "bytes": 22818,
+      "sha256": "59fe6f559ce039accc6a072ef5504db169f32f31ab395d9239fe1161b4c5ee8c"
+    },
+    {
+      "path": "figures/F02_synthetic_evaluation.pdf",
+      "bytes": 24200,
+      "sha256": "d892f2cff63b91f8bbb0c0748b345b864500f9c49f367c99d3cf3fc3c90c5153"
+    },
+    {
+      "path": "figures/F03_k562_prediction.pdf",
+      "bytes": 21304,
+      "sha256": "b263030d884f608c90bf4bb27a483b596777cc623ee23199bd876d3628bc2e06"
+    },
+    {
+      "path": "figures/F04_source_influence.pdf",
+      "bytes": 12496,
+      "sha256": "95eaf5a32a36cd7a6a2a73a0e382ede4327a82d1bfb996c1cba556f2687b6084"
+    },
+    {
+      "path": "main.tex",
+      "bytes": 115133,
+      "sha256": "5c168b6724189b63ff81b4a2fb1d0c0178048220c2bc5275ed26fb763701f29c"
+    },
+    {
+      "path": "package_manuscript.py",
+      "bytes": 13180,
+      "sha256": "f2497955133e30d7f35343c2fdefa13260140b9438d83bcf89d7f627e4291742"
+    },
+    {
+      "path": "references.bib",
+      "bytes": 38260,
+      "sha256": "cebc59b56460941dcfbf193a786ec8d8d66768a31e409850c0bd501446e5a461"
+    },
+    {
+      "path": "source_ieee.md",
+      "bytes": 104467,
+      "sha256": "81d5e73ffbae89b61b43a5b7da4542b65655cf8b39b367a3aa4feed2890f1a90"
+    },
+    {
+      "path": "supplementary_data/README.md",
+      "bytes": 5921,
+      "sha256": "1e271e7c6de6011a9aa394389a4caf8c38c0e6b6ad808e917999fc2134228cde"
+    },
+    {
+      "path": "supplementary_data/SAVED_RESULTS_MANIFEST.json",
+      "bytes": 15014,
+      "sha256": "8df8991923ce5d035730211e00651f3887c5688979deb4113f269e0f87bba765"
+    },
+    {
+      "path": "supplementary_data/table_E1_k562_eight_case_results_full_precision.csv",
+      "bytes": 9868,
+      "sha256": "2133f624c76599edfe48ed23de645ecb28a3479b464d1de7cb5061a16dd44ca2"
+    },
+    {
+      "path": "supplementary_data/table_E2_synthetic_secondary_contrasts_full_precision.csv",
+      "bytes": 2332,
+      "sha256": "d565eea70c0ae8302e6716cc99816652bdb2fbc448a43be31da66111330fba88"
+    },
+    {
+      "path": "supplementary_data/table_E3_source_utility_and_weights_full_precision.csv",
+      "bytes": 5269,
+      "sha256": "3bd31ee342f706d6d2e589cdce239de8ad1087c7333fd149fa4888aa90a1244e"
+    },
+    {
+      "path": "verify_references.py",
+      "bytes": 9990,
+      "sha256": "fe569900fe901c662f84b4fc012a427f075915560248becc34fc4d5115276702"
+    }
+  ],
+  "scope": {
+    "new_model_fits": false,
+    "new_hypothesis_tests": false,
+    "new_biological_outcomes": false,
+    "reserved_k562_test_cells_evaluated": 0,
+    "reserved_k562_test_cells_retained": 133,
+    "prior_review_files_preserved": true
+  },
+  "manuscript_data_commit": "f03eb30bfb4c3efcbf9651613394f87624a9fb77",
+  "previous_ieee_pdf_sha256": "f73b0ccbf98dfec13e37219676aca0c591433d41e4fb3809e54aabe8fe1aface",
+  "authorship": {
+    "authors_in_supplied_order": [
+      "Tshepo Gobonamang",
+      "Okaile Marumo",
+      "Mavuna Sebapalo",
+      "Pendukeni Phalaagae",
+      "Dimane Mpoeleng"
+    ],
+    "affiliation_first_four": "Botswana School of Business Sciences, Gaborone, Botswana",
+    "affiliation_dimane_mpoeleng": "Botswana International University of Science and Technology, Palapye, Botswana",
+    "corresponding_author": "Tshepo Gobonamang",
+    "corresponding_email": "tshepog@bac.ac.bw",
+    "source": "Author list and affiliation mapping supplied for this project on 7 July 2026 and retained in the prior journal template.",
+    "final_coauthor_approval_recorded": false
+  },
+  "editorial_evidence_sources": [
+    {
+      "repository_path": "scripts/biov5_scan_grch38_promoters.py",
+      "sha256": "9aed7685f23133465afbf089cee6015b32329fc955f64ac0c75b1c30a1ac3c3e",
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/scripts/biov5_scan_grch38_promoters.py"
+    },
+    {
+      "repository_path": "scripts/biov4b_select_tfaware_cohort.py",
+      "sha256": "98506b2400029b3428fae3f0583c06d43d86a67ef2c7d0a3b833520359e661f8",
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/scripts/biov4b_select_tfaware_cohort.py"
+    },
+    {
+      "repository_path": "reports/biov8_evidence_2026_11_27/jaspar_derivation_metadata_audit.csv",
+      "sha256": "542c79444a0e52f108ed1a303d11eee9f7fbf9348d306d945e870b8376dcc858",
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/reports/biov8_evidence_2026_11_27/jaspar_derivation_metadata_audit.csv"
+    },
+    {
+      "repository_path": "docs/BIOV4B_LOCKED_TF_AWARE_COHORT_2026_11_26.md",
+      "sha256": "1be5a69f167b35cdbb957b8feea92f1901a9824cd1895a27b4ab5fd9d6a3a907",
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/docs/BIOV4B_LOCKED_TF_AWARE_COHORT_2026_11_26.md"
+    },
+    {
+      "repository_path": "reports/BIOV5_REAL_GRCH38_JASPAR_PROMOTER_PRIOR_2026_11_27.md",
+      "sha256": "a3bcf068991cefd0cd479343dc6f2dc9dc2ae99edd0d3eeffe0d28bdacfde36e",
+      "pinned_url": "https://github.com/TshepoGobonamang/bio-rl-grn/blob/f03eb30bfb4c3efcbf9651613394f87624a9fb77/reports/BIOV5_REAL_GRCH38_JASPAR_PROMOTER_PRIOR_2026_11_27.md"
+    }
+  ],
+  "complete_saved_results_archive": {
+    "file_count": 32,
+    "source_commit": "f03eb30bfb4c3efcbf9651613394f87624a9fb77",
+    "manifest": "supplementary_data/SAVED_RESULTS_MANIFEST.json",
+    "manifest_sha256": "8df8991923ce5d035730211e00651f3887c5688979deb4113f269e0f87bba765",
+    "zip_directory": "supplementary_data/saved_results/",
+    "all_source_files_byte_identical_to_pinned_commit": true
+  },
+  "bibliography_expansion": {
+    "previous_count": 27,
+    "added_published_references": 43,
+    "current_cited_count": 70,
+    "current_doi_count": 64,
+    "new_preprints": 0,
+    "original_27_entry_bodies_unchanged": true,
+    "audit": "REFERENCE_AUDIT.json",
+    "audit_sha256": "3d958ad61fdc2b4bd452f180015f53bf653fba38973aa629dbdac951a3bd2cb8",
+    "claim_map": "REFERENCE_AUDIT.md",
+    "all_entries_cited_in_text": true,
+    "categories": {
+      "GRN_methods_and_representations": 15,
+      "biological_evidence_and_validation": 15,
+      "evaluation_uncertainty_attribution": 13
+    },
+    "scientific_results_unchanged": true
+  },
+  "citation_delivery": {
+    "edition": "70refs_verified_2026_12_02",
+    "citation_count": 70,
+    "previous_70_reference_pdf_sha256": "b66bc1ec675963cba747b49559f8d48dfdea634444ed8ada3847c088e9866f9f",
+    "current_review_pdf_sha256": "46db0d4472589ad6d7a0605bf7919899228bcd365e1a8b7380be0d51507ee782",
+    "bibliography_pdf_pages": [
+      19,
+      20,
+      21,
+      22
+    ],
+    "citation_map": "CITATION_MAP.csv",
+    "build_receipt": "CITATION_CHECK.json",
+    "compiled_review_pdf_in_source_zip": true,
+    "typesetting_inputs_changed": false,
+    "previous_27_and_70_reference_deliveries_shared_basename": true,
+    "reported_uploaded_pdf_available_for_comparison": false
+  }
+}

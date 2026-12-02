@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "status": "passed",
+  "minimum_references": 60,
+  "expected_count": 70,
+  "counts": {
+    "bibliography_entries": 70,
+    "unique_bibliography_keys": 70,
+    "unique_in_text_citation_keys": 70,
+    "unique_aux_citation_keys": 70,
+    "rendered_bibitems": 70,
+    "resolved_aux_labels": 70
+  },
+  "all_reference_sets_equal": true,
+  "numeric_labels_contiguous": true,
+  "reference_number_range": [
+    1,
+    70
+  ],
+  "forced_nocite_present": false,
+  "wildcard_citation_present": false,
+  "inputs": {
+    "main.tex": {
+      "bytes": 115133,
+      "sha256": "5c168b6724189b63ff81b4a2fb1d0c0178048220c2bc5275ed26fb763701f29c"
+    },
+    "references.bib": {
+      "bytes": 38260,
+      "sha256": "cebc59b56460941dcfbf193a786ec8d8d66768a31e409850c0bd501446e5a461"
+    },
+    "main.aux": {
+      "bytes": 25076,
+      "sha256": "8ead13f892616b814738ec4ed8439f4ae7a044de55e903ebc302cfff3c31092e"
+    },
+    "main.bbl": {
+      "bytes": 33103,
+      "sha256": "a030edef663d96bdc4979ae9e9e6ee5c5cd3a1b25d829d4a1df64e2c70332151"
+    },
+    "main.pdf": {
+      "bytes": 478126,
+      "sha256": "46db0d4472589ad6d7a0605bf7919899228bcd365e1a8b7380be0d51507ee782"
+    }
+  },
+  "errors": []
+}
