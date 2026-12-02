@@ -1,33 +1,40 @@
-# IEEE manuscript validation
+# IEEE manuscript validation — reference expansion
 
-Validated 2 December 2026. See `validation.json` for the exact file hashes and machine-readable results.
+Validated 2 December 2026 for the authored manuscript **A Controlled Evaluation of Graph Conditioned Evidence Weighting for Gene Regulatory Network Inference**.
 
-## Compilation and layout
+## Compiled document
 
-- The final PDF contains **19 pages**, exceeding the requested minimum of 15 pages.
-- The manuscript uses the unmodified **IEEEtran 1.8b** class with `journal,10pt,twocolumn` options and the unmodified **IEEEtran.bst 1.14** bibliography style. Page size is US Letter (612 × 792 PDF points); class-defined text width and column width are unchanged.
-- Compilation used pdfLaTeX, BibTeX and two further pdfLaTeX passes. The final log has no undefined citations, undefined cross-references, LaTeX errors or overfull horizontal/vertical boxes. BibTeX reports no warnings or errors.
-- A fresh extraction of the complete source ZIP compiled using `sh build.sh`. All 19 pages have identical extracted text and identical rendered pixels at 150 dpi to the reviewed PDF. The extraction includes the complete 32-file saved-results archive and requires no pre-existing auxiliary files.
-- All fonts are embedded, with no Type 3 fonts. The four supplied figure PDFs are the vector figures preserved from the earlier manuscript package.
-- Every page was rendered at 150 dpi and inspected individually. Pages 1–6, 7–12 and 13–19 passed their final visual review. Text, table cells, captions, equations, references and figure labels are legible and unclipped.
-- The manuscript has **4 figures, 11 tables (8 main and 3 appendix), 2 numbered algorithm descriptions, 17 displayed equations and 27 references**. The abstract has 247 whitespace-delimited words.
-- The final build retains one nonfatal `epstopdf` message because shell escape is disabled. All included figures are PDFs; no EPS conversion is requested or required.
+- 22 US Letter pages in unmodified IEEEtran 1.8b journal mode, 10 pt, two columns.
+- 4 vector figures, 11 tables (8 main and 3 appendix), 2 numbered algorithm descriptions and 17 displayed equations.
+- 70 references actually cited in the article, 64 printed DOIs, and the unchanged 247-word abstract.
+- All five authors, supplied affiliations and corresponding-author contact remain present.
+- The final pdfLaTeX/BibTeX sequence resolves all citations and references, with zero overfull boxes and zero BibTeX warnings or errors.
+- All fonts are embedded; no Type 3 fonts. PDF-only figures need no shell escape. The existing epstopdf shell-escape warning is harmless.
 
-The local validation runtime required a temporary TeX search-path/font-map setup. Those runtime repairs are outside this source package. Explicit English hyphenation minima of 2 and 3 are set in the manuscript, and complete table/figure references are protected against line breaks. Normal TeX Live, MiKTeX or Overleaf builds use the supplied standard class, bibliography style and ordinary LaTeX packages.
+PDF bytes: **478126**. SHA256: `b66bc1ec675963cba747b49559f8d48dfdea634444ed8ada3847c088e9866f9f`.
 
-The restored five-author byline, affiliation footnotes, public-data statement and AI-assistance acknowledgment render correctly. The final four changed pages were inspected again; all other page PNGs were byte-identical to the first reviewed render.
+## Bibliography and claim checks
 
-## Content and numerical preservation
+The original 27 BibTeX entry bodies are byte-preserved. The 43 additions cover 15 GRN-method/representation papers, 15 biological-evidence/validation sources and 13 evaluation/uncertainty/attribution papers. The printed bibliography contains 70 unique items. There are no duplicate keys or DOIs, missing entries, uncited records or forced `nocite` entries. No preprints were added.
 
-- The completion revision starts from the IEEE edition at commit `1101a7b8ed1aabd6385e26e8e902ef212a4820f2`, retaining the complete manuscript-data assembly at `f03eb30bfb4c3efcbf9651613394f87624a9fb77`, with scientific evidence snapshot `4328d45ec196a1dc05d46a6e36dc8480810597cb`.
-- The added tables cover all 8 saved K562 processing cases, 5 saved secondary synthetic contrasts and 14 saved source-utility audit rows. Their 99 displayed six-decimal values were reconciled against the saved numerical records; the full-precision CSVs are included.
-- Intervals and contrasts are the original saved estimates. They were not recalculated by subtracting rounded table entries. Repeated processing cases are not counted as independent biological replications.
-- All 27 citation keys and all 24 supplied DOIs are preserved. Bibliographic name parsing and publication metadata qualifications are documented in `BIBLIOGRAPHY_NOTES.md`. All 24 DOIs appear in the compiled bibliography.
-- No model was refitted, experimental hypothesis retested, confidence interval replaced or reserved K562 test cell evaluated while preparing this package. The three synthetic joint primary criteria remain unsuccessful. The primary K562 contrast remains inconclusive. Independent biological validation remains blocked at source qualification.
+Each thematic group was checked against primary publication records for authors, title, publication year, journal, volume/issue, pages or article identifier, DOI and the claim supported. All 43 added papers have an actual citation location. The [reference audit](REFERENCE_AUDIT.md) explains relevance and metadata decisions; [REFERENCE_AUDIT.json](REFERENCE_AUDIT.json) retains full records and verification URLs.
 
-- All eleven table environments and every six-decimal numerical value in the manuscript are unchanged from the previous IEEE edition. The bibliography and four figure PDFs are byte-identical to that edition.
-- All 32 files in the complete saved-results archive were compared with their exact bytes at the pinned manuscript-data commit. Their sizes, checksums and package paths are recorded in `supplementary_data/SAVED_RESULTS_MANIFEST.json`. The package copies these results without executing an analysis.
+## Preservation of scientific evidence
 
-## Review status
+The reference update leaves all 11 native table environments byte-identical to the preceding authored IEEE edition at `a5c6e14c93de47504cf4f939cad5139524ca7f79`. Every six-decimal numerical occurrence is unchanged. The complete Results section, abstract, equations and four vector figure files are preserved. The 99 six-decimal values in the three curated result tables retain their previously verified source matches.
 
-This is a complete authored scientific draft. The supplied author names and affiliations are restored. Factual declarations, final co-author approval, journal selection and a permanent archival release remain to be finalized, as listed in `AUTHOR_REVIEW.md`. Computational correctness and a completed manuscript do not establish biological validation or journal acceptance.
+The three full-precision CSVs, 32 archived saved-results files and 94-input evidence ledger retain their pinned identities. No experiment, refit, hypothesis test or new biological validation was performed. All 133 reserved K562 test cells remain unevaluated.
+
+## Visual review
+
+All pages were rendered at 150 dpi and inspected individually: pages 1–7 in the GRN review, 8–14 in the biology review and 15–22 in the evaluation review. Title/byline, two-column prose, numbered equations, all tables/figures, captions and the bibliography through [70] are complete and legible. No clipping, overlap, unresolved citations or missing glyphs were found. Ordinary URL wrapping and a hyphenated subsection heading are cosmetic and legible.
+
+## Standalone source-package check
+
+A fresh extraction of the complete source ZIP compiled through `sh build.sh`. All 22 pages have identical extracted text and identical rendered pixels at 150 dpi to the reviewed PDF. The ZIP contains no precompiled manuscript or build auxiliaries. After that check, only the documentary validation receipt was updated and the archive was repackaged; all typesetting inputs remained byte-identical.
+
+The complete 32-file saved archive is verified against the manifest and immutable manuscript-data commit `f03eb30bfb4c3efcbf9651613394f87624a9fb77`. Source packaging includes both reference-audit files, the bibliography, figures, templates, build script and review documentation.
+
+## Remaining author facts
+
+Funding, competing interests, individual contributions, the applicable institutional ethics determination, prior-CIBB submission/publication status and final co-author approval remain as recorded in [AUTHOR_REVIEW.md](AUTHOR_REVIEW.md). Reference expansion does not supply these personal or institutional attestations.

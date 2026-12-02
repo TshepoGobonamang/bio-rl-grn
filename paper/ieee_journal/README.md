@@ -2,7 +2,9 @@
 
 This package contains the completed scientific draft of **A Controlled Evaluation of Graph Conditioned Evidence Weighting for Gene Regulatory Network Inference**, prepared for author review on **2 December 2026**. Open and edit `main.tex` to revise the manuscript. The package builds with standard pdfLaTeX and BibTeX tools, including on Overleaf.
 
-The validated draft uses **IEEEtran 1.8b**, journal mode, **10 pt**, **two columns** and **US Letter** paper. Its separate review PDF has **19 pages**, **4 figures**, **11 tables** (8 main-text and 3 appendix tables), **2 numbered algorithm descriptions**, **17 displayed equations**, **27 references** and **24 DOIs**. The abstract contains **247 words**. All 19 pages have passed visual review, and the final build has no unresolved citations, unresolved cross-references or overfull boxes. The source ZIP includes the four figure PDFs as inputs and the complete saved-results archive; the compiled manuscript PDF is delivered separately.
+The validated draft uses **IEEEtran 1.8b**, journal mode, **10 pt**, **two columns** and **US Letter** paper. Its separate review PDF has **22 pages**, **4 figures**, **11 tables** (8 main-text and 3 appendix tables), **2 numbered algorithm descriptions**, **17 displayed equations**, **70 references** and **64 DOIs**. The abstract contains **247 words**. All 22 pages have passed visual review, and the final build has no unresolved citations, unresolved cross-references or overfull boxes. The source ZIP includes the four figure PDFs as inputs and the complete saved-results archive; the compiled manuscript PDF is delivered separately.
+
+The bibliography was expanded from 27 to 70 references on 2 December 2026. All 43 additions are verified published works and are cited in the text. The [reference audit](REFERENCE_AUDIT.md) documents their purpose and metadata; the [machine-readable audit](REFERENCE_AUDIT.json) records verification URLs and actual citation locations.
 
 ## Open on Overleaf
 
@@ -62,7 +64,7 @@ The [saved-results manifest](supplementary_data/SAVED_RESULTS_MANIFEST.json) ide
 | File or directory | Purpose |
 |---|---|
 | `main.tex` | Standalone, editable manuscript and normal compilation entry point |
-| `references.bib` | IEEE-compatible bibliography with 27 citation keys |
+| `references.bib` | IEEE-compatible bibliography with 70 cited reference keys |
 | `figures/` | Four PDF figures used by the manuscript |
 | `IEEEtran.cls`, `IEEEtran.bst` | Unmodified upstream class and bibliography style |
 | `build.sh` | Standard pdfLaTeX/BibTeX build sequence |
@@ -73,9 +75,10 @@ The [saved-results manifest](supplementary_data/SAVED_RESULTS_MANIFEST.json) ide
 | [supplementary_data/README.md](supplementary_data/README.md) | Supplementary-data inventory and provenance |
 | [SAVED_RESULTS_MANIFEST.json](supplementary_data/SAVED_RESULTS_MANIFEST.json) | Pinned identities, byte counts and SHA256 hashes for the 32-file archive |
 | [AUTHOR_REVIEW.md](AUTHOR_REVIEW.md) | Restored author details, factual declarations still requiring input and submission decisions |
-| [REVISION_HISTORY.md](REVISION_HISTORY.md) | Changes made in the 2 December completion and earlier manuscript versions |
+| [REVISION_HISTORY.md](REVISION_HISTORY.md) | Reference expansion, the 2 December completion and earlier manuscript versions |
 | [VALIDATION.md](VALIDATION.md), [validation.json](validation.json) | Compilation, content and visual-review records |
 | [SOURCE_PROVENANCE.json](SOURCE_PROVENANCE.json) | Source identities and evidence provenance |
+| [REFERENCE_AUDIT.md](REFERENCE_AUDIT.md), [REFERENCE_AUDIT.json](REFERENCE_AUDIT.json) | Verified metadata and manuscript placements for the 43 added references |
 | [BIBLIOGRAPHY_NOTES.md](BIBLIOGRAPHY_NOTES.md) | Verified author parsing and bibliography compatibility decisions |
 | [UPSTREAM_NOTICE.md](UPSTREAM_NOTICE.md) | Upstream copyright, license, version and checksum information |
 

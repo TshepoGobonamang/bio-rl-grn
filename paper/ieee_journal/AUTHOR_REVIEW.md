@@ -6,7 +6,7 @@ Updated 2 December 2026 for CIBB Recalibration / Bio-RL-GRN / GCEV.
 
 **A Controlled Evaluation of Graph Conditioned Evidence Weighting for Gene Regulatory Network Inference**
 
-The complete scientific draft includes the abstract, introduction, related work, methods, results, discussion, conclusion, data and code availability, a factual public-data statement, an AI-assistance acknowledgment, appendices and references. The compiled IEEE journal edition remains 19 pages.
+The complete scientific draft includes the abstract, introduction, related work, methods, results, discussion, conclusion, data and code availability, a factual public-data statement, an AI-assistance acknowledgment, appendices and references. The expanded IEEE journal edition has 22 pages and 70 cited references. All 43 added references support specific statements in the manuscript.
 
 The author order and affiliation mapping supplied for this project on 7 July 2026 and preserved in its earlier journal template have been restored:
 

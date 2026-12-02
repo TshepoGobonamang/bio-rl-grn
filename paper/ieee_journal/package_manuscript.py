@@ -39,6 +39,7 @@ ROOT_INPUTS = (
     "IEEEtran.bst",
     "validation.json",
     "SOURCE_PROVENANCE.json",
+    "REFERENCE_AUDIT.json",
     ".gitignore",
 )
 FIGURE_INPUTS = (

@@ -2,7 +2,7 @@
   "prepared_date": "2026-12-02",
   "project": "CIBB Recalibration / Bio-RL-GRN / GCEV",
   "repository": "https://github.com/TshepoGobonamang/bio-rl-grn",
-  "base_manuscript_commit": "1101a7b8ed1aabd6385e26e8e902ef212a4820f2",
+  "base_manuscript_commit": "a5c6e14c93de47504cf4f939cad5139524ca7f79",
   "scientific_evidence_snapshot": "4328d45ec196a1dc05d46a6e36dc8480810597cb",
   "original_manuscript_source": {
     "path": "paper/manuscript_source.md",
@@ -47,6 +47,16 @@
   },
   "source_package_inputs": [
     {
+      "path": "REFERENCE_AUDIT.json",
+      "bytes": 106824,
+      "sha256": "3d958ad61fdc2b4bd452f180015f53bf653fba38973aa629dbdac951a3bd2cb8"
+    },
+    {
+      "path": "REFERENCE_AUDIT.md",
+      "bytes": 20072,
+      "sha256": "48b7de2817ce0dcb0cf80d89821b841fd44623dc0c7f788e93b612e9a760c8d1"
+    },
+    {
       "path": "build_ieee.py",
       "bytes": 12707,
       "sha256": "d315e5b3d241422b7e2c08768ec7cb247c52be4b5ef99256424e31bbc9fd684a"
@@ -73,23 +83,23 @@
     },
     {
       "path": "main.tex",
-      "bytes": 105968,
-      "sha256": "8203fad1848f6edfac9ae7bfef7685dcdeb1bf4249731d6ece51190cac85c766"
+      "bytes": 115133,
+      "sha256": "5c168b6724189b63ff81b4a2fb1d0c0178048220c2bc5275ed26fb763701f29c"
     },
     {
       "path": "package_manuscript.py",
-      "bytes": 11255,
-      "sha256": "266a83a9f2c0440e1ecc8ae6093806af095c7aac798dfe8b32c493db73d13011"
+      "bytes": 11283,
+      "sha256": "59dd55d9be661d7c5d543d651427126bcfb40e905d2c63e80b0aa638c8fb4540"
     },
     {
       "path": "references.bib",
-      "bytes": 13617,
-      "sha256": "a2f2f4f6abc22958b619a0e1efd5f8d0f4a1e2b69c54256dbd9bc527febceb69"
+      "bytes": 38260,
+      "sha256": "cebc59b56460941dcfbf193a786ec8d8d66768a31e409850c0bd501446e5a461"
     },
     {
       "path": "source_ieee.md",
-      "bytes": 95623,
-      "sha256": "74de3b2fe0477587ce7a9ef0e5d9794b7109688f9c99b38b9b19e8c7fb792351"
+      "bytes": 104467,
+      "sha256": "81d5e73ffbae89b61b43a5b7da4542b65655cf8b39b367a3aa4feed2890f1a90"
     },
     {
       "path": "supplementary_data/README.md",
@@ -126,7 +136,7 @@
     "prior_review_files_preserved": true
   },
   "manuscript_data_commit": "f03eb30bfb4c3efcbf9651613394f87624a9fb77",
-  "previous_ieee_pdf_sha256": "a572b4fc56d081aab735a64f6ec23d5a9162ca813aa0824039e5aa80c1100709",
+  "previous_ieee_pdf_sha256": "f73b0ccbf98dfec13e37219676aca0c591433d41e4fb3809e54aabe8fe1aface",
   "authorship": {
     "authors_in_supplied_order": [
       "Tshepo Gobonamang",
@@ -176,5 +186,23 @@
     "manifest_sha256": "8df8991923ce5d035730211e00651f3887c5688979deb4113f269e0f87bba765",
     "zip_directory": "supplementary_data/saved_results/",
     "all_source_files_byte_identical_to_pinned_commit": true
+  },
+  "bibliography_expansion": {
+    "previous_count": 27,
+    "added_published_references": 43,
+    "current_cited_count": 70,
+    "current_doi_count": 64,
+    "new_preprints": 0,
+    "original_27_entry_bodies_unchanged": true,
+    "audit": "REFERENCE_AUDIT.json",
+    "audit_sha256": "3d958ad61fdc2b4bd452f180015f53bf653fba38973aa629dbdac951a3bd2cb8",
+    "claim_map": "REFERENCE_AUDIT.md",
+    "all_entries_cited_in_text": true,
+    "categories": {
+      "GRN_methods_and_representations": 15,
+      "biological_evidence_and_validation": 15,
+      "evaluation_uncertainty_attribution": 13
+    },
+    "scientific_results_unchanged": true
   }
 }

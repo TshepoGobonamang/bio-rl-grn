@@ -1,5 +1,19 @@
 # IEEE bibliography verification notes
 
+## Current edition — 2 December 2026
+
+The current bibliography contains **70 cited references**, including **43 verified published additions**, and prints all **64 supplied DOIs**. The original 27 entry bodies are preserved byte for byte. The new records retain full author lists, verified final publication years, original article identifiers and original research DOIs. Article-title capitalization and acronyms are protected for BibTeX.
+
+The new coverage comprises 15 GRN-method/representation papers, 15 biological-evidence/validation sources, and 13 evaluation/uncertainty/attribution papers. All entries are cited in the manuscript; no preprint or uncited count-padding entry was added. DOI-less JMLR papers retain verified publisher URLs.
+
+See [REFERENCE_AUDIT.md](REFERENCE_AUDIT.md) for the claim-to-reference mapping and [REFERENCE_AUDIT.json](REFERENCE_AUDIT.json) for full metadata and verification URLs. Publication-year, correction-versus-original, surname, and article-number decisions are recorded there. The new LaTeX build resolves all 70 citations with zero BibTeX warnings.
+
+## Historical record
+
+The following audit describes the **original 27-reference edition prepared on 1 December 2026**. Its counts and file hashes are historical, retained to document the original metadata corrections. Current input hashes are in SOURCE_PROVENANCE.json and validation.json.
+
+# Original IEEE bibliography formatting audit
+
 Prepared 1 December 2026 for the IEEE manuscript.
 
 ## Deliverable and checks

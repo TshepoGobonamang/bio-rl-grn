@@ -1,5 +1,16 @@
 # Manuscript revision history
 
+## 2 December 2026 — reference expansion to 70
+
+The author requested at least 60 references. The bibliography now contains 70 actually cited entries: the original 27 plus 43 verified published additions. Coverage adds 15 GRN-method and representation papers, 15 biological-evidence and validation sources, and 13 evaluation/uncertainty/attribution papers. All 64 DOIs are printed; publisher URLs identify entries without DOIs. No preprint was added and no unused entry was forced into the bibliography.
+
+Related Work now distinguishes expression and temporal inference, multimodal integration, biological evidence resolution, perturbation and enhancer endpoints, source attribution, and evaluation design. Methods gains the foundational bootstrap citation; Discussion gains references for equivalence, precision-recall interpretation and assay qualification. The new reference audit records complete metadata, source URLs, caveats and citation locations.
+
+The manuscript compiles to 22 pages. The abstract, all 11 tables, 4 figures, 17 equations, results section and numerical estimates are preserved. No model fitting or outcome evaluation was performed, and the 133 reserved K562 test cells remain unevaluated. Author declarations remain as recorded in AUTHOR_REVIEW.md.
+
+Previous authored IEEE commit: `a5c6e14c93de47504cf4f939cad5139524ca7f79`. Its PDF SHA256 was `f73b0ccbf98dfec13e37219676aca0c591433d41e4fb3809e54aabe8fe1aface`.
+
+
 ## 2 December 2026 — completed scientific draft
 
 This revision completes the authored IEEE draft from the existing evidence. It preserves the scientific scope and all reported numerical results.
